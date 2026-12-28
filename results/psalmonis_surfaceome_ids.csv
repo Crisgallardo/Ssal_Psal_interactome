@@ -1,0 +1,774 @@
+rep_protein,assembly,clase,tipo,product,largo_aa,freq_92,f_LF89,f_EM90
+WP_052133291.1,GCF_000297215.2,secretada/periplasmica,variable,hypothetical protein,67,0.011,0.0,0.021
+WP_155276096.1,GCF_000297215.2,secretada/periplasmica,variable,hypothetical protein,212,0.489,0.0,0.938
+WP_211250931.1,GCF_000297215.2,membrana con PS,variable,hypothetical protein,60,0.098,0.0,0.188
+WP_048876184.1,GCF_000300295.4,secretada/periplasmica,variable,hypothetical protein,191,0.011,0.023,0.0
+WP_237143899.1,GCF_000300295.4,secretada/periplasmica,variable,phospholipase D-like domain-containing protein,278,0.011,0.023,0.0
+WP_237143908.1,GCF_000300295.4,secretada/periplasmica,variable,hypothetical protein,46,0.011,0.023,0.0
+WP_000027050.1,GCF_000401515.2,secretada/periplasmica,variable,MULTISPECIES: broad-spectrum class A beta-lactamase TEM-116,286,0.011,0.0,0.021
+WP_016209521.1,GCF_000401515.2,membrana con PS,variable,FimV/HubP family polar landmark protein,502,0.141,0.182,0.104
+WP_016211810.1,GCF_000401515.2,secretada/periplasmica,variable,DUF1561 family protein,556,0.717,0.864,0.583
+WP_016211811.1,GCF_000401515.2,secretada/periplasmica,variable,"DUF1561 family protein, partial",549,0.011,0.0,0.021
+WP_017376423.1,GCF_000576045.2,membrana con PS,core-ambos,vWA domain-containing protein,686,1.0,1.0,1.0
+WP_017377004.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,192,0.011,0.023,0.0
+WP_017377437.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,41,0.011,0.023,0.0
+WP_027242556.1,GCF_000576045.2,secretada/periplasmica,variable,type-F conjugative transfer system mating-pair stabilization protein TraN,549,0.38,0.75,0.042
+WP_027242558.1,GCF_000576045.2,secretada/periplasmica,variable,TrbC family F-type conjugative pilus assembly protein,138,0.022,0.045,0.0
+WP_036772965.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,570,0.011,0.023,0.0
+WP_036772968.1,GCF_000576045.2,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,547,0.011,0.023,0.0
+WP_036816057.1,GCF_000576045.2,membrana con PS,variable,hypothetical protein,98,0.011,0.023,0.0
+WP_036816287.1,GCF_000576045.2,secretada/periplasmica,variable,biopolymer transporter ExbD,104,0.011,0.023,0.0
+WP_036816386.1,GCF_000576045.2,secretada/periplasmica,variable,"hypothetical protein, partial",127,0.011,0.023,0.0
+WP_036817063.1,GCF_000576045.2,membrana con PS,variable,hypothetical protein,160,0.011,0.023,0.0
+WP_036817368.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,59,0.022,0.045,0.0
+WP_036817429.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,92,0.011,0.023,0.0
+WP_082300564.1,GCF_000576045.2,secretada/periplasmica,variable,type-F conjugative transfer system protein TraW,188,0.38,0.75,0.042
+WP_146619444.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,94,0.011,0.023,0.0
+WP_146619487.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,153,0.022,0.045,0.0
+WP_146619525.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,89,0.011,0.023,0.0
+WP_146619539.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,139,0.88,1.0,0.771
+WP_243464008.1,GCF_000576045.2,membrana con PS,variable,hypothetical protein,207,0.011,0.023,0.0
+WP_243464051.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,109,0.011,0.023,0.0
+WP_243464057.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,46,0.011,0.023,0.0
+WP_243464065.1,GCF_000576045.2,membrana con PS,variable,hypothetical protein,91,0.011,0.023,0.0
+WP_243464076.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,62,0.011,0.023,0.0
+WP_243464096.1,GCF_000576045.2,secretada/periplasmica,core-ambos,transglycosylase SLT domain-containing protein,174,1.0,1.0,1.0
+WP_243464097.1,GCF_000576045.2,secretada/periplasmica,variable,CsiV family protein,181,0.011,0.023,0.0
+WP_243464171.1,GCF_000576045.2,membrana con PS,variable,hypothetical protein,100,0.011,0.023,0.0
+WP_243464222.1,GCF_000576045.2,secretada/periplasmica,variable,hypothetical protein,316,0.011,0.023,0.0
+WP_243464241.1,GCF_000576045.2,membrana con PS,variable,hypothetical protein,131,0.011,0.023,0.0
+WP_243464246.1,GCF_000576045.2,secretada/periplasmica,core-ambos,hypothetical protein,222,0.989,0.977,1.0
+WP_243464261.1,GCF_000576045.2,secretada/periplasmica,core-ambos,ABC transporter substrate-binding protein,519,0.989,0.977,1.0
+WP_243464284.1,GCF_000576045.2,OMP (barril beta),variable,hypothetical protein,606,0.935,0.909,0.958
+WP_279379850.1,GCF_000576045.2,secretada/periplasmica,variable,N-acetylmuramoyl-L-alanine amidase,266,0.011,0.023,0.0
+WP_279379863.1,GCF_000576045.2,secretada/periplasmica,core-ambos,lytic murein transglycosylase B,305,1.0,1.0,1.0
+WP_216598480.1,GCF_000756435.2,membrana con PS,core-ambos,asmA-like family protein,456,0.978,0.955,1.0
+WP_032126968.1,GCF_000758485.1,secretada/periplasmica,variable,YfjT/YkfB family phage-associated protein,155,0.011,0.0,0.021
+WP_155274530.1,GCF_000758485.1,OMP (barril beta),variable,"TonB-dependent siderophore receptor, partial",279,0.011,0.0,0.021
+WP_196213921.1,GCF_000758485.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,416,0.511,0.0,0.979
+WP_196245278.1,GCF_000758485.1,secretada/periplasmica,variable,"Bug family tripartite tricarboxylate transporter substrate binding protein, partial",206,0.011,0.0,0.021
+WP_230583207.1,GCF_000758485.1,secretada/periplasmica,variable,hypothetical protein,99,0.011,0.0,0.021
+WP_230583243.1,GCF_000758485.1,secretada/periplasmica,variable,"extracellular solute-binding protein, partial",173,0.011,0.0,0.021
+WP_230583247.1,GCF_000758485.1,secretada/periplasmica,variable,"STN domain-containing protein, partial",113,0.011,0.0,0.021
+WP_230583249.1,GCF_000758485.1,secretada/periplasmica,variable,"hypothetical protein, partial",74,0.011,0.0,0.021
+WP_155274841.1,GCF_000764075.1,secretada/periplasmica,variable,"hypothetical protein, partial",394,0.043,0.0,0.083
+WP_016212068.1,GCF_001029935.1,secretada/periplasmica,variable,hypothetical protein,67,0.011,0.023,0.0
+WP_036771781.1,GCF_001029935.1,secretada/periplasmica,variable,hypothetical protein,147,0.022,0.045,0.0
+WP_047927024.1,GCF_001029935.1,OMP (barril beta),variable,outer membrane protein,177,0.413,0.864,0.0
+WP_047927701.1,GCF_001029935.1,secretada/periplasmica,variable,hypothetical protein,124,0.011,0.023,0.0
+WP_155403558.1,GCF_001029935.1,secretada/periplasmica,variable,DUF1561 family protein,218,0.011,0.023,0.0
+WP_196214384.1,GCF_001029935.1,secretada/periplasmica,variable,chorismate mutase,179,0.402,0.841,0.0
+WP_196296562.1,GCF_001029935.1,secretada/periplasmica,core-ambos,glucosaminidase domain-containing protein,212,1.0,1.0,1.0
+WP_230675773.1,GCF_001029935.1,OMP (barril beta),variable,outer membrane protein,207,0.935,0.864,1.0
+WP_230675811.1,GCF_001029935.1,membrana con PS,core-ambos,DUF3750 domain-containing protein,240,1.0,1.0,1.0
+WP_230675822.1,GCF_001029935.1,secretada/periplasmica,variable,DotH/IcmK family type IV secretion protein,261,0.011,0.023,0.0
+WP_062312068.1,GCF_001514395.1,OMP (barril beta),variable,autotransporter family protein,740,0.011,0.023,0.0
+WP_230944517.1,GCF_001514395.1,OMP (barril beta),variable,autotransporter assembly complex protein TamA,318,0.011,0.023,0.0
+WP_062365703.1,GCF_001534725.1,membrana con PS,variable,hypothetical protein,602,0.011,0.023,0.0
+WP_230957287.1,GCF_001534725.1,secretada/periplasmica,variable,DotH/IcmK family type IV secretion protein,253,0.446,0.909,0.021
+WP_230957304.1,GCF_001534725.1,secretada/periplasmica,variable,hypothetical protein,249,0.022,0.045,0.0
+WP_230957308.1,GCF_001534725.1,OMP (barril beta),variable,hypothetical protein,97,0.011,0.023,0.0
+WP_335339297.1,GCF_001534725.1,OMP (barril beta),variable,DUF481 domain-containing protein,172,0.011,0.023,0.0
+WP_231118350.1,GCF_001932595.1,secretada/periplasmica,core-ambos,thioredoxin domain-containing protein,279,1.0,1.0,1.0
+WP_054300208.1,GCF_001932735.1,secretada/periplasmica,variable,lipoprotein,263,0.707,0.386,1.0
+WP_075278634.1,GCF_001932735.1,secretada/periplasmica,variable,TipJ family phage tail tip protein,226,0.011,0.0,0.021
+WP_231116621.1,GCF_001932735.1,membrana con PS,variable,efflux RND transporter periplasmic adaptor subunit,275,0.011,0.0,0.021
+WP_075285965.1,GCF_001932755.1,secretada/periplasmica,variable,secretin and TonB N-terminal domain-containing protein,123,0.011,0.0,0.021
+WP_075285981.1,GCF_001932755.1,OMP (barril beta),core-ambos,TolC family outer membrane protein,476,1.0,1.0,1.0
+WP_155764062.1,GCF_001932755.1,secretada/periplasmica,variable,hypothetical protein,92,0.011,0.0,0.021
+WP_231117300.1,GCF_001932755.1,secretada/periplasmica,variable,hypothetical protein,128,0.011,0.0,0.021
+WP_231117320.1,GCF_001932755.1,secretada/periplasmica,variable,hypothetical protein,111,0.011,0.0,0.021
+WP_231117364.1,GCF_001932755.1,secretada/periplasmica,variable,hypothetical protein,129,0.011,0.0,0.021
+WP_075274866.1,GCF_001932795.1,OMP (barril beta),variable,translocation/assembly module TamB domain-containing protein,813,0.011,0.0,0.021
+WP_075274950.1,GCF_001932795.1,secretada/periplasmica,core-ambos,hypothetical protein,162,0.978,0.977,0.979
+WP_075275027.1,GCF_001932795.1,secretada/periplasmica,variable,DUF1561 family protein,573,0.772,0.932,0.625
+WP_231117286.1,GCF_001932795.1,secretada/periplasmica,core-ambos,hypothetical protein,89,1.0,1.0,1.0
+WP_231124720.1,GCF_001932795.1,secretada/periplasmica,variable,fimbrial biogenesis chaperone,187,0.011,0.0,0.021
+WP_231119663.1,GCF_001932815.1,membrana con PS,variable,hypothetical protein,325,0.011,0.023,0.0
+WP_196773726.1,GCF_001932835.1,membrana con PS,variable,VUT family protein,198,0.011,0.023,0.0
+WP_017377455.1,GCF_001932875.1,secretada/periplasmica,variable,ABC transporter substrate-binding protein,166,0.022,0.023,0.021
+WP_196770425.1,GCF_001932875.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,1055,0.913,0.909,0.917
+WP_231117389.1,GCF_001932875.1,secretada/periplasmica,core-ambos,hypothetical protein,234,0.989,0.977,1.0
+WP_231117400.1,GCF_001932875.1,OMP (barril beta),core-ambos,beta strand repeat-containing protein,1343,0.978,0.955,1.0
+WP_231117401.1,GCF_001932875.1,secretada/periplasmica,variable,hypothetical protein,87,0.011,0.023,0.0
+WP_231117424.1,GCF_001932875.1,secretada/periplasmica,variable,hypothetical protein,205,0.011,0.023,0.0
+WP_144420822.1,GCF_001932895.1,secretada/periplasmica,core-ambos,outer membrane protein assembly factor BamE,113,1.0,1.0,1.0
+WP_196426543.1,GCF_001932895.1,secretada/periplasmica,variable,type IV conjugative transfer system lipoprotein TraV,147,0.38,0.75,0.042
+WP_075278720.1,GCF_001932915.1,membrana con PS,variable,hypothetical protein,73,0.033,0.068,0.0
+WP_001444089.1,GCF_001932935.1,secretada/periplasmica,variable,MULTISPECIES: hypothetical protein,165,0.043,0.091,0.0
+WP_012850356.1,GCF_001932935.1,secretada/periplasmica,variable,MULTISPECIES: EexN family lipoprotein,86,0.033,0.068,0.0
+WP_012850357.1,GCF_001932935.1,secretada/periplasmica,variable,MULTISPECIES: TrbJ/VirB5 family protein,210,0.033,0.068,0.0
+WP_012850363.1,GCF_001932935.1,secretada/periplasmica,variable,MULTISPECIES: cell wall hydrolase,246,0.033,0.068,0.0
+WP_012850364.1,GCF_001932935.1,secretada/periplasmica,variable,MULTISPECIES: hypothetical protein,162,0.033,0.068,0.0
+WP_071818559.1,GCF_001932935.1,secretada/periplasmica,variable,MULTISPECIES: P-type conjugative transfer protein VirB9,278,0.033,0.068,0.0
+WP_220237494.1,GCF_001932935.1,membrana con PS,variable,MULTISPECIES: TrbC/VirB2 family protein,111,0.033,0.068,0.0
+WP_017377324.1,GCF_001932955.1,membrana con PS,variable,cell envelope biogenesis protein OmpA,126,0.728,0.977,0.5
+WP_075275324.1,GCF_001932955.1,secretada/periplasmica,variable,peptide-methionine (R)-S-oxide reductase,113,0.011,0.023,0.0
+WP_082303784.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,146,0.011,0.023,0.0
+WP_082303823.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,136,0.022,0.023,0.021
+WP_082303943.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,141,0.011,0.023,0.0
+WP_082304081.1,GCF_001932955.1,secretada/periplasmica,core-ambos,efflux RND transporter periplasmic adaptor subunit,415,1.0,1.0,1.0
+WP_082304084.1,GCF_001932955.1,OMP (barril beta),variable,translocation/assembly module TamB domain-containing protein,647,0.011,0.023,0.0
+WP_082304131.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,72,0.011,0.023,0.0
+WP_082304183.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,169,0.011,0.023,0.0
+WP_082304222.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,237,0.011,0.023,0.0
+WP_082304312.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,87,0.011,0.023,0.0
+WP_082304330.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,143,0.011,0.023,0.0
+WP_082304332.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,213,0.011,0.023,0.0
+WP_082304353.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,73,0.413,0.864,0.0
+WP_082304436.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,65,0.011,0.023,0.0
+WP_082304449.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,159,0.011,0.023,0.0
+WP_082304508.1,GCF_001932955.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,784,0.022,0.023,0.021
+WP_155764813.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,104,0.011,0.023,0.0
+WP_155764836.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,130,0.011,0.023,0.0
+WP_155764876.1,GCF_001932955.1,secretada/periplasmica,solo-LF89,DotD/TraH family lipoprotein,137,0.457,0.932,0.021
+WP_155764901.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,70,0.011,0.023,0.0
+WP_155764912.1,GCF_001932955.1,secretada/periplasmica,variable,DUF1561 family protein,408,0.174,0.364,0.0
+WP_231139308.1,GCF_001932955.1,OMP (barril beta),variable,hypothetical protein,80,0.011,0.023,0.0
+WP_231139309.1,GCF_001932955.1,OMP (barril beta),variable,hypothetical protein,336,0.011,0.023,0.0
+WP_231139312.1,GCF_001932955.1,secretada/periplasmica,core-ambos,"L,D-transpeptidase family protein",255,1.0,1.0,1.0
+WP_231139313.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,98,0.011,0.023,0.0
+WP_231139320.1,GCF_001932955.1,membrana con PS,variable,biotin/lipoyl-binding protein,118,0.011,0.023,0.0
+WP_231139331.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,82,0.011,0.023,0.0
+WP_231139336.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,88,0.413,0.864,0.0
+WP_231139342.1,GCF_001932955.1,secretada/periplasmica,core-ambos,glycoside hydrolase family 17 protein,285,0.978,0.955,1.0
+WP_231139357.1,GCF_001932955.1,secretada/periplasmica,core-ambos,hypothetical protein,134,1.0,1.0,1.0
+WP_231139402.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,72,0.011,0.023,0.0
+WP_231139422.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,271,0.011,0.023,0.0
+WP_231139430.1,GCF_001932955.1,membrana con PS,variable,DotA/TraY family protein,759,0.022,0.045,0.0
+WP_231139433.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,82,0.011,0.023,0.0
+WP_231139439.1,GCF_001932955.1,secretada/periplasmica,variable,D-alanyl-D-alanine carboxypeptidase family protein,320,0.011,0.023,0.0
+WP_231139462.1,GCF_001932955.1,secretada/periplasmica,variable,M4 family metallopeptidase,540,0.413,0.864,0.0
+WP_231139491.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,150,0.011,0.023,0.0
+WP_231139494.1,GCF_001932955.1,secretada/periplasmica,variable,autotransporter outer membrane beta-barrel domain-containing protein,1163,0.011,0.023,0.0
+WP_231139495.1,GCF_001932955.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,336,0.011,0.023,0.0
+WP_231139498.1,GCF_001932955.1,secretada/periplasmica,variable,CsgG/HfaB family protein,224,0.011,0.023,0.0
+WP_231139504.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,171,0.011,0.023,0.0
+WP_231139512.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,282,0.924,0.886,0.958
+WP_231139517.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,143,0.011,0.023,0.0
+WP_231139534.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,108,0.033,0.045,0.021
+WP_231139538.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,65,0.011,0.023,0.0
+WP_231139587.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,82,0.043,0.091,0.0
+WP_231139601.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,167,0.011,0.023,0.0
+WP_231139604.1,GCF_001932955.1,membrana con PS,core-ambos,hypothetical protein,115,0.989,0.977,1.0
+WP_231139620.1,GCF_001932955.1,secretada/periplasmica,variable,SH3 domain-containing protein,393,0.011,0.023,0.0
+WP_231139644.1,GCF_001932955.1,secretada/periplasmica,variable,transglycosylase SLT domain-containing protein,407,0.011,0.023,0.0
+WP_231139646.1,GCF_001932955.1,secretada/periplasmica,variable,hypothetical protein,141,0.011,0.023,0.0
+WP_231139682.1,GCF_001932955.1,OMP (barril beta),variable,TonB-dependent receptor,416,0.011,0.023,0.0
+WP_231139689.1,GCF_001932955.1,secretada/periplasmica,variable,conjugal transfer protein TraH,453,0.38,0.75,0.042
+WP_231139705.1,GCF_001932955.1,secretada/periplasmica,variable,beta strand repeat-containing protein,719,0.054,0.114,0.0
+WP_250637639.1,GCF_001932955.1,membrana con PS,variable,protein-disulfide reductase DsbD family protein,263,0.011,0.023,0.0
+WP_250637640.1,GCF_001932955.1,membrana con PS,variable,MFS transporter,262,0.011,0.023,0.0
+WP_250637659.1,GCF_001932955.1,secretada/periplasmica,variable,delta-class carbonic anhydrase,113,0.011,0.023,0.0
+WP_250637660.1,GCF_001932955.1,secretada/periplasmica,variable,delta-class carbonic anhydrase,153,0.011,0.023,0.0
+WP_250637666.1,GCF_001932955.1,secretada/periplasmica,variable,outer membrane protein assembly factor BamA,354,0.011,0.023,0.0
+WP_250637667.1,GCF_001932955.1,OMP (barril beta),variable,outer membrane protein assembly factor BamA,460,0.022,0.023,0.021
+WP_257787217.1,GCF_001932955.1,membrana con PS,variable,hypothetical protein,41,0.011,0.023,0.0
+WP_016212544.1,GCF_002556625.1,secretada/periplasmica,solo-EM90,hypothetical protein,124,0.5,0.0,0.958
+WP_033513539.1,GCF_002556625.1,secretada/periplasmica,variable,Bug family tripartite tricarboxylate transporter substrate binding protein,325,0.011,0.0,0.021
+WP_033513600.1,GCF_002556625.1,secretada/periplasmica,variable,DUF2946 family protein,132,0.022,0.0,0.042
+WP_089025734.1,GCF_002556625.1,secretada/periplasmica,variable,MULTISPECIES: metal ABC transporter substrate-binding protein,312,0.011,0.0,0.021
+WP_098082796.1,GCF_002556625.1,membrana con PS,variable,FimV/HubP family polar landmark protein,682,0.391,0.773,0.042
+WP_098082877.1,GCF_002556625.1,OMP (barril beta),variable,TonB-dependent copper receptor,699,0.011,0.0,0.021
+WP_098082891.1,GCF_002556625.1,secretada/periplasmica,variable,MetQ/NlpA family ABC transporter substrate-binding protein,269,0.011,0.0,0.021
+WP_144019465.1,GCF_002556625.1,OMP (barril beta),variable,"TonB-dependent receptor domain-containing protein, partial",150,0.011,0.0,0.021
+WP_144019477.1,GCF_002556625.1,OMP (barril beta),variable,"TonB-dependent receptor, partial",690,0.011,0.0,0.021
+WP_144019478.1,GCF_002556625.1,secretada/periplasmica,variable,"lipase family protein, partial",322,0.011,0.0,0.021
+WP_144019498.1,GCF_002556625.1,OMP (barril beta),variable,"TonB-dependent receptor domain-containing protein, partial",177,0.011,0.0,0.021
+WP_144019517.1,GCF_002556625.1,OMP (barril beta),variable,"TonB-dependent receptor, partial",332,0.011,0.0,0.021
+WP_144019544.1,GCF_002556625.1,secretada/periplasmica,variable,"transporter substrate-binding domain-containing protein, partial",130,0.011,0.0,0.021
+WP_144019547.1,GCF_002556625.1,OMP (barril beta),variable,"TonB-dependent receptor domain-containing protein, partial",123,0.011,0.0,0.021
+WP_144019549.1,GCF_002556625.1,OMP (barril beta),variable,"TonB-dependent siderophore receptor, partial",230,0.011,0.0,0.021
+WP_144019551.1,GCF_002556625.1,OMP (barril beta),variable,"porin, partial",225,0.011,0.0,0.021
+WP_144019564.1,GCF_002556625.1,OMP (barril beta),variable,"porin, partial",226,0.011,0.0,0.021
+WP_179861879.1,GCF_002556625.1,OMP (barril beta),variable,"TolC family protein, partial",286,0.011,0.0,0.021
+WP_218921146.1,GCF_002556625.1,OMP (barril beta),variable,"TonB-dependent siderophore receptor, partial",376,0.011,0.0,0.021
+WP_218921164.1,GCF_002556625.1,secretada/periplasmica,variable,hypothetical protein,65,0.011,0.0,0.021
+WP_218921170.1,GCF_002556625.1,secretada/periplasmica,variable,"transporter substrate-binding domain-containing protein, partial",287,0.011,0.0,0.021
+WP_218921182.1,GCF_002556625.1,secretada/periplasmica,variable,"lysozyme inhibitor LprI family protein, partial",121,0.011,0.0,0.021
+WP_218921185.1,GCF_002556625.1,secretada/periplasmica,variable,"ABC transporter substrate-binding protein, partial",150,0.011,0.0,0.021
+WP_257129620.1,GCF_002556625.1,OMP (barril beta),variable,LbtU family siderophore porin,434,0.924,0.864,0.979
+WP_257129640.1,GCF_002556625.1,secretada/periplasmica,variable,hypothetical protein,178,0.522,0.0,1.0
+WP_257129710.1,GCF_002556625.1,secretada/periplasmica,variable,amino acid ABC transporter substrate-binding protein,372,0.011,0.0,0.021
+WP_257129720.1,GCF_002556625.1,secretada/periplasmica,variable,"tripartite tricarboxylate transporter substrate-binding protein, partial",118,0.011,0.0,0.021
+WP_257129746.1,GCF_002556625.1,secretada/periplasmica,variable,"Bug family tripartite tricarboxylate transporter substrate binding protein, partial",151,0.011,0.0,0.021
+WP_438501830.1,GCF_002556625.1,secretada/periplasmica,variable,"hypothetical protein, partial",119,0.011,0.0,0.021
+WP_129556687.1,GCF_003850185.1,secretada/periplasmica,variable,glycoside hydrolase family 3 protein,128,0.022,0.023,0.021
+WP_207209312.1,GCF_003850185.1,secretada/periplasmica,core-ambos,COG3014 family protein,383,1.0,1.0,1.0
+WP_242506524.1,GCF_003850185.1,OMP (barril beta),core-ambos,autotransporter assembly complex protein TamA,544,0.989,0.977,1.0
+WP_242506540.1,GCF_003850185.1,secretada/periplasmica,variable,hypothetical protein,215,0.011,0.0,0.021
+WP_242506551.1,GCF_003850185.1,membrana con PS,variable,hypothetical protein,130,0.935,0.864,1.0
+WP_242506564.1,GCF_003850185.1,secretada/periplasmica,variable,hypothetical protein,118,0.011,0.0,0.021
+WP_277986237.1,GCF_003850185.1,OMP (barril beta),variable,DUF481 domain-containing protein,68,0.011,0.0,0.021
+WP_277986238.1,GCF_003850185.1,secretada/periplasmica,core-ambos,D-alanyl-D-alanine carboxypeptidase/D-alanyl-D-alanine endopeptidase,402,1.0,1.0,1.0
+WP_340641182.1,GCF_003850185.1,OMP (barril beta),variable,DUF481 domain-containing protein,71,0.011,0.0,0.021
+WP_230392661.1,GCF_009708355.1,secretada/periplasmica,variable,DotH/IcmK family type IV secretion protein,268,0.967,0.932,1.0
+WP_196214290.1,GCF_009708715.1,OMP (barril beta),variable,hypothetical protein,62,0.011,0.023,0.0
+WP_230391411.1,GCF_009708755.1,membrana con PS,variable,EscR/YscR/HrcR family type III secretion system export apparatus protein,174,0.011,0.023,0.0
+WP_230391425.1,GCF_009708755.1,secretada/periplasmica,variable,hypothetical protein,81,0.011,0.023,0.0
+WP_230391444.1,GCF_009708755.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,218,0.402,0.818,0.021
+WP_230391462.1,GCF_009708755.1,secretada/periplasmica,variable,ABC transporter substrate-binding protein,157,0.011,0.023,0.0
+WP_230391858.1,GCF_009708775.1,secretada/periplasmica,variable,hypothetical protein,112,0.011,0.0,0.021
+WP_230391859.1,GCF_009708775.1,OMP (barril beta),variable,OmpP1/FadL family transporter,246,0.011,0.0,0.021
+WP_230391860.1,GCF_009708775.1,OMP (barril beta),variable,OmpP1/FadL family transporter,182,0.011,0.0,0.021
+WP_230383252.1,GCF_009708815.1,secretada/periplasmica,variable,hypothetical protein,103,0.011,0.0,0.021
+WP_122940540.1,GCF_009708895.1,secretada/periplasmica,core-ambos,MlaA family lipoprotein,262,1.0,1.0,1.0
+WP_230389105.1,GCF_009708915.1,secretada/periplasmica,variable,hypothetical protein,81,0.022,0.0,0.042
+WP_155049740.1,GCF_009709015.1,secretada/periplasmica,variable,LD-carboxypeptidase,123,0.033,0.045,0.021
+WP_155069417.1,GCF_009709015.1,secretada/periplasmica,variable,secretin and TonB N-terminal domain-containing protein,151,0.011,0.023,0.0
+WP_155069568.1,GCF_009709015.1,secretada/periplasmica,variable,hypothetical protein,58,0.011,0.023,0.0
+WP_155069624.1,GCF_009709015.1,secretada/periplasmica,variable,GIN domain-containing protein,184,0.011,0.023,0.0
+WP_155069704.1,GCF_009709015.1,secretada/periplasmica,variable,C1 family peptidase,369,0.011,0.023,0.0
+WP_282435344.1,GCF_009709015.1,secretada/periplasmica,variable,hypothetical protein,40,0.011,0.023,0.0
+WP_017377115.1,GCF_009709215.1,OMP (barril beta),variable,TonB-dependent receptor,655,0.967,0.932,1.0
+WP_155082207.1,GCF_009709215.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,257,0.011,0.023,0.0
+WP_155074360.1,GCF_009709235.1,secretada/periplasmica,variable,hypothetical protein,105,0.011,0.023,0.0
+WP_027243093.1,GCF_009709275.1,membrana con PS,variable,hypothetical protein,105,0.478,1.0,0.0
+WP_196214291.1,GCF_009709275.1,OMP (barril beta),variable,conjugal transfer protein TraG N-terminal domain-containing protein,922,0.38,0.75,0.042
+WP_230384232.1,GCF_009709295.1,OMP (barril beta),core-ambos,TolC family outer membrane protein,415,1.0,1.0,1.0
+WP_230384289.1,GCF_009709295.1,secretada/periplasmica,core-ambos,MlaC/ttg2D family ABC transporter substrate-binding protein,203,0.989,0.977,1.0
+WP_155066175.1,GCF_009709355.1,OMP (barril beta),core-ambos,outer membrane protein,200,1.0,1.0,1.0
+WP_054300601.1,GCF_009709375.1,secretada/periplasmica,variable,gp53-like domain-containing protein,305,0.098,0.0,0.188
+WP_054300609.1,GCF_009709395.1,secretada/periplasmica,variable,hypothetical protein,214,0.098,0.0,0.188
+WP_054300610.1,GCF_009709395.1,membrana con PS,variable,type IV conjugative transfer system pilin TraA,106,0.098,0.0,0.188
+WP_054300613.1,GCF_009709395.1,secretada/periplasmica,variable,type-F conjugative transfer system secretin TraK,234,0.098,0.0,0.188
+WP_054300615.1,GCF_009709395.1,secretada/periplasmica,variable,type IV conjugative transfer system lipoprotein TraV,147,0.098,0.0,0.188
+WP_054300619.1,GCF_009709395.1,secretada/periplasmica,variable,type-F conjugative transfer system protein TraW,205,0.098,0.0,0.188
+WP_054300620.1,GCF_009709395.1,secretada/periplasmica,variable,hypothetical protein,156,0.098,0.0,0.188
+WP_054300624.1,GCF_009709395.1,secretada/periplasmica,variable,type-F conjugative transfer system pilin assembly protein TrbC,222,0.098,0.0,0.188
+WP_054300625.1,GCF_009709395.1,secretada/periplasmica,variable,type-F conjugative transfer system mating-pair stabilization protein TraN,631,0.098,0.0,0.188
+WP_054300626.1,GCF_009709395.1,secretada/periplasmica,variable,type-F conjugative transfer system pilin assembly protein TraF,270,0.098,0.0,0.188
+WP_054300627.1,GCF_009709395.1,secretada/periplasmica,variable,conjugal transfer protein TraF,163,0.098,0.0,0.188
+WP_054300628.1,GCF_009709395.1,secretada/periplasmica,variable,conjugal transfer protein TraH,460,0.098,0.0,0.188
+WP_054300629.1,GCF_009709395.1,OMP (barril beta),variable,conjugal transfer protein TraG N-terminal domain-containing protein,929,0.098,0.0,0.188
+WP_054300631.1,GCF_009709395.1,membrana con PS,variable,complement resistance protein TraT,247,0.098,0.0,0.188
+WP_054300635.1,GCF_009709395.1,secretada/periplasmica,variable,DsbA family protein,249,0.098,0.0,0.188
+WP_075273541.1,GCF_009709395.1,OMP (barril beta),variable,OmpW family outer membrane protein,39,0.12,0.0,0.229
+WP_230384655.1,GCF_009709395.1,secretada/periplasmica,variable,conjugal transfer pilus assembly protein TraU,323,0.467,0.727,0.229
+WP_418312533.1,GCF_009709395.1,secretada/periplasmica,core-ambos,tetratricopeptide repeat protein,129,0.989,0.977,1.0
+WP_016209696.1,GCF_009709415.1,membrana con PS,variable,efflux RND transporter periplasmic adaptor subunit,312,0.565,0.136,0.958
+WP_054300539.1,GCF_009709415.1,secretada/periplasmica,variable,SGNH/GDSL hydrolase family protein,447,0.141,0.0,0.271
+WP_155084823.1,GCF_009709415.1,secretada/periplasmica,variable,hypothetical protein,159,0.011,0.0,0.021
+WP_036771442.1,GCF_009709435.1,membrana con PS,core-ambos,PilW family protein,261,1.0,1.0,1.0
+WP_172673413.1,GCF_009709475.1,membrana con PS,variable,protein-disulfide reductase DsbD,591,0.946,0.886,1.0
+WP_230384823.1,GCF_009709475.1,secretada/periplasmica,variable,hypothetical protein,70,0.054,0.0,0.104
+WP_155066327.1,GCF_009709495.1,secretada/periplasmica,core-ambos,S1C family serine protease,366,1.0,1.0,1.0
+WP_155066380.1,GCF_009709495.1,secretada/periplasmica,core-ambos,delta-class carbonic anhydrase,254,0.989,0.977,1.0
+WP_155067233.1,GCF_009709495.1,secretada/periplasmica,variable,hypothetical protein,64,0.043,0.091,0.0
+WP_155067314.1,GCF_009709495.1,secretada/periplasmica,core-ambos,hypothetical protein,131,1.0,1.0,1.0
+WP_155067393.1,GCF_009709495.1,OMP (barril beta),variable,hypothetical protein,60,0.011,0.023,0.0
+WP_155068836.1,GCF_009709495.1,secretada/periplasmica,variable,Rz1-like lysis system protein LysC,83,0.054,0.091,0.021
+WP_155068923.1,GCF_009709495.1,secretada/periplasmica,variable,Rz1-like lysis system protein LysC,105,0.011,0.023,0.0
+WP_196215342.1,GCF_009709495.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,203,0.022,0.045,0.0
+WP_196215406.1,GCF_009709495.1,secretada/periplasmica,variable,transporter substrate-binding domain-containing protein,157,0.022,0.045,0.0
+WP_196215448.1,GCF_009709495.1,secretada/periplasmica,variable,peptide ABC transporter substrate-binding protein,515,0.076,0.136,0.021
+WP_230388707.1,GCF_009709495.1,secretada/periplasmica,variable,hypothetical protein,244,0.293,0.614,0.0
+WP_230388888.1,GCF_009709495.1,secretada/periplasmica,variable,outer membrane protein transport protein,70,0.011,0.023,0.0
+WP_230389069.1,GCF_009709495.1,membrana con PS,variable,hypothetical protein,72,0.011,0.023,0.0
+WP_155067882.1,GCF_009709515.1,secretada/periplasmica,variable,ComEA family DNA-binding protein,101,0.391,0.818,0.0
+WP_155085108.1,GCF_009709515.1,membrana con PS,variable,hypothetical protein,239,0.011,0.023,0.0
+WP_155085126.1,GCF_009709515.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,169,0.022,0.045,0.0
+WP_155085189.1,GCF_009709515.1,secretada/periplasmica,variable,protein-disulfide reductase DsbD N-terminal domain-containing protein,116,0.011,0.023,0.0
+WP_155085276.1,GCF_009709515.1,secretada/periplasmica,variable,hypothetical protein,203,0.033,0.068,0.0
+WP_155085296.1,GCF_009709515.1,secretada/periplasmica,variable,hypothetical protein,104,0.011,0.023,0.0
+WP_230389564.1,GCF_009709515.1,secretada/periplasmica,core-ambos,DotD/TraH family lipoprotein,157,0.989,0.977,1.0
+WP_230389583.1,GCF_009709515.1,secretada/periplasmica,variable,hypothetical protein,193,0.011,0.023,0.0
+WP_230389703.1,GCF_009709515.1,secretada/periplasmica,variable,SurA N-terminal domain-containing protein,200,0.011,0.023,0.0
+WP_155066678.1,GCF_009709535.1,secretada/periplasmica,solo-LF89,hypothetical protein,279,0.457,0.955,0.0
+WP_155079626.1,GCF_009709535.1,secretada/periplasmica,variable,hypothetical protein,419,0.065,0.136,0.0
+WP_196214967.1,GCF_009709535.1,secretada/periplasmica,solo-EM90,substrate-binding periplasmic protein,277,0.565,0.091,1.0
+WP_230389862.1,GCF_009709535.1,OMP (barril beta),core-ambos,YjbH domain-containing protein,251,1.0,1.0,1.0
+WP_230389937.1,GCF_009709535.1,secretada/periplasmica,core-ambos,YcfL family protein,120,1.0,1.0,1.0
+WP_155073352.1,GCF_009724885.1,secretada/periplasmica,solo-LF89,copper chaperone PCu(A)C domain-containing protein,147,0.446,0.932,0.0
+WP_196214249.1,GCF_009724885.1,secretada/periplasmica,variable,hypothetical protein,196,0.413,0.864,0.0
+WP_155079564.1,GCF_009724905.1,OMP (barril beta),variable,LbtU family siderophore porin,435,0.033,0.068,0.0
+WP_155079706.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,118,0.022,0.045,0.0
+WP_155080001.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,115,0.022,0.045,0.0
+WP_155080021.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,88,0.033,0.068,0.0
+WP_155080292.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,1100,0.033,0.068,0.0
+WP_155080851.1,GCF_009724905.1,secretada/periplasmica,variable,acetate and sugar kinases/Hsc70/actin family protein,392,0.576,0.136,0.979
+WP_155081057.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,157,0.033,0.068,0.0
+WP_155081149.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,168,0.033,0.068,0.0
+WP_155081166.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,130,0.033,0.068,0.0
+WP_155081276.1,GCF_009724905.1,membrana con PS,variable,hypothetical protein,56,0.033,0.068,0.0
+WP_155081288.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,224,0.033,0.068,0.0
+WP_155081334.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,117,0.033,0.068,0.0
+WP_155081652.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,757,0.033,0.068,0.0
+WP_155081802.1,GCF_009724905.1,OMP (barril beta),variable,hypothetical protein,96,0.033,0.068,0.0
+WP_155081894.1,GCF_009724905.1,secretada/periplasmica,variable,HAD family acid phosphatase,237,0.033,0.068,0.0
+WP_155081996.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,177,0.022,0.045,0.0
+WP_155589548.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,139,0.033,0.068,0.0
+WP_155589592.1,GCF_009724905.1,membrana con PS,variable,hypothetical protein,483,0.033,0.068,0.0
+WP_196214917.1,GCF_009724905.1,OMP (barril beta),core-ambos,outer membrane beta-barrel protein,201,0.989,1.0,0.979
+WP_196214970.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,57,0.033,0.068,0.0
+WP_196215176.1,GCF_009724905.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,1099,0.033,0.068,0.0
+WP_230389551.1,GCF_009724905.1,membrana con PS,variable,tyrosine-protein phosphatase,145,0.033,0.068,0.0
+WP_230389654.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,280,0.033,0.068,0.0
+WP_230389839.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,81,0.033,0.068,0.0
+WP_230389936.1,GCF_009724905.1,secretada/periplasmica,core-ambos,CsgG/HfaB family protein,325,0.989,0.977,1.0
+WP_230390008.1,GCF_009724905.1,OMP (barril beta),core-ambos,outer membrane protein,207,1.0,1.0,1.0
+WP_230390193.1,GCF_009724905.1,secretada/periplasmica,variable,enterotoxin A family protein,305,0.033,0.068,0.0
+WP_230396781.1,GCF_009724905.1,membrana con PS,variable,MFS transporter,352,0.033,0.068,0.0
+WP_230396784.1,GCF_009724905.1,OMP (barril beta),variable,TonB-dependent receptor plug domain-containing protein,490,0.022,0.045,0.0
+WP_230874426.1,GCF_009724905.1,secretada/periplasmica,core-ambos,phospholipase D-like domain-containing protein,202,1.0,1.0,1.0
+WP_230874436.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,231,0.011,0.023,0.0
+WP_230874479.1,GCF_009724905.1,secretada/periplasmica,variable,hypothetical protein,64,0.011,0.023,0.0
+WP_230874489.1,GCF_009724905.1,secretada/periplasmica,variable,fimbrial biogenesis chaperone,232,0.946,0.909,0.979
+WP_230874501.1,GCF_009724905.1,secretada/periplasmica,core-ambos,thioredoxin fold domain-containing protein,192,0.989,1.0,0.979
+WP_282434955.1,GCF_009724905.1,OMP (barril beta),variable,OmpW family outer membrane protein,76,0.033,0.068,0.0
+WP_282435008.1,GCF_009724905.1,OMP (barril beta),variable,hypothetical protein,44,0.022,0.045,0.0
+WP_348983432.1,GCF_009724905.1,OMP (barril beta),variable,TonB-dependent receptor domain-containing protein,189,0.022,0.045,0.0
+WP_017377392.1,GCF_010092545.1,membrana con PS,variable,efflux RND transporter periplasmic adaptor subunit,198,0.163,0.341,0.0
+WP_017377909.1,GCF_010092545.1,secretada/periplasmica,core-ambos,lipoprotein insertase outer membrane protein LolB,191,1.0,1.0,1.0
+WP_162038698.1,GCF_010092545.1,secretada/periplasmica,variable,hypothetical protein,302,0.033,0.045,0.021
+WP_162038701.1,GCF_010092545.1,OMP (barril beta),variable,autotransporter domain-containing protein,102,0.011,0.023,0.0
+WP_230382449.1,GCF_010092545.1,membrana con PS,core-ambos,ubiquinol oxidase subunit II,276,1.0,1.0,1.0
+WP_231117404.1,GCF_010092545.1,secretada/periplasmica,variable,hypothetical protein,131,0.033,0.068,0.0
+WP_238396882.1,GCF_010092545.1,secretada/periplasmica,core-ambos,YHYH protein,303,0.989,0.977,1.0
+WP_027242945.1,GCF_010092565.1,secretada/periplasmica,variable,hypothetical protein,171,0.402,0.841,0.0
+WP_036772023.1,GCF_010092565.1,OMP (barril beta),core-ambos,translocation/assembly module TamB domain-containing protein,1082,0.978,0.977,0.979
+WP_047927192.1,GCF_010092565.1,secretada/periplasmica,core-ambos,flagellar basal body L-ring protein FlgH,219,1.0,1.0,1.0
+WP_048876242.1,GCF_010092565.1,secretada/periplasmica,variable,gp53-like domain-containing protein,125,0.37,0.773,0.0
+WP_069971688.1,GCF_010092565.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,368,0.054,0.114,0.0
+WP_080963636.1,GCF_010092565.1,secretada/periplasmica,variable,ester cyclase,71,0.163,0.341,0.0
+WP_144420843.1,GCF_010092565.1,secretada/periplasmica,variable,DUF1561 family protein,627,0.076,0.159,0.0
+WP_155046576.1,GCF_010092565.1,secretada/periplasmica,solo-LF89,WD40 repeat domain-containing protein,314,0.478,0.977,0.021
+WP_155048031.1,GCF_010092565.1,secretada/periplasmica,variable,hypothetical protein,121,0.946,0.886,1.0
+WP_162039031.1,GCF_010092565.1,membrana con PS,variable,hypothetical protein,71,0.022,0.045,0.0
+WP_162039045.1,GCF_010092565.1,secretada/periplasmica,variable,flagellar basal body-associated FliL family protein,140,0.533,0.977,0.125
+WP_162039052.1,GCF_010092565.1,secretada/periplasmica,variable,thiol:disulfide interchange protein DsbG,259,0.957,0.909,1.0
+WP_162039109.1,GCF_010092565.1,secretada/periplasmica,variable,TolB-like translocation protein,450,0.022,0.045,0.0
+WP_162039113.1,GCF_010092565.1,secretada/periplasmica,variable,hypothetical protein,118,0.011,0.023,0.0
+WP_162039138.1,GCF_010092565.1,secretada/periplasmica,variable,hypothetical protein,416,0.011,0.023,0.0
+WP_162039143.1,GCF_010092565.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,167,0.011,0.023,0.0
+WP_162039144.1,GCF_010092565.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,188,0.011,0.023,0.0
+WP_162039147.1,GCF_010092565.1,OMP (barril beta),variable,hypothetical protein,83,0.011,0.023,0.0
+WP_230382603.1,GCF_010092565.1,membrana con PS,variable,BatD family protein,526,0.946,0.909,0.979
+WP_230382977.1,GCF_010092565.1,OMP (barril beta),core-ambos,LbtU family siderophore porin,402,1.0,1.0,1.0
+WP_230387436.1,GCF_010092565.1,secretada/periplasmica,core-ambos,outer membrane protein assembly factor BamD,230,0.989,0.977,1.0
+WP_230391826.1,GCF_010092565.1,secretada/periplasmica,core-ambos,OmpA family protein,198,1.0,1.0,1.0
+WP_238396886.1,GCF_010092565.1,secretada/periplasmica,core-ambos,metallophosphoesterase,403,0.989,0.977,1.0
+WP_238401230.1,GCF_010092565.1,secretada/periplasmica,core-ambos,LysM peptidoglycan-binding domain-containing protein,598,0.989,0.977,1.0
+WP_238401238.1,GCF_010092565.1,secretada/periplasmica,variable,hypothetical protein,115,0.011,0.023,0.0
+WP_238401255.1,GCF_010092565.1,secretada/periplasmica,core-ambos,Do family serine endopeptidase,412,1.0,1.0,1.0
+WP_238401280.1,GCF_010092565.1,membrana con PS,variable,cytochrome d ubiquinol oxidase subunit II,161,0.011,0.023,0.0
+WP_274382481.1,GCF_010092565.1,secretada/periplasmica,variable,TAXI family TRAP transporter solute-binding subunit,138,0.011,0.023,0.0
+WP_075273345.1,GCF_010092585.1,secretada/periplasmica,core-ambos,ABC transporter substrate-binding protein,344,0.989,1.0,0.979
+WP_075285937.1,GCF_010092585.1,secretada/periplasmica,variable,hypothetical protein,226,0.043,0.0,0.083
+WP_155047264.1,GCF_010092585.1,OMP (barril beta),variable,OmpW/AlkL family protein,119,0.033,0.0,0.062
+WP_162034408.1,GCF_010092585.1,secretada/periplasmica,variable,hypothetical protein,138,0.022,0.0,0.042
+WP_162034440.1,GCF_010092585.1,secretada/periplasmica,variable,C1 family peptidase,175,0.011,0.0,0.021
+WP_162034454.1,GCF_010092585.1,membrana con PS,variable,efflux RND transporter periplasmic adaptor subunit,137,0.011,0.0,0.021
+WP_162034473.1,GCF_010092585.1,secretada/periplasmica,variable,hypothetical protein,409,0.011,0.0,0.021
+WP_162034523.1,GCF_010092585.1,secretada/periplasmica,variable,TipJ family phage tail tip protein,451,0.011,0.0,0.021
+WP_238397471.1,GCF_010092585.1,secretada/periplasmica,core-ambos,SH3 domain-containing protein,512,0.989,0.977,1.0
+WP_238397521.1,GCF_010092585.1,secretada/periplasmica,variable,hypothetical protein,78,0.011,0.0,0.021
+WP_036780001.1,GCF_012272975.1,secretada/periplasmica,variable,hypothetical protein,87,0.13,0.0,0.25
+WP_054300263.1,GCF_012272975.1,secretada/periplasmica,variable,hypothetical protein,146,0.652,0.864,0.458
+WP_054300326.1,GCF_012272975.1,secretada/periplasmica,variable,hypothetical protein,154,0.685,0.886,0.5
+WP_054300506.1,GCF_012272975.1,OMP (barril beta),variable,hypothetical protein,135,0.239,0.0,0.458
+WP_082303813.1,GCF_012272975.1,secretada/periplasmica,core-ambos,ATP-dependent zinc protease family protein,160,0.989,0.977,1.0
+WP_144019198.1,GCF_012272975.1,secretada/periplasmica,core-ambos,hypothetical protein,180,1.0,1.0,1.0
+WP_155047040.1,GCF_012272975.1,secretada/periplasmica,variable,hypothetical protein,223,0.12,0.0,0.229
+WP_155047075.1,GCF_012272975.1,OMP (barril beta),variable,hypothetical protein,306,0.13,0.0,0.25
+WP_168183164.1,GCF_012272975.1,secretada/periplasmica,variable,chorismate mutase,103,0.011,0.0,0.021
+WP_168183172.1,GCF_012272975.1,secretada/periplasmica,core-ambos,tetratricopeptide repeat protein,227,0.989,0.977,1.0
+WP_168183306.1,GCF_012272975.1,secretada/periplasmica,variable,hypothetical protein,102,0.011,0.0,0.021
+WP_168183324.1,GCF_012272975.1,secretada/periplasmica,variable,hypothetical protein,162,0.011,0.0,0.021
+WP_230383255.1,GCF_012272975.1,membrana con PS,variable,hypothetical protein,150,0.12,0.0,0.229
+WP_230383366.1,GCF_012272975.1,membrana con PS,variable,queuosine precursor transporter,200,0.152,0.0,0.292
+WP_230383409.1,GCF_012272975.1,OMP (barril beta),variable,OmpW/AlkL family protein,145,0.12,0.0,0.229
+WP_230383428.1,GCF_012272975.1,OMP (barril beta),variable,OmpW/AlkL family protein,87,0.087,0.0,0.167
+WP_230387326.1,GCF_012272975.1,secretada/periplasmica,core-ambos,WD40 repeat domain-containing protein,334,1.0,1.0,1.0
+WP_246868237.1,GCF_012272975.1,secretada/periplasmica,variable,hypothetical protein,67,0.011,0.0,0.021
+WP_282599844.1,GCF_012272975.1,membrana con PS,variable,undecaprenyl-diphosphate phosphatase,94,0.011,0.0,0.021
+WP_188322462.1,GCF_014622645.1,secretada/periplasmica,variable,S9 family peptidase,608,0.826,0.864,0.792
+WP_188322503.1,GCF_014622645.1,secretada/periplasmica,solo-EM90,hypothetical protein,115,0.533,0.068,0.958
+WP_238358183.1,GCF_014622645.1,secretada/periplasmica,variable,polysaccharide biosynthesis/export family protein,166,0.011,0.0,0.021
+WP_238358189.1,GCF_014622645.1,membrana con PS,core-ambos,polysaccharide biosynthesis/export family protein,326,1.0,1.0,1.0
+WP_017375952.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,67,0.402,0.841,0.0
+WP_017376070.1,GCF_023008185.1,secretada/periplasmica,core-ambos,hypothetical protein,50,1.0,1.0,1.0
+WP_017376325.1,GCF_023008185.1,secretada/periplasmica,core-ambos,peptidyl-prolyl cis-trans isomerase SurA,422,0.978,0.955,1.0
+WP_017376416.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,56,0.217,0.455,0.0
+WP_017376998.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,248,0.402,0.841,0.0
+WP_017377118.1,GCF_023008185.1,secretada/periplasmica,variable,Spy/CpxP family protein refolding chaperone,150,0.413,0.864,0.0
+WP_017377430.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,189,0.402,0.841,0.0
+WP_017377696.1,GCF_023008185.1,OMP (barril beta),variable,hypothetical protein,179,0.413,0.864,0.0
+WP_017378092.1,GCF_023008185.1,secretada/periplasmica,variable,DUF3757 domain-containing protein,154,0.413,0.864,0.0
+WP_017378249.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,579,0.402,0.841,0.0
+WP_027242614.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,176,0.402,0.841,0.0
+WP_027242805.1,GCF_023008185.1,secretada/periplasmica,variable,coiled-coil domain-containing protein,1108,0.391,0.818,0.0
+WP_027242872.1,GCF_023008185.1,secretada/periplasmica,variable,formylglycine-generating enzyme family protein,285,0.413,0.864,0.0
+WP_027242873.1,GCF_023008185.1,OMP (barril beta),variable,hypothetical protein,909,0.413,0.864,0.0
+WP_027243077.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,253,0.402,0.841,0.0
+WP_027243125.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,97,0.348,0.727,0.0
+WP_036772137.1,GCF_023008185.1,secretada/periplasmica,variable,ABC transporter substrate-binding protein,186,0.402,0.841,0.0
+WP_036774087.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,107,0.413,0.864,0.0
+WP_036774927.1,GCF_023008185.1,secretada/periplasmica,solo-LF89,hypothetical protein,156,0.435,0.909,0.0
+WP_047927369.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,160,0.413,0.864,0.0
+WP_065653728.1,GCF_023008185.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,228,0.413,0.864,0.0
+WP_075275281.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,78,0.413,0.864,0.0
+WP_146619481.1,GCF_023008185.1,OMP (barril beta),variable,hypothetical protein,198,0.413,0.864,0.0
+WP_155046614.1,GCF_023008185.1,secretada/periplasmica,variable,C1 family peptidase,223,0.391,0.818,0.0
+WP_157894731.1,GCF_023008185.1,secretada/periplasmica,core-ambos,copper chaperone PCu(A)C,126,0.989,1.0,0.979
+WP_162287770.1,GCF_023008185.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,250,0.989,0.977,1.0
+WP_196426507.1,GCF_023008185.1,secretada/periplasmica,solo-LF89,phospholipase D family nuclease,159,0.478,1.0,0.0
+WP_230382375.1,GCF_023008185.1,OMP (barril beta),core-ambos,TonB-dependent receptor family protein,720,1.0,1.0,1.0
+WP_230382438.1,GCF_023008185.1,secretada/periplasmica,core-ambos,D-alanyl-D-alanine carboxypeptidase/D-alanyl-D-alanine endopeptidase,470,1.0,1.0,1.0
+WP_230382459.1,GCF_023008185.1,membrana con PS,core-ambos,TraB/TrbI/VirB10 family type IV secretion system protein,386,1.0,1.0,1.0
+WP_230382470.1,GCF_023008185.1,secretada/periplasmica,variable,hypothetical protein,94,0.163,0.341,0.0
+WP_230382504.1,GCF_023008185.1,secretada/periplasmica,core-ambos,BON domain-containing protein,184,0.989,0.977,1.0
+WP_230382525.1,GCF_023008185.1,secretada/periplasmica,core-ambos,hypothetical protein,174,0.967,0.977,0.958
+WP_230382585.1,GCF_023008185.1,secretada/periplasmica,core-ambos,DUF4402 domain-containing protein,241,1.0,1.0,1.0
+WP_257721267.1,GCF_023008185.1,OMP (barril beta),variable,hypothetical protein,44,0.413,0.864,0.0
+WP_054300366.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,137,0.261,0.0,0.5
+WP_122940295.1,GCF_043950285.2,OMP (barril beta),variable,LbtU family siderophore porin,432,0.011,0.0,0.021
+WP_122941092.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,158,0.011,0.0,0.021
+WP_122941401.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,166,0.011,0.0,0.021
+WP_122941545.1,GCF_043950285.2,secretada/periplasmica,variable,formylglycine-generating enzyme family protein,265,0.011,0.0,0.021
+WP_122941724.1,GCF_043950285.2,OMP (barril beta),variable,hypothetical protein,551,0.011,0.0,0.021
+WP_122941920.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,1120,0.011,0.0,0.021
+WP_122942076.1,GCF_043950285.2,secretada/periplasmica,variable,C1 family peptidase,370,0.011,0.0,0.021
+WP_122942365.1,GCF_043950285.2,membrana con PS,variable,hypothetical protein,403,0.011,0.0,0.021
+WP_122942381.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,178,0.011,0.0,0.021
+WP_122942961.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,227,0.022,0.023,0.021
+WP_122943061.1,GCF_043950285.2,secretada/periplasmica,variable,DUF2608 domain-containing protein,294,0.957,0.909,1.0
+WP_122943324.1,GCF_043950285.2,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,240,0.011,0.0,0.021
+WP_231117322.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,82,0.022,0.0,0.042
+WP_395167782.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,114,0.011,0.0,0.021
+WP_395167807.1,GCF_043950285.2,secretada/periplasmica,variable,phospholipase D-like domain-containing protein,582,0.935,0.864,1.0
+WP_395167918.1,GCF_043950285.2,membrana con PS,variable,FimV/HubP family polar landmark protein,742,0.446,0.0,0.854
+WP_395167941.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,84,0.011,0.0,0.021
+WP_395168058.1,GCF_043950285.2,OMP (barril beta),variable,type IV pilus secretin PilQ,293,0.435,0.864,0.042
+WP_395168065.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,117,0.011,0.0,0.021
+WP_395168072.1,GCF_043950285.2,membrana con PS,variable,hypothetical protein,68,0.011,0.0,0.021
+WP_395168117.1,GCF_043950285.2,secretada/periplasmica,variable,C1 family peptidase,373,0.967,0.932,1.0
+WP_395168184.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,234,0.011,0.0,0.021
+WP_395168350.1,GCF_043950285.2,secretada/periplasmica,core-ambos,DUF2066 domain-containing protein,336,0.989,0.977,1.0
+WP_395168392.1,GCF_043950285.2,OMP (barril beta),variable,hypothetical protein,911,0.011,0.0,0.021
+WP_395168393.1,GCF_043950285.2,secretada/periplasmica,variable,formylglycine-generating enzyme family protein,265,0.011,0.0,0.021
+WP_395168397.1,GCF_043950285.2,secretada/periplasmica,variable,substrate-binding periplasmic protein,239,0.011,0.0,0.021
+WP_395168591.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,331,0.011,0.0,0.021
+WP_395168618.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,115,0.011,0.0,0.021
+WP_395168626.1,GCF_043950285.2,secretada/periplasmica,variable,hypothetical protein,400,0.011,0.0,0.021
+WP_395168676.1,GCF_043950285.2,secretada/periplasmica,core-ambos,SEL1-like repeat protein,450,0.989,0.977,1.0
+WP_016210558.1,GCF_045039505.1,secretada/periplasmica,core-ambos,hypothetical protein,251,1.0,1.0,1.0
+WP_016210779.1,GCF_045039505.1,secretada/periplasmica,variable,SGNH/GDSL hydrolase family protein,309,0.239,0.0,0.458
+WP_016211398.1,GCF_045039505.1,membrana con PS,variable,hypothetical protein,95,0.522,0.0,1.0
+WP_016211773.1,GCF_045039505.1,secretada/periplasmica,variable,hypothetical protein,224,0.457,0.0,0.875
+WP_016212318.1,GCF_045039505.1,OMP (barril beta),solo-EM90,hypothetical protein,143,0.522,0.0,1.0
+WP_032126136.1,GCF_045039505.1,secretada/periplasmica,variable,hypothetical protein,181,0.217,0.0,0.417
+WP_032126192.1,GCF_045039505.1,OMP (barril beta),core-ambos,LPS-assembly protein LptD,833,0.989,0.977,1.0
+WP_054300509.1,GCF_045039505.1,secretada/periplasmica,variable,hypothetical protein,65,0.446,0.0,0.854
+WP_075273617.1,GCF_045039505.1,secretada/periplasmica,core-ambos,penicillin-binding protein activator LpoB,198,1.0,1.0,1.0
+WP_129556569.1,GCF_045039505.1,secretada/periplasmica,variable,hypothetical protein,69,0.424,0.0,0.812
+WP_230383329.1,GCF_045039505.1,secretada/periplasmica,core-ambos,hypothetical protein,83,1.0,1.0,1.0
+WP_405115068.1,GCF_045039505.1,secretada/periplasmica,core-ambos,transglycosylase SLT domain-containing protein,191,0.989,1.0,0.979
+WP_064004006.1,GCF_047948315.1,OMP (barril beta),variable,outer membrane protein,202,0.0,0.0,0.0
+WP_064004007.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,246,0.0,0.0,0.0
+WP_064004063.1,GCF_047948315.1,secretada/periplasmica,core-ambos,D-alanyl-D-alanine carboxypeptidase family protein,423,0.989,0.977,1.0
+WP_064004072.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,96,0.0,0.0,0.0
+WP_064004139.1,GCF_047948315.1,secretada/periplasmica,core-ambos,phosphodiester glycosidase family protein,262,1.0,1.0,1.0
+WP_064004205.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,60,0.0,0.0,0.0
+WP_064004433.1,GCF_047948315.1,secretada/periplasmica,variable,DUF3757 domain-containing protein,152,0.0,0.0,0.0
+WP_064004540.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,166,0.0,0.0,0.0
+WP_064004652.1,GCF_047948315.1,secretada/periplasmica,core-ambos,glycoside hydrolase family 3 N-terminal domain-containing protein,387,0.989,0.977,1.0
+WP_064004719.1,GCF_047948315.1,secretada/periplasmica,variable,YHYH protein,339,0.0,0.0,0.0
+WP_064004721.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,110,0.0,0.0,0.0
+WP_064004777.1,GCF_047948315.1,membrana con PS,variable,hypothetical protein,110,0.0,0.0,0.0
+WP_064004910.1,GCF_047948315.1,membrana con PS,variable,GspH/FimT family protein,177,0.0,0.0,0.0
+WP_064004916.1,GCF_047948315.1,OMP (barril beta),variable,hypothetical protein,125,0.0,0.0,0.0
+WP_064005015.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,264,0.0,0.0,0.0
+WP_064005132.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,95,0.0,0.0,0.0
+WP_064005272.1,GCF_047948315.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,229,0.978,0.955,1.0
+WP_064005384.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,165,0.0,0.0,0.0
+WP_064005407.1,GCF_047948315.1,OMP (barril beta),variable,translocation/assembly module TamB domain-containing protein,1100,0.0,0.0,0.0
+WP_064005448.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,204,0.0,0.0,0.0
+WP_064005451.1,GCF_047948315.1,secretada/periplasmica,variable,formylglycine-generating enzyme family protein,245,0.0,0.0,0.0
+WP_064005452.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,93,0.0,0.0,0.0
+WP_064005457.1,GCF_047948315.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,168,0.0,0.0,0.0
+WP_064005460.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,142,0.0,0.0,0.0
+WP_064005475.1,GCF_047948315.1,OMP (barril beta),variable,hypothetical protein,429,0.0,0.0,0.0
+WP_064005500.1,GCF_047948315.1,secretada/periplasmica,variable,chorismate mutase,194,0.0,0.0,0.0
+WP_064005535.1,GCF_047948315.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,262,1.0,1.0,1.0
+WP_064005601.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,447,0.0,0.0,0.0
+WP_064005661.1,GCF_047948315.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,237,0.0,0.0,0.0
+WP_064005689.1,GCF_047948315.1,secretada/periplasmica,variable,glycosyl hydrolase family 18 protein,287,0.033,0.068,0.0
+WP_064005699.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,94,0.065,0.136,0.0
+WP_064005795.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,68,0.0,0.0,0.0
+WP_064005803.1,GCF_047948315.1,membrana con PS,variable,BatD family protein,567,0.0,0.0,0.0
+WP_064005863.1,GCF_047948315.1,secretada/periplasmica,core-ambos,BufA1 family periplasmic bufferin-type metallophore,84,1.0,1.0,1.0
+WP_064005914.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,223,0.0,0.0,0.0
+WP_064006021.1,GCF_047948315.1,OMP (barril beta),core-ambos,hypothetical protein,101,1.0,1.0,1.0
+WP_064006047.1,GCF_047948315.1,OMP (barril beta),variable,autotransporter outer membrane beta-barrel domain-containing protein,1114,0.0,0.0,0.0
+WP_064006083.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,196,0.0,0.0,0.0
+WP_064006143.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,225,0.0,0.0,0.0
+WP_064006168.1,GCF_047948315.1,secretada/periplasmica,core-ambos,FimV/HubP family polar landmark protein,182,0.989,0.977,1.0
+WP_064006186.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,188,0.0,0.0,0.0
+WP_064006237.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,98,0.0,0.0,0.0
+WP_064006268.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,367,0.0,0.0,0.0
+WP_064006283.1,GCF_047948315.1,membrana con PS,variable,hypothetical protein,74,0.0,0.0,0.0
+WP_064006333.1,GCF_047948315.1,secretada/periplasmica,variable,phospholipase D-like domain-containing protein,574,0.87,0.909,0.833
+WP_064006338.1,GCF_047948315.1,membrana con PS,variable,hypothetical protein,133,0.0,0.0,0.0
+WP_064006350.1,GCF_047948315.1,secretada/periplasmica,variable,phospholipase D-like domain-containing protein,581,0.033,0.068,0.0
+WP_064006384.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,86,0.0,0.0,0.0
+WP_064006388.1,GCF_047948315.1,OMP (barril beta),variable,outer membrane protein,215,0.0,0.0,0.0
+WP_064006509.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,65,0.0,0.0,0.0
+WP_082884232.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,273,0.0,0.0,0.0
+WP_082884275.1,GCF_047948315.1,secretada/periplasmica,variable,LPS translocon maturation chaperone LptM,43,0.0,0.0,0.0
+WP_082884305.1,GCF_047948315.1,secretada/periplasmica,variable,copper chaperone PCu(A)C,175,0.0,0.0,0.0
+WP_082884425.1,GCF_047948315.1,OMP (barril beta),variable,outer membrane protein,195,0.967,0.932,1.0
+WP_131811988.1,GCF_047948315.1,secretada/periplasmica,variable,DUF4124 domain-containing protein,185,0.0,0.0,0.0
+WP_131812023.1,GCF_047948315.1,secretada/periplasmica,variable,C1 family peptidase,370,0.0,0.0,0.0
+WP_131812067.1,GCF_047948315.1,membrana con PS,variable,hypothetical protein,200,0.0,0.0,0.0
+WP_157883627.1,GCF_047948315.1,membrana con PS,solo-LF89,hypothetical protein,305,0.446,0.909,0.021
+WP_157883644.1,GCF_047948315.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,272,0.0,0.0,0.0
+WP_157883650.1,GCF_047948315.1,membrana con PS,variable,queuosine precursor transporter,237,0.402,0.841,0.0
+WP_157883653.1,GCF_047948315.1,membrana con PS,variable,AsmA-like C-terminal region-containing protein,477,0.0,0.0,0.0
+WP_157883667.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,58,0.0,0.0,0.0
+WP_157883680.1,GCF_047948315.1,OMP (barril beta),variable,hypothetical protein,1072,0.0,0.0,0.0
+WP_157883685.1,GCF_047948315.1,OMP (barril beta),variable,hypothetical protein,545,0.0,0.0,0.0
+WP_416430556.1,GCF_047948315.1,secretada/periplasmica,core-ambos,hypothetical protein,155,1.0,1.0,1.0
+WP_416430561.1,GCF_047948315.1,membrana con PS,core-ambos,hypothetical protein,97,1.0,1.0,1.0
+WP_416430562.1,GCF_047948315.1,membrana con PS,variable,PilW family protein,282,0.0,0.0,0.0
+WP_416430584.1,GCF_047948315.1,OMP (barril beta),core-ambos,phospholipase A,320,1.0,1.0,1.0
+WP_416430601.1,GCF_047948315.1,OMP (barril beta),core-ambos,OmpA family protein,324,1.0,1.0,1.0
+WP_416430639.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,107,0.0,0.0,0.0
+WP_416430640.1,GCF_047948315.1,secretada/periplasmica,variable,phospholipase D-like domain-containing protein,118,0.0,0.0,0.0
+WP_416430692.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,54,0.0,0.0,0.0
+WP_416430753.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,114,0.0,0.0,0.0
+WP_416430757.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,118,0.0,0.0,0.0
+WP_416430823.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,189,0.0,0.0,0.0
+WP_416430853.1,GCF_047948315.1,secretada/periplasmica,variable,DNA/RNA non-specific endonuclease,123,0.0,0.0,0.0
+WP_416430909.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,233,0.0,0.0,0.0
+WP_416430920.1,GCF_047948315.1,secretada/periplasmica,variable,complement resistance protein TraT,122,0.0,0.0,0.0
+WP_416430931.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,113,0.109,0.0,0.208
+WP_416430966.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,69,0.0,0.0,0.0
+WP_416430972.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,99,0.0,0.0,0.0
+WP_416430986.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,67,0.0,0.0,0.0
+WP_416430993.1,GCF_047948315.1,secretada/periplasmica,variable,transporter substrate-binding domain-containing protein,143,0.0,0.0,0.0
+WP_416431004.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,191,0.0,0.0,0.0
+WP_416431034.1,GCF_047948315.1,OMP (barril beta),core-ambos,DUF481 domain-containing protein,254,0.989,0.977,1.0
+WP_416431041.1,GCF_047948315.1,secretada/periplasmica,variable,glycerophosphodiester phosphodiesterase family protein,99,0.0,0.0,0.0
+WP_416431063.1,GCF_047948315.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,241,0.989,0.977,1.0
+WP_416431099.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,167,0.0,0.0,0.0
+WP_416431150.1,GCF_047948315.1,membrana con PS,variable,hypothetical protein,135,0.065,0.136,0.0
+WP_416431151.1,GCF_047948315.1,membrana con PS,core-ambos,hypothetical protein,305,0.989,0.977,1.0
+WP_416431154.1,GCF_047948315.1,secretada/periplasmica,variable,hypothetical protein,110,0.0,0.0,0.0
+WP_416431156.1,GCF_047948315.1,membrana con PS,variable,FimV/HubP family polar landmark protein,816,0.0,0.0,0.0
+WP_155066384.1,GCF_051133355.1,membrana con PS,core-ambos,hypothetical protein,74,0.989,1.0,0.979
+WP_155066948.1,GCF_051133355.1,OMP (barril beta),core-ambos,OmpP1/FadL family transporter,391,1.0,1.0,1.0
+WP_155067202.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,110,0.435,0.909,0.0
+WP_155067277.1,GCF_051133355.1,secretada/periplasmica,core-ambos,head GIN domain-containing protein,268,0.978,0.955,1.0
+WP_155067361.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,68,0.467,0.977,0.0
+WP_155067780.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,81,0.022,0.045,0.0
+WP_155068598.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,195,0.478,1.0,0.0
+WP_155068956.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,188,0.022,0.045,0.0
+WP_155068967.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,146,0.022,0.045,0.0
+WP_230388615.1,GCF_051133355.1,OMP (barril beta),variable,outer membrane protein,128,0.054,0.114,0.0
+WP_434746356.1,GCF_051133355.1,secretada/periplasmica,variable,"TipJ family phage tail tip protein, partial",325,0.011,0.023,0.0
+WP_434746358.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,173,0.011,0.023,0.0
+WP_434746408.1,GCF_051133355.1,secretada/periplasmica,variable,DUF3757 domain-containing protein,143,0.065,0.136,0.0
+WP_434746436.1,GCF_051133355.1,OMP (barril beta),core-ambos,OmpP1/FadL family transporter,361,0.989,1.0,0.979
+WP_434746438.1,GCF_051133355.1,secretada/periplasmica,variable,DUF2608 domain-containing protein,195,0.033,0.068,0.0
+WP_434746552.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,97,0.641,0.25,1.0
+WP_434746560.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,167,0.022,0.045,0.0
+WP_434746607.1,GCF_051133355.1,secretada/periplasmica,core-ambos,ABC transporter substrate-binding protein,308,0.989,0.977,1.0
+WP_434746636.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,91,0.011,0.023,0.0
+WP_434746646.1,GCF_051133355.1,secretada/periplasmica,variable,"hypothetical protein, partial",61,0.022,0.045,0.0
+WP_434746699.1,GCF_051133355.1,secretada/periplasmica,variable,hypothetical protein,131,0.413,0.841,0.021
+WP_434746778.1,GCF_051133355.1,secretada/periplasmica,variable,"hypothetical protein, partial",142,0.022,0.045,0.0
+WP_017378274.1,GCF_051133375.1,secretada/periplasmica,core-ambos,hypothetical protein,92,1.0,1.0,1.0
+WP_064004325.1,GCF_051133375.1,membrana con PS,solo-LF89,hypothetical protein,136,0.457,0.932,0.021
+WP_155066292.1,GCF_051133375.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,267,0.957,0.909,1.0
+WP_155066346.1,GCF_051133375.1,OMP (barril beta),variable,LbtU family siderophore porin,429,0.033,0.068,0.0
+WP_155066373.1,GCF_051133375.1,secretada/periplasmica,core-ambos,LPS translocon maturation chaperone LptM,43,0.967,0.955,0.979
+WP_155066486.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,149,0.957,0.932,0.979
+WP_155066681.1,GCF_051133375.1,secretada/periplasmica,solo-LF89,hypothetical protein,157,0.435,0.909,0.0
+WP_155066687.1,GCF_051133375.1,secretada/periplasmica,solo-LF89,DUF4402 domain-containing protein,142,0.489,1.0,0.021
+WP_155066701.1,GCF_051133375.1,secretada/periplasmica,variable,Spy/CpxP family protein refolding chaperone,150,0.065,0.136,0.0
+WP_155066708.1,GCF_051133375.1,OMP (barril beta),core-ambos,DUF481 domain-containing protein,323,0.989,0.977,1.0
+WP_155066740.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,200,0.065,0.136,0.0
+WP_155066753.1,GCF_051133375.1,OMP (barril beta),variable,hypothetical protein,117,0.478,1.0,0.0
+WP_155067406.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,137,0.435,0.909,0.0
+WP_155067410.1,GCF_051133375.1,secretada/periplasmica,variable,chorismate mutase,203,0.576,0.136,0.979
+WP_155067466.1,GCF_051133375.1,secretada/periplasmica,core-ambos,DNA/RNA non-specific endonuclease,274,1.0,1.0,1.0
+WP_155067681.1,GCF_051133375.1,membrana con PS,core-ambos,type IV pilus assembly protein FimV,441,1.0,1.0,1.0
+WP_155067751.1,GCF_051133375.1,secretada/periplasmica,core-ambos,hypothetical protein,129,1.0,1.0,1.0
+WP_155067810.1,GCF_051133375.1,secretada/periplasmica,variable,TipJ family phage tail tip protein,227,0.043,0.068,0.021
+WP_155068101.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,184,0.098,0.205,0.0
+WP_155068155.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,148,0.935,0.955,0.917
+WP_155068688.1,GCF_051133375.1,secretada/periplasmica,variable,peptide-methionine (R)-S-oxide reductase MsrB,149,0.707,0.932,0.5
+WP_155068958.1,GCF_051133375.1,secretada/periplasmica,variable,DUF4402 domain-containing protein,144,0.033,0.068,0.0
+WP_155069129.1,GCF_051133375.1,OMP (barril beta),variable,hypothetical protein,85,0.033,0.068,0.0
+WP_155081720.1,GCF_051133375.1,secretada/periplasmica,variable,transporter substrate-binding domain-containing protein,257,0.043,0.091,0.0
+WP_196215396.1,GCF_051133375.1,secretada/periplasmica,variable,DNA/RNA non-specific endonuclease,264,0.435,0.909,0.0
+WP_196215466.1,GCF_051133375.1,secretada/periplasmica,core-ambos,outer membrane protein assembly factor BamB,404,1.0,1.0,1.0
+WP_230388624.1,GCF_051133375.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,286,0.043,0.068,0.021
+WP_230388630.1,GCF_051133375.1,secretada/periplasmica,variable,sphingomyelin phosphodiesterase,516,0.957,0.909,1.0
+WP_230388710.1,GCF_051133375.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,201,0.989,0.977,1.0
+WP_230388917.1,GCF_051133375.1,secretada/periplasmica,core-ambos,LolA family protein,227,1.0,1.0,1.0
+WP_434746348.1,GCF_051133375.1,secretada/periplasmica,core-ambos,hypothetical protein,249,1.0,1.0,1.0
+WP_434746466.1,GCF_051133375.1,secretada/periplasmica,core-ambos,hypothetical protein,182,0.989,0.977,1.0
+WP_434746635.1,GCF_051133375.1,secretada/periplasmica,variable,C1 family peptidase,370,0.065,0.136,0.0
+WP_434746685.1,GCF_051133375.1,OMP (barril beta),variable,"hypothetical protein, partial",116,0.022,0.045,0.0
+WP_434764460.1,GCF_051133375.1,secretada/periplasmica,solo-LF89,hypothetical protein,316,0.446,0.932,0.0
+WP_434764470.1,GCF_051133375.1,secretada/periplasmica,core-ambos,alpha/beta fold hydrolase,306,0.989,1.0,0.979
+WP_434764489.1,GCF_051133375.1,secretada/periplasmica,core-ambos,tol-pal system protein YbgF,308,1.0,1.0,1.0
+WP_434764692.1,GCF_051133375.1,OMP (barril beta),core-ambos,outer membrane protein assembly factor BamA,791,0.978,0.977,0.979
+WP_434764706.1,GCF_051133375.1,secretada/periplasmica,variable,DUF2608 domain-containing protein,147,0.011,0.023,0.0
+WP_434764782.1,GCF_051133375.1,secretada/periplasmica,variable,DUF1561 family protein,458,0.011,0.023,0.0
+WP_434764826.1,GCF_051133375.1,membrana con PS,variable,queuosine precursor transporter,261,0.413,0.045,0.75
+WP_434764854.1,GCF_051133375.1,secretada/periplasmica,variable,SGNH/GDSL hydrolase family protein,650,0.022,0.023,0.021
+WP_434764889.1,GCF_051133375.1,secretada/periplasmica,variable,DsbA family protein,248,0.38,0.75,0.042
+WP_434764911.1,GCF_051133375.1,secretada/periplasmica,core-ambos,hypothetical protein,215,1.0,1.0,1.0
+WP_434765028.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,227,0.033,0.068,0.0
+WP_434765033.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,141,0.022,0.023,0.021
+WP_434765087.1,GCF_051133375.1,OMP (barril beta),variable,OmpW family outer membrane protein,132,0.033,0.068,0.0
+WP_434765116.1,GCF_051133375.1,secretada/periplasmica,core-ambos,type IV pilus biogenesis/stability protein PilW,196,1.0,1.0,1.0
+WP_434765153.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,43,0.011,0.023,0.0
+WP_434765171.1,GCF_051133375.1,secretada/periplasmica,solo-LF89,substrate-binding periplasmic protein,237,0.446,0.932,0.0
+WP_434765177.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,135,0.011,0.023,0.0
+WP_434765178.1,GCF_051133375.1,OMP (barril beta),variable,MipA/OmpV family protein,175,0.043,0.091,0.0
+WP_434765240.1,GCF_051133375.1,OMP (barril beta),variable,hypothetical protein,380,0.011,0.023,0.0
+WP_434765241.1,GCF_051133375.1,OMP (barril beta),variable,hypothetical protein,126,0.011,0.023,0.0
+WP_434765254.1,GCF_051133375.1,secretada/periplasmica,variable,transporter substrate-binding domain-containing protein,81,0.033,0.068,0.0
+WP_434765262.1,GCF_051133375.1,secretada/periplasmica,core-ambos,superoxide dismutase family protein,166,0.989,0.977,1.0
+WP_434765280.1,GCF_051133375.1,secretada/periplasmica,variable,TipJ family phage tail tip protein,589,0.043,0.068,0.021
+WP_434765294.1,GCF_051133375.1,secretada/periplasmica,variable,SGNH/GDSL hydrolase family protein,483,0.054,0.091,0.021
+WP_434765324.1,GCF_051133375.1,secretada/periplasmica,variable,hypothetical protein,151,0.011,0.023,0.0
+WP_434765326.1,GCF_051133375.1,secretada/periplasmica,variable,CC0125/CC1285 family lipoprotein,167,0.011,0.023,0.0
+WP_434765376.1,GCF_051133375.1,secretada/periplasmica,variable,"hypothetical protein, partial",61,0.011,0.023,0.0
+WP_434765417.1,GCF_051133375.1,secretada/periplasmica,variable,"enterotoxin A family protein, partial",150,0.011,0.023,0.0
+WP_434765429.1,GCF_051133375.1,secretada/periplasmica,variable,"glycosyl hydrolase family 18 protein, partial",187,0.033,0.068,0.0
+WP_016209303.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,157,0.522,0.0,1.0
+WP_016209305.1,GCF_055812415.1,secretada/periplasmica,core-ambos,SGNH/GDSL hydrolase family protein,336,1.0,1.0,1.0
+WP_016209381.1,GCF_055812415.1,secretada/periplasmica,core-ambos,OmpH family outer membrane protein,177,0.989,0.977,1.0
+WP_016209441.1,GCF_055812415.1,secretada/periplasmica,core-ambos,Tol-Pal system beta propeller repeat protein TolB,450,1.0,1.0,1.0
+WP_016209508.1,GCF_055812415.1,secretada/periplasmica,core-ambos,flagellar protein MotY,296,0.989,0.977,1.0
+WP_016209510.1,GCF_055812415.1,secretada/periplasmica,variable,type VI secretion system lipoprotein TssJ,145,0.957,0.909,1.0
+WP_016209617.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,132,1.0,1.0,1.0
+WP_016209632.1,GCF_055812415.1,secretada/periplasmica,core-ambos,lipoprotein,144,0.989,0.977,1.0
+WP_016209672.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,141,0.989,1.0,0.979
+WP_016209676.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DotH/IcmK family type IV secretion protein,279,1.0,1.0,1.0
+WP_016209686.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,165,0.239,0.045,0.417
+WP_016209695.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DotD/TraH family lipoprotein,167,1.0,1.0,1.0
+WP_016209715.1,GCF_055812415.1,membrana con PS,core-ambos,TrbC/VirB2 family protein,118,1.0,1.0,1.0
+WP_016209722.1,GCF_055812415.1,secretada/periplasmica,core-ambos,TrbG/VirB9 family P-type conjugative transfer protein,347,1.0,1.0,1.0
+WP_016209826.1,GCF_055812415.1,secretada/periplasmica,core-ambos,glycerophosphodiester phosphodiesterase family protein,340,1.0,1.0,1.0
+WP_016209842.1,GCF_055812415.1,secretada/periplasmica,variable,flagellar basal body-associated FliL family protein,129,0.967,0.932,1.0
+WP_016209843.1,GCF_055812415.1,secretada/periplasmica,variable,sphingomyelin phosphodiesterase,315,0.902,0.818,0.979
+WP_016209887.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,163,1.0,1.0,1.0
+WP_016209894.1,GCF_055812415.1,secretada/periplasmica,core-ambos,Spy/CpxP family protein refolding chaperone,163,0.989,0.977,1.0
+WP_016209896.1,GCF_055812415.1,OMP (barril beta),core-ambos,outer membrane beta-barrel protein,189,1.0,1.0,1.0
+WP_016209912.1,GCF_055812415.1,secretada/periplasmica,core-ambos,protease inhibitor I42 family protein,165,1.0,1.0,1.0
+WP_016209930.1,GCF_055812415.1,membrana con PS,core-ambos,preprotein translocase subunit YajC,117,0.989,0.977,1.0
+WP_016209966.1,GCF_055812415.1,membrana con PS,core-ambos,hypothetical protein,341,0.989,0.977,1.0
+WP_016210008.1,GCF_055812415.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,251,0.989,1.0,0.979
+WP_016210010.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,hypothetical protein,58,0.554,0.068,1.0
+WP_016210084.1,GCF_055812415.1,membrana con PS,core-ambos,MetQ/NlpA family ABC transporter substrate-binding protein,278,0.989,1.0,0.979
+WP_016210142.1,GCF_055812415.1,secretada/periplasmica,core-ambos,ABC transporter substrate-binding protein,326,0.978,0.977,0.979
+WP_016210154.1,GCF_055812415.1,secretada/periplasmica,variable,HAD family acid phosphatase,230,0.587,0.136,1.0
+WP_016210161.1,GCF_055812415.1,secretada/periplasmica,core-ambos,BufA1 family periplasmic bufferin-type metallophore,84,1.0,1.0,1.0
+WP_016210190.1,GCF_055812415.1,OMP (barril beta),core-ambos,hypothetical protein,291,1.0,1.0,1.0
+WP_016210226.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DUF4402 domain-containing protein,143,1.0,1.0,1.0
+WP_016210243.1,GCF_055812415.1,secretada/periplasmica,core-ambos,outer membrane family protein,176,1.0,1.0,1.0
+WP_016210252.1,GCF_055812415.1,OMP (barril beta),variable,hypothetical protein,123,0.522,0.0,1.0
+WP_016210273.1,GCF_055812415.1,secretada/periplasmica,core-ambos,flagellar basal body P-ring formation chaperone FlgA,235,1.0,1.0,1.0
+WP_016210279.1,GCF_055812415.1,secretada/periplasmica,core-ambos,flagellar basal body P-ring protein FlgI,388,1.0,1.0,1.0
+WP_016210332.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,T2 family ribonuclease,247,0.522,0.0,1.0
+WP_016210401.1,GCF_055812415.1,membrana con PS,core-ambos,endolytic transglycosylase MltG,350,0.989,0.977,1.0
+WP_016210458.1,GCF_055812415.1,secretada/periplasmica,variable,DUF2147 domain-containing protein,182,0.967,0.932,1.0
+WP_016210514.1,GCF_055812415.1,membrana con PS,core-ambos,hypothetical protein,417,0.989,0.977,1.0
+WP_016210546.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DNA/RNA non-specific endonuclease,254,1.0,1.0,1.0
+WP_016210551.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,60,1.0,1.0,1.0
+WP_016210577.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,96,1.0,1.0,1.0
+WP_016210681.1,GCF_055812415.1,secretada/periplasmica,core-ambos,penicillin-binding protein activator,595,1.0,1.0,1.0
+WP_016210701.1,GCF_055812415.1,membrana con PS,core-ambos,efflux RND transporter periplasmic adaptor subunit,354,0.989,1.0,0.979
+WP_016210710.1,GCF_055812415.1,secretada/periplasmica,core-ambos,FKBP-type peptidyl-prolyl cis-trans isomerase,259,1.0,1.0,1.0
+WP_016210748.1,GCF_055812415.1,secretada/periplasmica,core-ambos,transglycosylase SLT domain-containing protein,651,0.989,0.977,1.0
+WP_016210795.1,GCF_055812415.1,secretada/periplasmica,core-ambos,ABC transporter substrate-binding protein,323,1.0,1.0,1.0
+WP_016210800.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DsbA family protein,275,1.0,1.0,1.0
+WP_016210814.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,65,0.946,0.886,1.0
+WP_016210915.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DUF4402 domain-containing protein,154,0.989,1.0,0.979
+WP_016211058.1,GCF_055812415.1,membrana con PS,core-ambos,GspH/FimT family protein,177,1.0,1.0,1.0
+WP_016211092.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,430,1.0,1.0,1.0
+WP_016211200.1,GCF_055812415.1,secretada/periplasmica,core-ambos,S41 family peptidase,435,1.0,1.0,1.0
+WP_016211235.1,GCF_055812415.1,secretada/periplasmica,variable,DUF4402 domain-containing protein,145,0.967,0.932,1.0
+WP_016211269.1,GCF_055812415.1,membrana con PS,core-ambos,DUF748 domain-containing protein,261,0.978,0.955,1.0
+WP_016211344.1,GCF_055812415.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,272,0.587,0.136,1.0
+WP_016211350.1,GCF_055812415.1,membrana con PS,core-ambos,ubiquinol oxidase subunit II,312,0.989,0.977,1.0
+WP_016211366.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,95,0.522,0.0,1.0
+WP_016211390.1,GCF_055812415.1,secretada/periplasmica,variable,M4 family metallopeptidase,590,0.587,0.136,1.0
+WP_016211395.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,111,0.25,0.0,0.479
+WP_016211416.1,GCF_055812415.1,secretada/periplasmica,core-ambos,N-acetylmuramoyl-L-alanine amidase,416,0.978,0.955,1.0
+WP_016211455.1,GCF_055812415.1,OMP (barril beta),core-ambos,porin family protein,485,0.989,0.977,1.0
+WP_016211473.1,GCF_055812415.1,membrana con PS,variable,hypothetical protein,199,0.957,0.932,0.979
+WP_016211620.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,174,0.511,0.0,0.979
+WP_016211645.1,GCF_055812415.1,membrana con PS,variable,queuosine precursor transporter,249,0.261,0.0,0.5
+WP_016211655.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,137,1.0,1.0,1.0
+WP_016211662.1,GCF_055812415.1,secretada/periplasmica,variable,C1 family peptidase,370,0.5,0.0,0.958
+WP_016211940.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,110,0.5,0.0,0.958
+WP_016212005.1,GCF_055812415.1,secretada/periplasmica,core-ambos,gamma-glutamyltransferase,586,1.0,1.0,1.0
+WP_016212008.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,hypothetical protein,232,0.522,0.023,0.979
+WP_016212327.1,GCF_055812415.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,261,1.0,1.0,1.0
+WP_016212475.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,68,0.261,0.0,0.5
+WP_027242550.1,GCF_055812415.1,membrana con PS,variable,complement resistance protein TraT,247,0.37,0.727,0.042
+WP_027242554.1,GCF_055812415.1,secretada/periplasmica,variable,conjugal transfer protein TraF,163,0.37,0.727,0.042
+WP_032126330.1,GCF_055812415.1,secretada/periplasmica,core-ambos,TAXI family TRAP transporter solute-binding subunit,319,1.0,1.0,1.0
+WP_032126425.1,GCF_055812415.1,OMP (barril beta),core-ambos,outer membrane protein,198,1.0,1.0,1.0
+WP_032126553.1,GCF_055812415.1,membrana con PS,core-ambos,sodium:proton antiporter NhaD,473,0.978,0.955,1.0
+WP_032126574.1,GCF_055812415.1,secretada/periplasmica,core-ambos,SEL1-like repeat protein,125,1.0,1.0,1.0
+WP_032126606.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,173,0.261,0.0,0.5
+WP_032126715.1,GCF_055812415.1,secretada/periplasmica,core-ambos,substrate-binding periplasmic protein,271,0.978,0.977,0.979
+WP_032126730.1,GCF_055812415.1,secretada/periplasmica,core-ambos,RT0821/Lpp0805 family surface protein,162,1.0,1.0,1.0
+WP_032126799.1,GCF_055812415.1,secretada/periplasmica,variable,DNA/RNA non-specific endonuclease,270,0.435,0.0,0.833
+WP_032126841.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,68,0.967,0.932,1.0
+WP_036773367.1,GCF_055812415.1,secretada/periplasmica,variable,type-F conjugative transfer system pilin assembly protein TraF,270,0.38,0.75,0.042
+WP_036773372.1,GCF_055812415.1,secretada/periplasmica,variable,type-F conjugative transfer system pilin assembly protein TrbC,221,0.359,0.705,0.042
+WP_051307317.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,97,0.989,0.977,1.0
+WP_051307362.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,283,1.0,1.0,1.0
+WP_051929536.1,GCF_055812415.1,secretada/periplasmica,variable,type-F conjugative transfer system secretin TraK,234,0.37,0.727,0.042
+WP_052104618.1,GCF_055812415.1,membrana con PS,core-ambos,prepilin-type N-terminal cleavage/methylation domain-containing protein,139,0.989,1.0,0.979
+WP_052106244.1,GCF_055812415.1,membrana con PS,variable,type IV conjugative transfer system pilin TraA,105,0.37,0.727,0.042
+WP_054300167.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,115,0.957,0.909,1.0
+WP_054300686.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,144,0.228,0.023,0.417
+WP_059372266.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,hypothetical protein,161,0.543,0.068,0.979
+WP_075273540.1,GCF_055812415.1,secretada/periplasmica,core-ambos,hypothetical protein,203,1.0,1.0,1.0
+WP_075273576.1,GCF_055812415.1,secretada/periplasmica,core-ambos,CsiV family protein,242,0.989,0.977,1.0
+WP_075273751.1,GCF_055812415.1,secretada/periplasmica,variable,phospholipase D-like domain-containing protein,576,0.25,0.0,0.479
+WP_080664822.1,GCF_055812415.1,membrana con PS,core-ambos,flagellar type III secretion system pore protein FliP,249,0.978,0.955,1.0
+WP_129556465.1,GCF_055812415.1,secretada/periplasmica,core-ambos,lipopolysaccharide transport periplasmic protein LptA,190,0.989,0.977,1.0
+WP_129556477.1,GCF_055812415.1,secretada/periplasmica,core-ambos,D-alanyl-D-alanine carboxypeptidase family protein,493,1.0,1.0,1.0
+WP_129556514.1,GCF_055812415.1,OMP (barril beta),core-ambos,fimbria/pilus outer membrane usher protein,818,1.0,1.0,1.0
+WP_129556610.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DUF4823 domain-containing protein,192,1.0,1.0,1.0
+WP_155274439.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,53,0.076,0.114,0.042
+WP_162034439.1,GCF_055812415.1,secretada/periplasmica,core-ambos,DUF3530 family protein,287,0.989,0.977,1.0
+WP_164997259.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,hypothetical protein,48,0.554,0.068,1.0
+WP_230383317.1,GCF_055812415.1,secretada/periplasmica,core-ambos,BufA2 family periplasmic bufferin-type metallophore,119,1.0,1.0,1.0
+WP_230384827.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,acid phosphatase AphA,236,0.554,0.068,1.0
+WP_231124682.1,GCF_055812415.1,secretada/periplasmica,core-ambos,LPS-assembly lipoprotein LptE,157,1.0,1.0,1.0
+WP_473470210.1,GCF_055812415.1,secretada/periplasmica,variable,copper resistance system multicopper oxidase,506,0.011,0.0,0.021
+WP_473470212.1,GCF_055812415.1,OMP (barril beta),variable,copper resistance protein B,228,0.011,0.0,0.021
+WP_473470216.1,GCF_055812415.1,secretada/periplasmica,variable,ComEA family DNA-binding protein,91,0.011,0.0,0.021
+WP_473470313.1,GCF_055812415.1,membrana con PS,variable,TrbC/VirB2 family protein,97,0.011,0.0,0.021
+WP_473470319.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,68,0.011,0.0,0.021
+WP_473470321.1,GCF_055812415.1,secretada/periplasmica,variable,TrbJ/VirB5 family protein,245,0.011,0.0,0.021
+WP_473470323.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,54,0.011,0.0,0.021
+WP_473470325.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,111,0.011,0.0,0.021
+WP_473470331.1,GCF_055812415.1,secretada/periplasmica,variable,TrbG/VirB9 family P-type conjugative transfer protein,253,0.011,0.0,0.021
+WP_473470347.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,203,0.011,0.0,0.021
+WP_473470372.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,substrate-binding periplasmic protein,132,0.522,0.0,1.0
+WP_473470519.1,GCF_055812415.1,secretada/periplasmica,variable,YbhB/YbcL family Raf kinase inhibitor-like protein,148,0.587,0.136,1.0
+WP_473470653.1,GCF_055812415.1,OMP (barril beta),variable,OmpW/AlkL family protein,220,0.402,0.0,0.771
+WP_473470761.1,GCF_055812415.1,secretada/periplasmica,variable,"hypothetical protein, partial",81,0.054,0.0,0.104
+WP_473470818.1,GCF_055812415.1,secretada/periplasmica,variable,"murein L,D-transpeptidase catalytic domain-containing protein",131,0.272,0.0,0.521
+WP_473470836.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,87,0.076,0.0,0.146
+WP_473470971.1,GCF_055812415.1,secretada/periplasmica,variable,"hypothetical protein, partial",174,0.011,0.0,0.021
+WP_473471048.1,GCF_055812415.1,OMP (barril beta),core-ambos,LbtU family siderophore porin,403,1.0,1.0,1.0
+WP_473471119.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,hypothetical protein,146,0.522,0.023,0.979
+WP_473471161.1,GCF_055812415.1,secretada/periplasmica,solo-EM90,hypothetical protein,174,0.489,0.0,0.938
+WP_473471175.1,GCF_055812415.1,OMP (barril beta),variable,"hypothetical protein, partial",77,0.022,0.0,0.042
+WP_473471177.1,GCF_055812415.1,secretada/periplasmica,variable,substrate-binding periplasmic protein,211,0.489,0.886,0.125
+WP_473471233.1,GCF_055812415.1,secretada/periplasmica,variable,hypothetical protein,105,0.239,0.0,0.458
+WP_473471390.1,GCF_055812415.1,secretada/periplasmica,variable,"hypothetical protein, partial",70,0.011,0.0,0.021

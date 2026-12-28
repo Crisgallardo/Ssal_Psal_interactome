@@ -47,3 +47,5 @@ Thumbs.db
 
 # Dashboard construido
 _site/
+!results/psalmonis_surfaceome_ids.csv
+!results/ssalar_receptores_ids.csv
