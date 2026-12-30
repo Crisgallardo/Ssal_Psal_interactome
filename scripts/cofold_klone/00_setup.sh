@@ -50,7 +50,7 @@ source "$(conda info --base)/etc/profile.d/conda.sh"
 env_ok() {
     [ -x "$ENV_PATH/bin/python" ] && \
     [ -x "$ENV_PATH/bin/boltz" ] && \
-    "$ENV_PATH/bin/python" -c "import torch, boltz" >/dev/null 2>&1
+    "$ENV_PATH/bin/python" -c "import torch, boltz; from cuequivariance_torch.primitives.triangle import triangle_multiplicative_update" >/dev/null 2>&1
 }
 
 if env_ok; then
@@ -64,7 +64,8 @@ else
     echo "creating $ENV_PATH"
     conda create -p "$ENV_PATH" -y python=3.11 pip
     "$ENV_PATH/bin/pip" install --upgrade pip
-    "$ENV_PATH/bin/pip" install "boltz[cuda]"
+    # Pin torch<2.16: PyTorch 2.16 removed torch.jit.script, breaking cuequivariance_ops_torch
+    "$ENV_PATH/bin/pip" install "torch<2.16" "boltz[cuda]"
     "$ENV_PATH/bin/pip" install numpy scipy biopython
 fi
 
