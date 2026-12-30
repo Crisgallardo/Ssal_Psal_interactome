@@ -1,0 +1,182 @@
+chain_id,acc,clase,producto,L,sp_uniprot,up_acc,sp_heuristico,sp_conf,sp_referencia,sp_fuente
+psal_WP_017376423.1,WP_017376423.1,MPS,vWA domain-containing protein,686,,,,0.0,0,ninguno
+psal_WP_243464096.1,WP_243464096.1,SEC,transglycosylase SLT domain-containing protein,174,,,20.0,alta,20,heuristico
+psal_WP_243464246.1,WP_243464246.1,SEC,hypothetical protein,222,,,,0.0,0,ninguno
+psal_WP_243464261.1,WP_243464261.1,SEC,ABC transporter substrate-binding protein,519,,,29.0,alta,29,heuristico
+psal_WP_279379863.1,WP_279379863.1,SEC,lytic murein transglycosylase B,305,,,22.0,alta,22,heuristico
+psal_WP_216598480.1,WP_216598480.1,MPS,asmA-like family protein,456,,,18.0,alta,18,heuristico
+psal_WP_196296562.1,WP_196296562.1,SEC,glucosaminidase domain-containing protein,212,,,19.0,media,19,heuristico
+psal_WP_230675811.1,WP_230675811.1,MPS,DUF3750 domain-containing protein,240,,,,0.0,0,ninguno
+psal_WP_231118350.1,WP_231118350.1,SEC,thioredoxin domain-containing protein,279,,,,0.0,0,ninguno
+psal_WP_075285981.1,WP_075285981.1,OMP,TolC family outer membrane protein,476,,,22.0,alta,22,heuristico
+psal_WP_075274950.1,WP_075274950.1,SEC,hypothetical protein,162,,,22.0,alta,22,heuristico
+psal_WP_231117286.1,WP_231117286.1,SEC,hypothetical protein,89,,,,0.0,0,ninguno
+psal_WP_231117389.1,WP_231117389.1,SEC,hypothetical protein,234,,,,0.0,0,ninguno
+psal_WP_231117400.1,WP_231117400.1,OMP,beta strand repeat-containing protein,1343,,,,0.0,0,ninguno
+psal_WP_144420822.1,WP_144420822.1,SEC,outer membrane protein assembly factor BamE,113,,,23.0,alta,23,heuristico
+psal_WP_082304081.1,WP_082304081.1,SEC,efflux RND transporter periplasmic adaptor subunit,415,,,31.0,alta,31,heuristico
+psal_WP_231139312.1,WP_231139312.1,SEC,"L,D-transpeptidase family protein",255,,,25.0,alta,25,heuristico
+psal_WP_231139342.1,WP_231139342.1,SEC,glycoside hydrolase family 17 protein,285,,,27.0,media,27,heuristico
+psal_WP_231139357.1,WP_231139357.1,SEC,hypothetical protein,134,,,23.0,alta,23,heuristico
+psal_WP_231139604.1,WP_231139604.1,MPS,hypothetical protein,115,,,,0.0,0,ninguno
+psal_WP_207209312.1,WP_207209312.1,SEC,COG3014 family protein,383,,,27.0,alta,27,heuristico
+psal_WP_242506524.1,WP_242506524.1,OMP,autotransporter assembly complex protein TamA,544,,,,0.0,0,ninguno
+psal_WP_277986238.1,WP_277986238.1,SEC,D-alanyl-D-alanine carboxypeptidase/D-alanyl-D-alanine endopeptidase,402,,,25.0,alta,25,heuristico
+psal_WP_122940540.1,WP_122940540.1,SEC,MlaA family lipoprotein,262,,,35.0,alta,35,heuristico
+psal_WP_230384232.1,WP_230384232.1,OMP,TolC family outer membrane protein,415,,,,0.0,0,ninguno
+psal_WP_230384289.1,WP_230384289.1,SEC,MlaC/ttg2D family ABC transporter substrate-binding protein,203,,,,0.0,0,ninguno
+psal_WP_155066175.1,WP_155066175.1,OMP,outer membrane protein,200,,,,0.0,0,ninguno
+psal_WP_418312533.1,WP_418312533.1,SEC,tetratricopeptide repeat protein,129,,,32.0,media,32,heuristico
+psal_WP_036771442.1,WP_036771442.1,MPS,PilW family protein,261,,,35.0,alta,35,heuristico
+psal_WP_155066327.1,WP_155066327.1,SEC,S1C family serine protease,366,,,37.0,alta,37,heuristico
+psal_WP_155066380.1,WP_155066380.1,SEC,delta-class carbonic anhydrase,254,,,,0.0,0,ninguno
+psal_WP_155067314.1,WP_155067314.1,SEC,hypothetical protein,131,,,,0.0,0,ninguno
+psal_WP_230389564.1,WP_230389564.1,SEC,DotD/TraH family lipoprotein,157,,,,0.0,0,ninguno
+psal_WP_230389862.1,WP_230389862.1,OMP,YjbH domain-containing protein,251,,,,0.0,0,ninguno
+psal_WP_230389937.1,WP_230389937.1,SEC,YcfL family protein,120,,,,0.0,0,ninguno
+psal_WP_196214917.1,WP_196214917.1,OMP,outer membrane beta-barrel protein,201,,,,0.0,0,ninguno
+psal_WP_230389936.1,WP_230389936.1,SEC,CsgG/HfaB family protein,325,,,,0.0,0,ninguno
+psal_WP_230390008.1,WP_230390008.1,OMP,outer membrane protein,207,,,22.0,alta,22,heuristico
+psal_WP_230874426.1,WP_230874426.1,SEC,phospholipase D-like domain-containing protein,202,,,,0.0,0,ninguno
+psal_WP_230874501.1,WP_230874501.1,SEC,thioredoxin fold domain-containing protein,192,,,,0.0,0,ninguno
+psal_WP_017377909.1,WP_017377909.1,SEC,lipoprotein insertase outer membrane protein LolB,191,,,,0.0,0,ninguno
+psal_WP_230382449.1,WP_230382449.1,MPS,ubiquinol oxidase subunit II,276,,,34.0,alta,34,heuristico
+psal_WP_238396882.1,WP_238396882.1,SEC,YHYH protein,303,,,,0.0,0,ninguno
+psal_WP_036772023.1,WP_036772023.1,OMP,translocation/assembly module TamB domain-containing protein,1082,,,17.0,media,17,heuristico
+psal_WP_047927192.1,WP_047927192.1,SEC,flagellar basal body L-ring protein FlgH,219,,,,0.0,0,ninguno
+psal_WP_230382977.1,WP_230382977.1,OMP,LbtU family siderophore porin,402,,,,0.0,0,ninguno
+psal_WP_230387436.1,WP_230387436.1,SEC,outer membrane protein assembly factor BamD,230,,,,0.0,0,ninguno
+psal_WP_230391826.1,WP_230391826.1,SEC,OmpA family protein,198,,,15.0,media,15,heuristico
+psal_WP_238396886.1,WP_238396886.1,SEC,metallophosphoesterase,403,,,,0.0,0,ninguno
+psal_WP_238401230.1,WP_238401230.1,SEC,LysM peptidoglycan-binding domain-containing protein,598,,,,0.0,0,ninguno
+psal_WP_238401255.1,WP_238401255.1,SEC,Do family serine endopeptidase,412,,,,0.0,0,ninguno
+psal_WP_075273345.1,WP_075273345.1,SEC,ABC transporter substrate-binding protein,344,,,,0.0,0,ninguno
+psal_WP_238397471.1,WP_238397471.1,SEC,SH3 domain-containing protein,512,,,,0.0,0,ninguno
+psal_WP_082303813.1,WP_082303813.1,SEC,ATP-dependent zinc protease family protein,160,,,,0.0,0,ninguno
+psal_WP_144019198.1,WP_144019198.1,SEC,hypothetical protein,180,,,,0.0,0,ninguno
+psal_WP_168183172.1,WP_168183172.1,SEC,tetratricopeptide repeat protein,227,,,20.0,media,20,heuristico
+psal_WP_230387326.1,WP_230387326.1,SEC,WD40 repeat domain-containing protein,334,,,21.0,alta,21,heuristico
+psal_WP_238358189.1,WP_238358189.1,MPS,polysaccharide biosynthesis/export family protein,326,,,19.0,alta,19,heuristico
+psal_WP_017376070.1,WP_017376070.1,SEC,hypothetical protein,50,,,24.0,media,24,heuristico
+psal_WP_017376325.1,WP_017376325.1,SEC,peptidyl-prolyl cis-trans isomerase SurA,422,,,23.0,media,23,heuristico
+psal_WP_157894731.1,WP_157894731.1,SEC,copper chaperone PCu(A)C,126,,,,0.0,0,ninguno
+psal_WP_162287770.1,WP_162287770.1,SEC,substrate-binding periplasmic protein,250,,,,0.0,0,ninguno
+psal_WP_230382375.1,WP_230382375.1,OMP,TonB-dependent receptor family protein,720,,,32.0,alta,32,heuristico
+psal_WP_230382438.1,WP_230382438.1,SEC,D-alanyl-D-alanine carboxypeptidase/D-alanyl-D-alanine endopeptidase,470,,,17.0,media,17,heuristico
+psal_WP_230382459.1,WP_230382459.1,MPS,TraB/TrbI/VirB10 family type IV secretion system protein,386,,,,0.0,0,ninguno
+psal_WP_230382504.1,WP_230382504.1,SEC,BON domain-containing protein,184,,,,0.0,0,ninguno
+psal_WP_230382525.1,WP_230382525.1,SEC,hypothetical protein,174,,,,0.0,0,ninguno
+psal_WP_230382585.1,WP_230382585.1,SEC,DUF4402 domain-containing protein,241,,,,0.0,0,ninguno
+psal_WP_395168350.1,WP_395168350.1,SEC,DUF2066 domain-containing protein,336,,,,0.0,0,ninguno
+psal_WP_395168676.1,WP_395168676.1,SEC,SEL1-like repeat protein,450,,,,0.0,0,ninguno
+psal_WP_016210558.1,WP_016210558.1,SEC,hypothetical protein,251,,,22.0,alta,22,heuristico
+psal_WP_032126192.1,WP_032126192.1,OMP,LPS-assembly protein LptD,833,,,21.0,media,21,heuristico
+psal_WP_075273617.1,WP_075273617.1,SEC,penicillin-binding protein activator LpoB,198,,,18.0,alta,18,heuristico
+psal_WP_230383329.1,WP_230383329.1,SEC,hypothetical protein,83,,,,0.0,0,ninguno
+psal_WP_405115068.1,WP_405115068.1,SEC,transglycosylase SLT domain-containing protein,191,,,32.0,alta,32,heuristico
+psal_WP_064004063.1,WP_064004063.1,SEC,D-alanyl-D-alanine carboxypeptidase family protein,423,,,29.0,alta,29,heuristico
+psal_WP_064004139.1,WP_064004139.1,SEC,phosphodiester glycosidase family protein,262,,,26.0,alta,26,heuristico
+psal_WP_064004652.1,WP_064004652.1,SEC,glycoside hydrolase family 3 N-terminal domain-containing protein,387,,,32.0,alta,32,heuristico
+psal_WP_064005272.1,WP_064005272.1,SEC,substrate-binding periplasmic protein,229,,,22.0,alta,22,heuristico
+psal_WP_064005535.1,WP_064005535.1,SEC,substrate-binding periplasmic protein,262,,,,0.0,0,ninguno
+psal_WP_064005863.1,WP_064005863.1,SEC,BufA1 family periplasmic bufferin-type metallophore,84,,,28.0,alta,28,heuristico
+psal_WP_064006021.1,WP_064006021.1,OMP,hypothetical protein,101,,,,0.0,0,ninguno
+psal_WP_064006168.1,WP_064006168.1,SEC,FimV/HubP family polar landmark protein,182,,,25.0,media,25,heuristico
+psal_WP_416430556.1,WP_416430556.1,SEC,hypothetical protein,155,,,,0.0,0,ninguno
+psal_WP_416430561.1,WP_416430561.1,MPS,hypothetical protein,97,,,,0.0,0,ninguno
+psal_WP_416430584.1,WP_416430584.1,OMP,phospholipase A,320,,,27.0,alta,27,heuristico
+psal_WP_416430601.1,WP_416430601.1,OMP,OmpA family protein,324,,,23.0,alta,23,heuristico
+psal_WP_416431034.1,WP_416431034.1,OMP,DUF481 domain-containing protein,254,,,,0.0,0,ninguno
+psal_WP_416431063.1,WP_416431063.1,SEC,substrate-binding periplasmic protein,241,,,24.0,media,24,heuristico
+psal_WP_416431151.1,WP_416431151.1,MPS,hypothetical protein,305,,,31.0,alta,31,heuristico
+psal_WP_155066384.1,WP_155066384.1,MPS,hypothetical protein,74,,,31.0,alta,31,heuristico
+psal_WP_155066948.1,WP_155066948.1,OMP,OmpP1/FadL family transporter,391,,,,0.0,0,ninguno
+psal_WP_155067277.1,WP_155067277.1,SEC,head GIN domain-containing protein,268,,,20.0,media,20,heuristico
+psal_WP_434746436.1,WP_434746436.1,OMP,OmpP1/FadL family transporter,361,,,,0.0,0,ninguno
+psal_WP_434746607.1,WP_434746607.1,SEC,ABC transporter substrate-binding protein,308,,,,0.0,0,ninguno
+psal_WP_017378274.1,WP_017378274.1,SEC,hypothetical protein,92,,,25.0,alta,25,heuristico
+psal_WP_155066373.1,WP_155066373.1,SEC,LPS translocon maturation chaperone LptM,43,,,23.0,alta,23,heuristico
+psal_WP_155066708.1,WP_155066708.1,OMP,DUF481 domain-containing protein,323,,,27.0,alta,27,heuristico
+psal_WP_155067466.1,WP_155067466.1,SEC,DNA/RNA non-specific endonuclease,274,,,20.0,alta,20,heuristico
+psal_WP_155067681.1,WP_155067681.1,MPS,type IV pilus assembly protein FimV,441,,,25.0,alta,25,heuristico
+psal_WP_155067751.1,WP_155067751.1,SEC,hypothetical protein,129,,,20.0,alta,20,heuristico
+psal_WP_196215466.1,WP_196215466.1,SEC,outer membrane protein assembly factor BamB,404,,,33.0,alta,33,heuristico
+psal_WP_230388710.1,WP_230388710.1,SEC,substrate-binding periplasmic protein,201,,,,0.0,0,ninguno
+psal_WP_230388917.1,WP_230388917.1,SEC,LolA family protein,227,,,,0.0,0,ninguno
+psal_WP_434746348.1,WP_434746348.1,SEC,hypothetical protein,249,,,,0.0,0,ninguno
+psal_WP_434746466.1,WP_434746466.1,SEC,hypothetical protein,182,,,,0.0,0,ninguno
+psal_WP_434764470.1,WP_434764470.1,SEC,alpha/beta fold hydrolase,306,,,,0.0,0,ninguno
+psal_WP_434764489.1,WP_434764489.1,SEC,tol-pal system protein YbgF,308,,,23.0,alta,23,heuristico
+psal_WP_434764692.1,WP_434764692.1,OMP,outer membrane protein assembly factor BamA,791,,,22.0,alta,22,heuristico
+psal_WP_434764911.1,WP_434764911.1,SEC,hypothetical protein,215,,,17.0,media,17,heuristico
+psal_WP_434765116.1,WP_434765116.1,SEC,type IV pilus biogenesis/stability protein PilW,196,,,18.0,media,18,heuristico
+psal_WP_434765262.1,WP_434765262.1,SEC,superoxide dismutase family protein,166,,,,0.0,0,ninguno
+psal_WP_016209305.1,WP_016209305.1,SEC,SGNH/GDSL hydrolase family protein,336,19.0,A0A9Q6LUU4,22.0,alta,19,uniprot
+psal_WP_016209381.1,WP_016209381.1,SEC,OmpH family outer membrane protein,177,0.0,A0A9Q5VDU6,17.0,alta,17,heuristico
+psal_WP_016209441.1,WP_016209441.1,SEC,Tol-Pal system beta propeller repeat protein TolB,450,28.0,A0A9Q5VJ99,26.0,alta,28,uniprot
+psal_WP_016209508.1,WP_016209508.1,SEC,flagellar protein MotY,296,24.0,A0A9Q5VCM6,22.0,media,24,uniprot
+psal_WP_016209617.1,WP_016209617.1,SEC,hypothetical protein,132,0.0,A0A9Q5VIH5,25.0,alta,25,heuristico
+psal_WP_016209632.1,WP_016209632.1,SEC,lipoprotein,144,26.0,A0A9Q5VK76,33.0,alta,26,uniprot
+psal_WP_016209672.1,WP_016209672.1,SEC,hypothetical protein,141,0.0,A0A9Q5VFB0,19.0,media,19,heuristico
+psal_WP_016209676.1,WP_016209676.1,SEC,DotH/IcmK family type IV secretion protein,279,19.0,A0A9Q5VIG7,26.0,media,19,uniprot
+psal_WP_016209695.1,WP_016209695.1,SEC,DotD/TraH family lipoprotein,167,18.0,A0A9Q5YLD7,18.0,alta,18,uniprot
+psal_WP_016209715.1,WP_016209715.1,MPS,TrbC/VirB2 family protein,118,0.0,A0A9Q5YJB9,36.0,alta,36,heuristico
+psal_WP_016209722.1,WP_016209722.1,SEC,TrbG/VirB9 family P-type conjugative transfer protein,347,21.0,A0A9Q5YJT6,26.0,media,21,uniprot
+psal_WP_016209826.1,WP_016209826.1,SEC,glycerophosphodiester phosphodiesterase family protein,340,0.0,A0A9Q6LS70,24.0,alta,24,heuristico
+psal_WP_016209887.1,WP_016209887.1,SEC,hypothetical protein,163,21.0,A0A9Q5YJL5,23.0,alta,21,uniprot
+psal_WP_016209894.1,WP_016209894.1,SEC,Spy/CpxP family protein refolding chaperone,163,0.0,A0A9Q5YGG6,25.0,alta,25,heuristico
+psal_WP_016209896.1,WP_016209896.1,OMP,outer membrane beta-barrel protein,189,0.0,A0A9Q5YJU7,23.0,alta,23,heuristico
+psal_WP_016209912.1,WP_016209912.1,SEC,protease inhibitor I42 family protein,165,,,37.0,alta,37,heuristico
+psal_WP_016209930.1,WP_016209930.1,MPS,preprotein translocase subunit YajC,117,0.0,A0A9Q5V9B1,22.0,alta,22,heuristico
+psal_WP_016209966.1,WP_016209966.1,MPS,hypothetical protein,341,27.0,A0A9Q5VCG0,27.0,alta,27,uniprot
+psal_WP_016210008.1,WP_016210008.1,SEC,substrate-binding periplasmic protein,251,22.0,A0A9Q5YH38,19.0,alta,22,uniprot
+psal_WP_016210084.1,WP_016210084.1,MPS,MetQ/NlpA family ABC transporter substrate-binding protein,278,0.0,A0A9Q5V9M1,26.0,alta,26,heuristico
+psal_WP_016210142.1,WP_016210142.1,SEC,ABC transporter substrate-binding protein,326,,,,0.0,0,ninguno
+psal_WP_016210161.1,WP_016210161.1,SEC,BufA1 family periplasmic bufferin-type metallophore,84,0.0,A0A9Q5YHU5,27.0,alta,27,heuristico
+psal_WP_016210190.1,WP_016210190.1,OMP,hypothetical protein,291,0.0,A0A9Q5VJM3,29.0,alta,29,heuristico
+psal_WP_016210226.1,WP_016210226.1,SEC,DUF4402 domain-containing protein,143,0.0,A0A9Q5YJP6,28.0,alta,28,heuristico
+psal_WP_016210243.1,WP_016210243.1,SEC,outer membrane family protein,176,0.0,A0A9Q5YG46,21.0,alta,21,heuristico
+psal_WP_016210273.1,WP_016210273.1,SEC,flagellar basal body P-ring formation chaperone FlgA,235,23.0,A0A9Q5VBS0,20.0,media,23,uniprot
+psal_WP_016210279.1,WP_016210279.1,SEC,flagellar basal body P-ring protein FlgI,388,0.0,A0A9Q5VBQ3,,0.0,0,ninguno
+psal_WP_016210401.1,WP_016210401.1,MPS,endolytic transglycosylase MltG,350,0.0,A0A9Q5VCN3,23.0,alta,23,heuristico
+psal_WP_016210514.1,WP_016210514.1,MPS,hypothetical protein,417,0.0,A0A9Q5VFN3,25.0,alta,25,heuristico
+psal_WP_016210546.1,WP_016210546.1,SEC,DNA/RNA non-specific endonuclease,254,0.0,A0A9Q6LJZ7,21.0,alta,21,heuristico
+psal_WP_016210551.1,WP_016210551.1,SEC,hypothetical protein,60,19.0,A0A9Q5VA02,19.0,alta,19,uniprot
+psal_WP_016210577.1,WP_016210577.1,SEC,hypothetical protein,96,0.0,A0A9Q5YL01,33.0,alta,33,heuristico
+psal_WP_016210681.1,WP_016210681.1,SEC,penicillin-binding protein activator,595,,,32.0,alta,32,heuristico
+psal_WP_016210701.1,WP_016210701.1,MPS,efflux RND transporter periplasmic adaptor subunit,354,0.0,A0A9Q5VHT4,29.0,alta,29,heuristico
+psal_WP_016210710.1,WP_016210710.1,SEC,FKBP-type peptidyl-prolyl cis-trans isomerase,259,0.0,A0A9Q6LMI1,21.0,alta,21,heuristico
+psal_WP_016210748.1,WP_016210748.1,SEC,transglycosylase SLT domain-containing protein,651,0.0,A0A9Q6LSV1,21.0,alta,21,heuristico
+psal_WP_016210795.1,WP_016210795.1,SEC,ABC transporter substrate-binding protein,323,0.0,A0A9Q5YJR3,24.0,alta,24,heuristico
+psal_WP_016210800.1,WP_016210800.1,SEC,DsbA family protein,275,,,22.0,alta,22,heuristico
+psal_WP_016210915.1,WP_016210915.1,SEC,DUF4402 domain-containing protein,154,0.0,A0A9Q5VIW2,23.0,alta,23,heuristico
+psal_WP_016211058.1,WP_016211058.1,MPS,GspH/FimT family protein,177,19.0,A0A9Q5YJY2,,0.0,19,uniprot
+psal_WP_016211092.1,WP_016211092.1,SEC,hypothetical protein,430,,,16.0,alta,16,heuristico
+psal_WP_016211200.1,WP_016211200.1,SEC,S41 family peptidase,435,0.0,A0A9Q6PR80,26.0,alta,26,heuristico
+psal_WP_016211269.1,WP_016211269.1,MPS,DUF748 domain-containing protein,261,,,25.0,alta,25,heuristico
+psal_WP_016211350.1,WP_016211350.1,MPS,ubiquinol oxidase subunit II,312,35.0,A0A9Q6LL13,38.0,alta,35,uniprot
+psal_WP_016211416.1,WP_016211416.1,SEC,N-acetylmuramoyl-L-alanine amidase,416,0.0,A0A9Q6LSK4,,0.0,0,ninguno
+psal_WP_016211455.1,WP_016211455.1,OMP,porin family protein,485,23.0,A0A9Q5VLU3,16.0,media,23,uniprot
+psal_WP_016211655.1,WP_016211655.1,SEC,hypothetical protein,137,22.0,A0A9Q5VIU1,22.0,alta,22,uniprot
+psal_WP_016212005.1,WP_016212005.1,SEC,gamma-glutamyltransferase,586,24.0,A0A9Q6LQ07,,0.0,24,uniprot
+psal_WP_016212327.1,WP_016212327.1,SEC,substrate-binding periplasmic protein,261,0.0,A0A9Q5V751,22.0,media,22,heuristico
+psal_WP_032126330.1,WP_032126330.1,SEC,TAXI family TRAP transporter solute-binding subunit,319,0.0,A0A9Q5VBE0,19.0,alta,19,heuristico
+psal_WP_032126425.1,WP_032126425.1,OMP,outer membrane protein,198,0.0,A0A9Q5VIC0,18.0,media,18,heuristico
+psal_WP_032126553.1,WP_032126553.1,MPS,sodium:proton antiporter NhaD,473,,,,0.0,0,ninguno
+psal_WP_032126574.1,WP_032126574.1,SEC,SEL1-like repeat protein,125,,,19.0,alta,19,heuristico
+psal_WP_032126715.1,WP_032126715.1,SEC,substrate-binding periplasmic protein,271,,,16.0,alta,16,heuristico
+psal_WP_032126730.1,WP_032126730.1,SEC,RT0821/Lpp0805 family surface protein,162,20.0,A0A9Q6PSA3,22.0,alta,20,uniprot
+psal_WP_051307317.1,WP_051307317.1,SEC,hypothetical protein,97,23.0,A0A9Q5YL81,22.0,alta,23,uniprot
+psal_WP_051307362.1,WP_051307362.1,SEC,hypothetical protein,283,18.0,A0A9Q5YLG0,20.0,alta,18,uniprot
+psal_WP_052104618.1,WP_052104618.1,MPS,prepilin-type N-terminal cleavage/methylation domain-containing protein,139,0.0,A0A9Q5VC38,31.0,alta,31,heuristico
+psal_WP_075273540.1,WP_075273540.1,SEC,hypothetical protein,203,22.0,A0A9Q5V9L7,22.0,alta,22,uniprot
+psal_WP_075273576.1,WP_075273576.1,SEC,CsiV family protein,242,31.0,A0A9Q5VEP5,31.0,alta,31,uniprot
+psal_WP_080664822.1,WP_080664822.1,MPS,flagellar type III secretion system pore protein FliP,249,24.0,A0A9Q5VJW3,24.0,alta,24,uniprot
+psal_WP_129556465.1,WP_129556465.1,SEC,lipopolysaccharide transport periplasmic protein LptA,190,27.0,A0A9Q6PVR4,,0.0,27,uniprot
+psal_WP_129556477.1,WP_129556477.1,SEC,D-alanyl-D-alanine carboxypeptidase family protein,493,,,27.0,alta,27,heuristico
+psal_WP_129556514.1,WP_129556514.1,OMP,fimbria/pilus outer membrane usher protein,818,,,,0.0,0,ninguno
+psal_WP_129556610.1,WP_129556610.1,SEC,DUF4823 domain-containing protein,192,18.0,A0A9Q6PYC8,21.0,alta,18,uniprot
+psal_WP_162034439.1,WP_162034439.1,SEC,DUF3530 family protein,287,,,,0.0,0,ninguno
+psal_WP_230383317.1,WP_230383317.1,SEC,BufA2 family periplasmic bufferin-type metallophore,119,,,29.0,alta,29,heuristico
+psal_WP_231124682.1,WP_231124682.1,SEC,LPS-assembly lipoprotein LptE,157,,,28.0,alta,28,heuristico
+psal_WP_473471048.1,WP_473471048.1,OMP,LbtU family siderophore porin,403,,,22.0,media,22,heuristico

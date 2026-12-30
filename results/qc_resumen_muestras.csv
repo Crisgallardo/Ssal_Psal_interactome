@@ -1,0 +1,4 @@
+muestra,nombre,reads,bc_val,map_gen,map_genes,sat,cel_rep,umi_med_rep,gen_med_rep,genes_tot,clusters,celulas_matriz,umi_mediana_matriz,umi_min,genes_mediana_matriz,genes_q10,genes_detectados_3cel
+01_Ctrl,INCA2001-01_added_sequencing,598972693,86.08,80.19,56.65,80.66,7224,884,577,36490,7,22669,973.0,686.0,608.0,470.0,37853
+02_AB,INCA2001-02_added_sequencing,559062135,87.16,84.05,59.16,79.0,1459,2403,1720,36108,5,3895,2492.0,1679.0,1664.0,1211.4,37478
+03_B,INCA2001-03_added_sequencing,675745934,86.32,79.59,55.9,87.16,5905,742,522,36293,6,23275,865.0,561.0,580.0,420.0,38252

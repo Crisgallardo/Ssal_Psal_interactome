@@ -125,6 +125,11 @@ def build(d: dict, offline: bool) -> str:
     repo = d["repo_url"]
     pend = {p["id"]: p for p in d["pendientes"]}
 
+    def pend_block(pid):
+        """Bloque de pendiente; vacío si ese pendiente ya se resolvió."""
+        p = pend.get(pid)
+        return pending(p["titulo"], p["texto"]) if p else ""
+
     # Tiles
     tiles = []
     for t in d["tiles"]:
@@ -228,12 +233,12 @@ def build(d: dict, offline: bool) -> str:
         sf_seqs=miles(sf["secuencias"]), sf_clusters=miles(sum(x["n"] for x in cc)),
         sf_tabla=esc(sf["tabla"]), sf_tabla_url=esc(tabla_url),
         rc_embudo=rc_embudo, rc_chart=rc_chart, rc_tab=rc_tab, rc_links=rc_links,
-        p_receptores=pending(pend["receptores"]["titulo"], pend["receptores"]["texto"]),
+        p_receptores=pend_block("receptores"),
         cf_estado=esc(cf["estado"]), arms_chart=arms_chart, arms_tab=arms_tab,
         cf_costo=esc(cf["costo_medido"]), cf_aviso=esc(cf["aviso_costo"]),
-        p_cofold=pending(pend["cofold"]["titulo"], pend["cofold"]["texto"]),
-        p_epitopos=pending(pend["epitopos"]["titulo"], pend["epitopos"]["texto"]),
-        p_candidatos=pending(pend["candidatos"]["titulo"], pend["candidatos"]["texto"]),
+        p_cofold=pend_block("cofold"),
+        p_epitopos=pend_block("epitopos"),
+        p_candidatos=pend_block("candidatos"),
         entradas="".join(ent_rows), abiertas=abiertas, resueltas=resueltas,
         n_resueltas=len(d["decisiones_resueltas"]), repo=repo, protocolo=esc(d["protocolo_url"]),
     )
@@ -434,8 +439,8 @@ footer {{ margin-top: 40px; font-size: 13px; color: var(--text-muted); }}
 </section>
 
 <section id="cofolding">
-  <h2>Co-folding con Boltz-2</h2>
-  <p class="lede">{cf_estado} Diseño escalonado: cribado con una semilla sobre dominios, confirmación con tres semillas de los mejores, y pares aleatorios como distribución nula para fijar los umbrales de ipTM y PAE.</p>
+  <h2>Co-folding con Boltz</h2>
+  <p class="lede">{cf_estado} Tamizaje con una semilla sobre ectodominios y un brazo de señuelos que da la distribución nula para fijar los umbrales de ipTM y PAE.</p>
   <div class="card panel">
     <h3 style="margin-top:0">Predicciones planificadas por brazo</h3>
     {arms_chart}

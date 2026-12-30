@@ -2,9 +2,9 @@
   "_nota": "Fuente única del dashboard. Solo cifras que salen de análisis ya corridos; lo que falta va como null y se muestra como pendiente. Al actualizar una cifra, actualiza también su 'fuente'. Construye con: python scripts/build_dashboard.py",
   "titulo": "Salmo × Psal interactome",
   "lema": "Primero el surfaceome, después el co-folding.",
-  "resumen": "Screening estructural de antígenos de <i>Piscirickettsia salmonis</i> para una vacuna recombinante en <i>Salmo salar</i>: pangenoma de los genogrupos LF-89 y EM-90, surfaceome y secretoma del patógeno, co-folding con Boltz-2 contra receptores inmunes y de adhesión del salmón, y priorización por un score compuesto.",
-  "actualizado": "2026-12-25",
-  "computo": "Local + Modal (Boltz-2, TMbed)",
+  "resumen": "Screening estructural de antígenos de <i>Piscirickettsia salmonis</i> para una vacuna recombinante en <i>Salmo salar</i>: pangenoma de los genogrupos LF-89 y EM-90, surfaceome y secretoma del patógeno, filtro por expresión de los receptores del salmón con single-cell y RNA-seq, co-folding con Boltz contra los receptores que sobreviven a ese filtro, y priorización por un score compuesto.",
+  "actualizado": "2026-12-30",
+  "computo": "Local + Modal (TMbed) + clúster SLURM (Boltz)",
   "protocolo_url": "https://github.com/Crisgallardo/Ssal_Psal_interactome/blob/main/docs/protocolo_computacional.md",
   "repo_url": "https://github.com/Crisgallardo/Ssal_Psal_interactome",
   "tiles": [
@@ -36,12 +36,17 @@
     {
       "label": "Receptores del salmón",
       "valor": "216",
-      "sub": "curados de 90.179 entradas UniProt · panel tier-0 de 32"
+      "sub": "curados de 90.179 entradas UniProt · 23 al co-folding tras el filtro por expresión"
+    },
+    {
+      "label": "Receptores tras el filtro de expresión",
+      "valor": "23",
+      "sub": "de 184 únicos · 12 del panel + 11 hallados fuera · 33 cadenas"
     },
     {
       "label": "Pares co-plegados",
       "valor": null,
-      "sub": "pendiente paso 3 · tope 900 USD de GPU"
+      "sub": "6.666 predicciones preparadas · pendiente la corrida en el clúster"
     },
     {
       "label": "Candidatos en lista corta",
@@ -81,6 +86,26 @@
     [
       "El panel tier-0 deja el co-folding en 5.792 pares.",
       "32 receptores con evidencia publicada frente a bacterias Gram negativas × 181 antígenos core, en vez de los 39.096 pares de los 216 receptores curados."
+    ],
+    [
+      "El filtro por expresión descarta un tercio del panel.",
+      "Con TPM ≥ 1 en alguna condición del RNA-seq con réplicas, 63 de 184 receptores quedan fuera, 9 de ellos del tier-0. Plegar contra receptores que el pez no expresa es gasto de GPU."
+    ],
+    [
+      "El mejor candidato del paso 5 era el parálogo equivocado de C3.",
+      "LOC106595495 está en 0,09 TPM y padj 0,89 en el transcriptoma completo; los parálogos que sí responden son LOC106597357, LOC106605127 y LOC106605128. La causa fue normalizar dentro del panel y no contra el transcriptoma completo."
+    ],
+    [
+      "La respuesta de complemento la llevan genes C1q-like que el panel no tenía.",
+      "LOC106596487 (C1q-like 2) llega a 4.528 TPM en moribundos, tres veces el receptor más abundante del panel curado. De 39 genes de superficie inducidos fuera del panel, 11 son de contacto directo plausible y entran al set."
+    ],
+    [
+      "La anotación celular del proveedor del single-cell era de plantas.",
+      "Los tipos predichos eran Root Epidermis, Pericycle y Columella Root Cap. Se reanotaron las 49.779 células con marcadores de teleósteos y se corrigió el ARN ambiental (rho 0,43–0,50)."
+    ],
+    [
+      "El co-folding sale de Modal y se va a un clúster SLURM.",
+      "Con 6.666 predicciones (5.973 de tamizaje y 693 del nulo) Modal consumiría los 900 USD del tope completo. Corre en el clúster de la Universidad de Washington."
     ]
   ],
   "fases": [
@@ -122,16 +147,16 @@
     {
       "num": "2",
       "titulo": "Receptores del salmón y filtro por expresión",
-      "estado": "in_progress",
-      "texto": "216 receptores curados y un panel tier-0 de 32 por literatura; falta el filtro por las tablas de expresión.",
-      "detalle": "UniProt taxón 8030 (90.179 entradas, 161 en Swiss-Prot) → filtro GO/familia y membrana plasmática (1.501) → péptido señal o TM, sin cadherinas salvo E-cadherina, sin fragmentos, parálogos colapsados → 216. Integrinas beta-1 y beta-3 truncadas en UniProt: tomar de Ssal_v3.1."
+      "estado": "done",
+      "texto": "216 receptores curados; tras el filtro por expresión con tres fuentes quedan 23 para el co-folding.",
+      "detalle": "UniProt taxón 8030 (90.179 entradas, 161 en Swiss-Prot) → filtro GO/familia y membrana plasmática (1.501) → péptido señal o TM, sin cadherinas salvo E-cadherina, sin fragmentos, parálogos colapsados → 216. Integrinas beta-1 y beta-3 truncadas en UniProt: tomar de Ssal_v3.1. Filtro por expresión: single-cell de riñón cefálico (49.779 células, once tipos), dos experimentos bulk previos y un RNA-seq con réplicas (9 peces, Salmon + DESeq2). TPM ≥ 1 deja 121 de 184; cinco líneas de evidencia dejan 12 del panel, más 11 inducidos hallados fuera de él."
     },
     {
       "num": "3",
       "titulo": "Co-folding e inmunoinformática",
-      "estado": "todo",
-      "texto": "Boltz-2 en Modal sobre los pares seleccionados, con distribución nula propia; monómeros y epítopos B.",
-      "detalle": "MSA precalculado por proteína y no por par; recorte a dominios extracelulares antes de plegar. Umbrales de ipTM/PAE fijados contra pares aleatorios. Epítopos B con BepiPred y DiscoTope; epítopos T como evidencia débil (no hay predictores de MHC de salmón)."
+      "estado": "in_progress",
+      "texto": "Paquete de 6.666 predicciones listo para el clúster SLURM; sin resultados todavía.",
+      "detalle": "33 cadenas del hospedador (23 receptores recortados a ectodominio, los largos en fragmentos) × 181 antígenos core = 5.973 pares de tamizaje, más 693 contra 21 señuelos para la distribución nula. Un MSA por proteína (235) y no por par (13.332). Mediana de 750 tokens por par, máximo 2.018. Boltz en el clúster de la Universidad de Washington, no en Modal."
     },
     {
       "num": "4",
@@ -225,40 +250,29 @@
   ],
   "superficie_descartados": "DotH/IcmK, las dos proteínas TonB y el autotransportador de barril beta de EM-90 parecían específicos al 90% pero tienen ortólogo divergente en el otro genogrupo.",
   "cofolding": {
-    "estado": "Diseño aprobado, sin pares corridos todavía.",
+    "estado": "Paquete de entrada generado y enviado al clúster; sin predicciones corridas todavía.",
     "brazos": [
       {
-        "brazo": "Cribado",
-        "pares": 5792,
+        "brazo": "Tamizaje",
+        "pares": 5973,
         "semillas": 1,
-        "rol": "181 antígenos core × 32 receptores tier-0, sobre dominios"
+        "rol": "33 cadenas del hospedador × 181 antígenos core, sobre ectodominios"
       },
       {
-        "brazo": "Confirmación",
-        "pares": 300,
-        "semillas": 3,
-        "rol": "Los mejores del cribado, estabilidad entre semillas"
-      },
-      {
-        "brazo": "Nulo aleatorio",
-        "pares": 600,
+        "brazo": "Nulo (señuelos)",
+        "pares": 693,
         "semillas": 1,
-        "rol": "Distribución nula para fijar umbrales de ipTM/PAE"
+        "rol": "21 proteínas señuelo, para fijar umbrales de ipTM/PAE"
       }
     ],
     "costo_medido": "Boltz-2 en A100 40 GB: 105 s por predicción (logs de boltz-caligus-v2k7).",
-    "aviso_costo": "El costo por par con dominios descansa en supuestos aún no medidos (sobrecosto por par y escalamiento con el tamaño). La estimación del diseño escalonado dio 907 USD, por encima del tope de 900; se re-estima con una corrida de calibración antes de lanzar."
+    "aviso_costo": "Con 6.666 predicciones Modal quedaba justo en el tope de 900 USD, así que el co-folding corre en el clúster SLURM de la Universidad de Washington."
   },
   "pendientes": [
     {
-      "id": "receptores",
-      "titulo": "Filtro por expresión de los receptores",
-      "texto": "Aparece cuando se carguen las tablas de single-cell y de tejidos durante la infección; ese filtro decide el corte final del panel."
-    },
-    {
       "id": "cofold",
       "titulo": "Calibración y aciertos de co-folding",
-      "texto": "Aparece cuando corra el brazo nulo y el cribado en Modal (paso 3)."
+      "texto": "Aparece cuando corran el brazo nulo y el tamizaje en el clúster (paso 3)."
     },
     {
       "id": "epitopos",
@@ -283,22 +297,23 @@
       "check": "genome"
     },
     {
-      "nombre": "Tablas de expresión del investigador (single-cell y tejidos)",
+      "nombre": "Datos de expresión del investigador (single-cell INCA2001, dos bulk previos y RNA-seq con réplicas)",
       "accesion": null,
       "check": null,
-      "estado": "no cargadas todavía"
+      "estado": "cargados e integrados"
     }
   ],
   "decisiones_abiertas": [
-    "Ajustar el diseño escalonado del co-folding para que quepa en el tope de 900 USD, una vez medido el costo real por par con dominios.",
-    "Corte final del panel de receptores según las tablas de expresión que faltan por cargar (hoy el tier-0 es por literatura).",
-    "Cuánto peso dar a los epítopos T, sin predictores validados para MHC de salmón."
+    "Cuánto peso dar a los epítopos T, sin predictores validados para MHC de salmón.",
+    "Si se incorporan formalmente al panel curado los 11 receptores hallados fuera de él, cuya anotación es automática y no curada.",
+    "Qué hacer con los 63 receptores excluidos por no expresarse en riñón cefálico, que pueden ser relevantes en branquia o en fase temprana."
   ],
   "decisiones_resueltas": [
     "Co-folding restringido al surfaceome y secretoma del patógeno contra receptores del salmón, no al interactoma intracelular.",
-    "Predicción de estructura con Boltz-2 en la cuenta de Modal del investigador, con tope de 900 USD de GPU.",
+    "Co-folding con Boltz en el clúster SLURM de la Universidad de Washington y no en Modal: 6.666 predicciones consumirían el tope de 900 USD completo.",
     "Pangenoma sobre los 93 ensambles RefSeq, con ANI por skani y clustering MMseqs2 en vez de Panaroo.",
-    "MSA precalculado por proteína y no por par, y recorte a dominios antes de plegar.",
+    "MSA precalculado por proteína y no por par, y recorte de los receptores a su ectodominio antes de plegar.",
+    "Ninguna abundancia se interpreta sobre un universo cerrado de genes: siempre contra el transcriptoma completo.",
     "Formato de vacuna a evaluar: cóctel de proteínas y quimera multiepítopo."
   ],
   "surfaceome": {
@@ -379,6 +394,10 @@
       [
         "Panel tier-0 (literatura)",
         32
+      ],
+      [
+        "Set final para co-folding (tras expresión)",
+        23
       ]
     ],
     "tier0": [

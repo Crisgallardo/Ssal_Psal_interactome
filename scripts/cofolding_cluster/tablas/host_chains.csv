@@ -1,0 +1,34 @@
+chain_id,gen,acc,fuente_seq,producto,topologia,fuente_topologia,sp_fin,tm,L_total,ecto,frag_ini,frag_fin,L_frag,dominios,n_frag,tier0,origen
+host_LOC106563105,LOC106563105,XP_013983805.2,RefSeq(NCBI),complement C1q-like protein 2,secretada / sin TM,UniProt A0A1S3KZ01,21,,255,22-255,22,255,234,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC123732929,LOC123732929,XP_045568205.2,RefSeq(NCBI),CD5 antigen-like,secretada / sin TM,predicho (ventana Kyte-Doolittle),26,,527,27-527,27,527,501,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC106567480,LOC106567480,XP_013992226.1,RefSeq(NCBI),uncharacterized protein LOC106567480,tipo I (TM C-terminal),predicho (ventana Kyte-Doolittle),22,188-208,266,23-187,23,187,165,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC106596487,LOC106596487,NC_059448.1:57137140-57138141,ORF traducido (modelo NCBI retirado),complement C1q-like protein 2 (modelo retirado),secretada / sin TM,predicho (ventana Kyte-Doolittle),0,,182,1-182,1,182,182,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC106598732,LOC106598732,XP_045572312.1,RefSeq(NCBI),complement C1q-like protein 2,secretada / sin TM,UniProt A0ABM3EMQ0,26,,234,27-234,27,234,208,ectodominio completo,1,False,hallado en el transcriptoma
+host_c7b_f1,c7b,XP_013990237.1,RefSeq(NCBI),complement component C7,secretada / sin TM,UniProt A0A1S3LH18,24,,812,25-812,25,679,655,"MACPF, Sushi",2,False,hallado en el transcriptoma
+host_c7b_f2,c7b,XP_013990237.1,RefSeq(NCBI),complement component C7,secretada / sin TM,UniProt A0A1S3LH18,24,,812,25-812,660,812,153,Sushi,2,False,hallado en el transcriptoma
+host_LOC106566534,LOC106566534,XP_013990108.3,RefSeq(NCBI),complement C1q tumor necrosis factor-related protein 3,secretada / sin TM,predicho (ventana Kyte-Doolittle),25,,217,26-217,26,217,192,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC100136447,LOC100136447,XP_082830991.1,RefSeq(NCBI),C type lectin receptor B isoform X1,tipo II (N-term citoplasmico),predicho (ventana Kyte-Doolittle),0,26-46,249,47-249,47,249,203,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC106579454,LOC106579454,XP_045558605.1,RefSeq(NCBI),transferrin receptor protein 1 isoform X1,tipo II (N-term citoplasmico),UniProt A0ABM3DIH3,0,75-95,760,96-760,96,760,665,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC106564107,LOC106564107,XP_045546578.2,RefSeq(NCBI),vascular cell adhesion protein 1 isoform X1,tipo I (TM C-terminal),predicho (ventana Kyte-Doolittle),19,309-329,367,20-308,20,308,289,ectodominio completo,1,False,hallado en el transcriptoma
+host_tl-lrr,tl/lrr,NP_001117163.1,RefSeq(NCBI),toll-like leucine-rich repeat precursor,secretada / sin TM,UniProt Q5UT54,28,,664,29-664,29,664,636,ectodominio completo,1,False,hallado en el transcriptoma
+host_LOC106575134_f1,LOC106575134,A0A1S3MUJ0,UniProt(paso2),integrin alpha-4,tipo I (TM C-terminal),UniProt A0A1S3MUJ0,26,1037-1059,1082,27-1036,27,606,580,"FG-GAP, Integrin alpha first immunoglubulin-like",2,False,panel curado
+host_LOC106575134_f2,LOC106575134,A0A1S3MUJ0,UniProt(paso2),integrin alpha-4,tipo I (TM C-terminal),UniProt A0A1S3MUJ0,26,1037-1059,1082,27-1036,587,1036,450,"Integrin alpha first immunoglubulin-like, Integrin alpha second immuno",2,False,panel curado
+host_tfr1a,tfr1a,A0A1S3QWQ7,UniProt(paso2),transferrin receptor 1a,tipo II (N-term citoplasmico),UniProt A0A1S3QWQ7,0,76-96,771,97-771,97,771,675,ectodominio completo,1,True,panel curado
+host_stab2_f1,stab2,A0A1S3SGH7,UniProt(paso2),stabilin 2,tipo I (TM C-terminal),UniProt A0A1S3SGH7,24,2455-2477,2547,25-2454,25,690,666,"EGF-like, FAS1",4,True,panel curado
+host_stab2_f2,stab2,A0A1S3SGH7,UniProt(paso2),stabilin 2,tipo I (TM C-terminal),UniProt A0A1S3SGH7,24,2455-2477,2547,25-2454,671,1299,629,"EGF-like, FAS1",4,True,panel curado
+host_stab2_f3,stab2,A0A1S3SGH7,UniProt(paso2),stabilin 2,tipo I (TM C-terminal),UniProt A0A1S3SGH7,24,2455-2477,2547,25-2454,1280,1909,630,"EGF-like, FAS1",4,True,panel curado
+host_stab2_f4,stab2,A0A1S3SGH7,UniProt(paso2),stabilin 2,tipo I (TM C-terminal),UniProt A0A1S3SGH7,24,2455-2477,2547,25-2454,1890,2454,565,"EGF-like, Link, FAS1",4,True,panel curado
+host_cd74a,cd74a,A0A1S3RU58,UniProt(paso2),"CD74 molecule, major histocompatibility comple",tipo II (N-term citoplasmico),UniProt A0A1S3RU58,0,38-60,274,61-274,61,274,214,ectodominio completo,1,True,panel curado
+host_stab1_f1,stab1,A0ABM3CN32,UniProt(paso2),stabilin 1,tipo I (TM C-terminal),UniProt A0ABM3CN32,22,2482-2504,2572,23-2481,23,682,660,"EGF-like, FAS1",4,True,panel curado
+host_stab1_f2,stab1,A0ABM3CN32,UniProt(paso2),stabilin 1,tipo I (TM C-terminal),UniProt A0ABM3CN32,22,2482-2504,2572,23-2481,663,1298,636,"EGF-like, FAS1",4,True,panel curado
+host_stab1_f3,stab1,A0ABM3CN32,UniProt(paso2),stabilin 1,tipo I (TM C-terminal),UniProt A0ABM3CN32,22,2482-2504,2572,23-2481,1279,1913,635,"EGF-like, FAS1",4,True,panel curado
+host_stab1_f4,stab1,A0ABM3CN32,UniProt(paso2),stabilin 1,tipo I (TM C-terminal),UniProt A0ABM3CN32,22,2482-2504,2572,23-2481,1894,2481,588,"EGF-like, Link, FAS1",4,True,panel curado
+host_LOC106588086_f1,LOC106588086,A0A1S3PWZ1,UniProt(paso2),integrin alpha-L,tipo I (TM C-terminal),UniProt A0A1S3PWZ1,31,1100-1123,1196,32-1099,32,633,602,"VWFA, FG-GAP",2,False,panel curado
+host_LOC106588086_f2,LOC106588086,A0A1S3PWZ1,UniProt(paso2),integrin alpha-L,tipo I (TM C-terminal),UniProt A0A1S3PWZ1,31,1100-1123,1196,32-1099,614,1099,486,FG-GAP,2,False,panel curado
+host_adam28,adam28,A0A1S3NPI1,UniProt(paso2),ADAM metallopeptidase domain 28,tipo I (TM C-terminal),UniProt A0A1S3NPI1,0,360-383,461,1-359,1,359,359,ectodominio completo,1,False,panel curado
+host_c1qa,c1qa,A0A1S2X3B5,UniProt(paso2),"complement component 1, q subcomponent, A chai",secretada / sin TM,UniProt A0A1S2X3B5,21,,247,22-247,22,247,226,ectodominio completo,1,False,panel curado
+host_c3ar1,c3ar1,A0A1S3LU94,UniProt(paso2),C3a anaphylatoxin chemotactic receptor,politopica,UniProt A0A1S3LU94,0,48-72;84-109;121-142;162-184;222-241;253-275;295-314,364,1-364,1,364,364,ectodominio completo,1,True,panel curado
+host_LOC106602819_f1,LOC106602819,A0ABM3ENY6,UniProt(paso2),integrin alpha-X,tipo I (TM C-terminal),UniProt A0ABM3ENY6,25,1091-1113,1219,26-1090,26,636,611,"FG-GAP, VWFA",2,True,panel curado
+host_LOC106602819_f2,LOC106602819,A0ABM3ENY6,UniProt(paso2),integrin alpha-X,tipo I (TM C-terminal),UniProt A0ABM3ENY6,25,1091-1113,1219,26-1090,617,1090,474,FG-GAP,2,True,panel curado
+host_LOC106583003,LOC106583003,A0ABM3DS32,UniProt(paso2),complement decay-accelerating factor,tipo I (TM C-terminal),UniProt A0ABM3DS32,22,331-352,393,23-330,23,330,308,ectodominio completo,1,True,panel curado
+host_LOC106582060,LOC106582060,A0A1S3NXV2,UniProt(paso2),macrophage receptor MARCO,tipo II (N-term citoplasmico),UniProt A0A1S3NXV2,0,52-75,445,76-445,76,445,370,ectodominio completo,1,True,panel curado

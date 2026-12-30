@@ -1,0 +1,22 @@
+chain_id,acc,tipo,producto,L
+neg_cito_WP_064004574.1,WP_064004574.1,citoplasmica_P.salmonis,50S ribosomal protein L4 [Piscirickettsia salmonis],205
+neg_cito_WP_064004572.1,WP_064004572.1,citoplasmica_P.salmonis,30S ribosomal protein S3 [Piscirickettsia salmonis],244
+neg_cito_WP_533897641.1,WP_533897641.1,citoplasmica_P.salmonis,adenylate kinase [Piscirickettsia salmonis],220
+neg_cito_WP_064005378.1,WP_064005378.1,citoplasmica_P.salmonis,dihydrofolate reductase [Piscirickettsia salmonis],162
+neg_cito_WP_064004221.1,WP_064004221.1,citoplasmica_P.salmonis,ribonuclease HII [Piscirickettsia salmonis],189
+neg_cito_WP_064004256.1,WP_064004256.1,citoplasmica_P.salmonis,nucleoside-diphosphate kinase [Piscirickettsia salmonis],142
+neg_cito_WP_064005918.1,WP_064005918.1,citoplasmica_P.salmonis,orotate phosphoribosyltransferase [Piscirickettsia salmonis],179
+neg_cito_WP_064004234.1,WP_064004234.1,citoplasmica_P.salmonis,ribosome recycling factor [Piscirickettsia salmonis],185
+neg_bsub_NP_391332.1,NP_391332.1,superficie_B.subtilis,spore coat protein; putative oxidoreductase [Bacillus subtilis subsp. subtilis str. 168],447
+neg_cito_WP_064004570.1,WP_064004570.1,citoplasmica_P.salmonis,50S ribosomal protein L5 [Piscirickettsia salmonis],180
+neg_cito_WP_434764745.1,WP_434764745.1,citoplasmica_P.salmonis,triose-phosphate isomerase [Piscirickettsia salmonis],253
+neg_bsub_WP_003228021.1,WP_003228021.1,superficie_B.subtilis,MULTISPECIES: flagellin Hag [Bacillus],304
+neg_bsub_WP_003230026.1,WP_003230026.1,superficie_B.subtilis,MULTISPECIES: flotillin-like protein FloA [Bacillus],331
+neg_bsub_WP_003244666.1,WP_003244666.1,superficie_B.subtilis,"MULTISPECIES: class D sortase, LPxTATN-specific [Bacillus]",198
+neg_bsub_NP_389823.1,NP_389823.1,superficie_B.subtilis,"peptidoglycan hydrolase (cell wall-binding d,l-endopeptidase) [Bacillus subtilis subsp. subtilis str. 168]",414
+neg_shuf_WP_075273617.1,shuffled(WP_075273617.1),permutada,"secuencia permutada, misma composicion",198
+neg_shuf_WP_016210558.1,shuffled(WP_016210558.1),permutada,"secuencia permutada, misma composicion",251
+neg_shuf_WP_416430584.1,shuffled(WP_416430584.1),permutada,"secuencia permutada, misma composicion",320
+neg_shuf_WP_036771442.1,shuffled(WP_036771442.1),permutada,"secuencia permutada, misma composicion",261
+neg_shuf_WP_230874426.1,shuffled(WP_230874426.1),permutada,"secuencia permutada, misma composicion",202
+neg_shuf_WP_122940540.1,shuffled(WP_122940540.1),permutada,"secuencia permutada, misma composicion",262

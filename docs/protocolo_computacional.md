@@ -3,7 +3,7 @@
 Screening de antígenos de *Piscirickettsia salmonis* para una vacuna recombinante en
 *Salmo salar*, con co-folding hospedador–patógeno como criterio de priorización.
 
-Estado: en ejecución. Última actualización: 2026-12-25.
+Estado: en ejecución. Última actualización: 2026-12-30.
 
 Este documento es el protocolo, no la bitácora. Cada decisión metodológica que se toma
 queda aquí con su justificación y sus parámetros, de modo que el análisis sea
@@ -239,33 +239,135 @@ El factor H y DAF van en el panel por el lado contrario: no son puertas de entra
 reguladores del complemento que muchas bacterias secuestran para evadirlo, así que un
 antígeno que los una es interesante justamente por eso.
 
-### 2.4 Pendiente
+### 2.4 Filtro por expresión
+
+El panel tier-0 de 2.3 era por literatura. Con los datos de expresión del investigador
+ya cargados, el corte del panel pasa a ser empírico. Tres fuentes, de menor a mayor
+peso:
+
+**(a) Single-cell de riñón cefálico (INCA2001).** Tres muestras (control, mezcla de
+genogrupos A+B, genogrupo B), indexación combinatoria tipo split-pool, no 10x,
+cuantificadas por el proveedor contra `GCF_965601325.1_fSalSal1`. La anotación de tipos
+celulares del proveedor es de plantas y se descartó por completo; se rehízo la llamada
+de células, se estimó el ARN ambiental con las hemoglobinas como gen testigo
+(rho de 0,43 a 0,50, es decir cerca de la mitad de los UMI de una célula típica) y se
+integraron las 49.779 células con harmony. Resultado: once tipos celulares anotados con
+marcadores de teleósteos y el porcentaje de células que expresan cada receptor, por
+tipo. Detalle y limitaciones en
+[`inventario_qc_singlecell.md`](inventario_qc_singlecell.md); código en
+[`scripts/qc_singlecell.py`](../scripts/qc_singlecell.py).
+
+**(b) Dos experimentos bulk previos** (inyección y cohabitación; branquia y riñón
+cefálico), diez condiciones, sin réplicas y con el TPM normalizado dentro del panel y no
+contra el transcriptoma completo. Sirven para ordenar, no para inferir. Ver
+[`paso5_expresion_receptores.md`](paso5_expresion_receptores.md) y
+[`scripts/paso5_analisis_expresion.py`](../scripts/paso5_analisis_expresion.py).
+
+**(c) RNA-seq con réplicas** (set `RNA-seq_hendrix`, 9 peces: 3 moribundos,
+3 sobrevivientes, 3 de tiempo 0). Illumina NovaSeq X Plus, pareadas de 151 pb, misma
+celda y carril. Cuantificación con Salmon decoy-aware (k=31) contra
+`GCF_905237065.1_Ssal_v3.1` y expresión diferencial con DESeq2. Es la primera fuente del
+proyecto con inferencia estadística real. Ver
+[`informe_rnaseq_hendrix.md`](informe_rnaseq_hendrix.md).
+
+La normalización interna al panel del paso 5 resultó ser un sesgo con consecuencias: el
+C3 que ese paso había señalado como mejor candidato (`LOC106595495`) está prácticamente
+apagado en el transcriptoma completo (0,09 TPM, padj 0,89), mientras que otros parálogos
+de C3 sí responden. **Regla que queda del hallazgo: ninguna abundancia se interpreta
+sobre un universo cerrado de genes; siempre contra el transcriptoma completo.** Aun así
+la correlación entre ambos rankings es alta (rho = 0,737, n=184), de modo que el paso 5
+falla en casos individuales y no en conjunto.
+
+### 2.5 Set final de receptores para el co-folding
+
+Integración de las tres fuentes por accesión de UniProt: 184 receptores únicos tras
+colapsar la redundancia del panel. Filtro duro de expresión (TPM ≥ 1 en alguna
+condición): **63 quedan fuera, 9 de ellos del tier-0**. Sobre los 121 restantes se
+cuentan cinco líneas de evidencia (respuesta con soporte estadístico, reproducibilidad
+entre los dos experimentos previos, expresión en macrófagos/monocitos, pertenencia al
+tier-0 y abundancia); con tres o más líneas quedan 12.
+
+Buscando en el transcriptoma completo genes de superficie fuertemente inducidos
+(padj < 0,01, log2FC > 1,5, TPM ≥ 10 en moribundos) aparecen 39 que el panel no contenía,
+de los cuales 11 son de contacto directo plausible con la superficie bacteriana
+(C1q-like, lectina tipo C, scavenger, C7b, transferrina, VCAM1, TIM). El más alto
+(`LOC106596487`, C1q-like 2) llega a 4.528 TPM en moribundos, tres veces el receptor más
+abundante del panel curado.
+
+**Set final: 23 receptores** = 12 del panel con ≥3 líneas + 11 extra-panel de contacto
+directo. Tablas en `results/cofolding_set_final.csv`,
+`results/cofolding_candidatos_priorizados.csv`,
+`results/cofolding_candidatos_fuera_del_panel.csv`,
+`results/cofolding_excluidos_no_expresados.csv` e
+`results/integrado_receptores_todas_fuentes.csv`. Razonamiento completo en
+[`informe_filtrado_cofolding.md`](informe_filtrado_cofolding.md).
+
+Limitación que hay que arrastrar: el set prioriza para riñón cefálico y un momento de la
+infección; los 63 excluidos lo son para ese tejido, no en absoluto.
+
+### 2.6 Pendiente
 
 - Las entradas de UniProt para integrina beta-1 (360 aa) y beta-3 (131 aa) están
   truncadas; hay que tomar esas secuencias del proteoma RefSeq Ssal_v3.1 antes de
   plegarlas.
-- Integración de las tablas de expresión del investigador (single-cell y transcriptómica
-  de tejidos durante la infección) para quedarse con los receptores expresados en los
-  tipos celulares y la ventana temporal relevantes. Ese filtro es el que decide el corte
-  final del panel; mientras tanto el tier-0 es por literatura.
+- Curación manual de los 39 extra-panel: su clasificación es por anotación automática,
+  no curada como la del paso 2.
 
 ---
 
 ## 3. Co-folding e inmunoinformática
 
-Pendiente.
+### 3.1 Conjunto de predicciones
 
-- Boltz en Modal sobre los pares seleccionados.
-- **Distribución nula obligatoria**: un conjunto de pares aleatorios de tamaño
-  comparable, para fijar el umbral de ipTM y de PAE de interfaz empíricamente en vez
-  de usar un corte arbitrario. Sin esto, la tasa de falsos positivos del co-folding no
-  es interpretable.
-- Estructuras monoméricas de todos los antígenos del surfaceome, necesarias para
-  epítopos conformacionales.
+Los 23 receptores se recortaron a su ectodominio según la topología anotada (la proteína
+madura si es secretada; del final del péptido señal a la TM si es tipo I; del final de la
+TM al C-terminal si es tipo II; sin recorte si es politópica) y los ectodominios de más
+de 700 aa se partieron en fragmentos guiados por los dominios anotados, con 20 aa de
+solape, para que ningún par pase de unos 2.000 tokens. Así `stab1` y `stab2` quedan en
+cuatro fragmentos cada uno y las integrinas alfa en dos (cabeza y tallo). De los 23
+receptores salen **33 cadenas**.
+
+| brazo | predicciones | para qué |
+|---|---|---|
+| Tamizaje | 5.973 | 33 cadenas del hospedador × 181 proteínas de superficie core |
+| Nulo (señuelos) | 693 | 21 proteínas señuelo, para la distribución nula de ipTM/PAE |
+| **Total** | **6.666** | sobre 235 cadenas únicas |
+
+La distribución nula no es opcional: sin ella el ipTM del tamizaje no tiene umbral
+interpretable.
+
+### 3.2 Dos decisiones que condicionan el cómputo
+
+- **Un MSA por proteína, no por par.** Por par serían 13.332 búsquedas; por proteína son
+  235. Los YAML apuntan a `msa/<chain_id>.a3m`, generado una sola vez. La búsqueda de MSA
+  es más cara que el plegamiento, así que esto es lo que hace viable el tamizaje.
+- **Recorte a dominios**, descrito arriba: la cola citoplasmática y la hélice
+  transmembrana no participan del contacto y consumen tokens. Mediana de 750 tokens por
+  par, máximo 2.018; 207 pares por encima de 1.200, de modo que 40 GB de VRAM alcanzan.
+
+### 3.3 Dónde corre
+
+En el **clúster de la Universidad de Washington con SLURM**, no en Modal. Con 6.666
+predicciones el costo en Modal queda justo en el tope de 900 USD autorizado, así que
+dejó de ser la opción barata.
+
+El paquete de entrada está en
+[`scripts/cofolding_cluster/`](../scripts/cofolding_cluster/): README con el
+procedimiento completo, scripts 01 a 05 (recorte de péptido señal, MSA, generación de
+YAML, arreglo SLURM de Boltz, recolección de resultados), las tablas de cadenas y de
+pares y diez YAML de ejemplo. El `sbatch` tiene dos variantes de entorno, por módulo
+(`cuda/12.4 boltz`) o por venv propio (`$VENV_BOLTZ`), y todo lo que hay que editar está
+marcado con `CAMBIAR_`. Las secuencias FASTA no se versionan (ver `.gitignore`); se
+regeneran con [`construir_paquete.py`](../scripts/cofolding_cluster/construir_paquete.py).
+
+### 3.4 Después del co-folding
+
+- Estructuras monoméricas de los antígenos del surfaceome, necesarias para epítopos
+  conformacionales.
 - Epítopos B lineales y conformacionales (BepiPred, DiscoTope sobre la estructura).
 - Epítopos T: limitación conocida. Los predictores de MHC están entrenados en humano y
-  ratón y no hay equivalente validado para los MHC de salmón. Esta evidencia será la
-  más débil del conjunto y debe ponderarse como tal.
+  ratón y no hay equivalente validado para los MHC de salmón. Esta evidencia será la más
+  débil del conjunto y debe ponderarse como tal.
 
 ---
 
@@ -286,8 +388,12 @@ Pendiente.
 
 ## Recursos de cómputo
 
-- Local: descarga, ANI, clustering, análisis de tablas.
+- Local: descarga, ANI, clustering, cuantificación RNA-seq (Salmon + DESeq2), análisis
+  single-cell y análisis de tablas.
 - Modal (workspace `crisgallardo`, environment `3D_Serpin`): predicción de localización
-  y co-folding con GPU. El token del MCP no tiene permiso para crear environments, así
-  que todo se nombra con el prefijo `psal-` (app `psal-surfaceome`, volumen
+  subcelular con GPU (TMbed). El token del MCP no tiene permiso para crear environments,
+  así que todo se nombra con el prefijo `psal-` (app `psal-surfaceome`, volumen
   `psal-screening`) para no mezclarse con el proyecto de serpinas.
+- Clúster SLURM de la Universidad de Washington: co-folding con Boltz (6.666
+  predicciones). Reemplaza a Modal para este paso, que allí costaría unos 900 USD, el
+  tope autorizado completo.

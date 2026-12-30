@@ -1,0 +1,152 @@
+gen,pct_celulas,pct_Eritrocitos,pct_Mieloide/granulocito (superficial),pct_Mieloide/granulocito 2 (superficial),pct_Población zpld1a/zpd+,pct_Progenitor cd44b+,pct_Macrófagos/monocitos,pct_Linfocitos B,pct_Estroma/fibroblasto,pct_Interrenal esteroidogénica,pct_Músculo esquelético,pct_Endotelio scavenger,media_Control,media_A+B,media_Genogrupo B,Entry,proteina,familia,tier0
+cd74a,76.1,66.3,80.3,81.1,71.1,72.9,87.9,75.6,79.4,70.1,77.5,64.6,2.269,1.823,2.012,A0A1S3RU58,"CD74 molecule, major histocompatibility complex, class II invariant chain a isoform X1",MHC clase II,True
+LOC106582060,48.2,40.9,51.2,48.7,39.5,45.7,65.6,41.7,59.1,47.6,50.0,45.2,1.294,0.917,1.077,A0A1S3NXV2,Macrophage receptor MARCO isoform X1 (Macrophage receptor MARCO isoform X2),receptor scavenger,True
+tfr1a,45.7,68.8,42.6,35.6,42.6,40.2,45.0,44.5,51.2,49.9,46.8,36.1,1.04,1.334,1.198,A0A1S3QWQ7,Transferrin receptor protein 1,transferrina / hierro,True
+c6.2,42.3,34.8,43.2,42.3,35.6,41.3,46.8,41.5,94.9,39.2,46.8,39.4,0.963,0.95,1.106,A0A1S2X5B6,Complement component C6 precursor,complemento (receptor/componente),False
+c1qa,34.8,28.0,35.6,33.3,29.6,31.8,67.1,31.5,50.4,35.3,29.8,30.3,0.978,0.788,0.716,A0A1S2X3B5,Complement C1q subcomponent subunit A precursor,complemento (receptor/componente),False
+LOC106588086,33.9,25.2,33.4,28.3,32.0,42.4,58.1,32.2,47.4,32.9,29.8,29.5,0.807,1.06,0.786,A0A1S3PWZ1,Integrin alpha-L isoform X1,integrina,False
+stab1,29.2,22.7,30.0,27.7,26.6,26.0,30.9,26.0,43.8,28.0,28.0,73.4,0.742,0.578,0.679,A0ABM3CN32,Stabilin-1,receptor scavenger,True
+LOC106602819,22.7,15.6,21.2,17.4,21.7,29.8,51.1,21.9,31.8,21.8,22.5,19.3,0.466,0.857,0.534,A0ABM3ENY6,Integrin alpha-X isoform X1,integrina,True
+stab2,20.8,15.9,20.7,18.0,19.4,18.9,21.7,20.2,33.8,20.8,18.3,64.2,0.507,0.522,0.479,A0A1S3SGH7,Stabilin-2 isoform X1,receptor scavenger,True
+il6ra,19.9,13.4,18.6,16.1,19.5,23.1,38.0,40.6,29.4,21.6,17.9,20.0,0.446,0.567,0.445,C0H9Y8,Interleukin-6 receptor subunit alpha,receptor de quimioquina/citoquina,False
+LOC106583003,13.1,23.6,11.7,9.0,11.5,10.6,14.0,10.4,14.5,11.1,7.3,11.3,0.277,0.316,0.327,A0ABM3DS32,Complement decay-accelerating factor isoform X1,complemento (receptor/componente),True
+LOC106579287,12.2,9.0,11.8,10.4,12.9,15.1,18.2,14.1,18.9,11.2,11.0,13.3,0.262,0.36,0.283,A0A1S3NH23,Disintegrin and metalloproteinase domain-containing protein 8 isoform X1,integrina,False
+LOC106564936,10.8,7.7,10.6,8.9,12.1,13.1,10.5,30.9,16.1,9.9,9.6,10.5,0.237,0.353,0.238,A0ABM3CKY2,LOW QUALITY PROTEIN: integrin alpha-L,integrina,False
+LOC106575134,10.2,8.1,9.9,7.6,12.5,12.1,14.2,24.6,15.8,10.4,12.4,8.1,0.199,0.374,0.235,A0A1S3MUJ0,Integrin alpha-4 isoform X1,integrina,False
+cxcr4,9.5,6.9,9.7,8.2,10.6,11.2,12.3,14.6,15.0,8.8,7.3,7.7,0.186,0.357,0.216,A0A1S2X623,C-X-C chemokine receptor type 4,receptor de quimioquina/citoquina,False
+LOC106581895,8.2,5.0,7.5,4.8,9.0,9.2,22.0,21.2,12.7,9.6,5.5,8.3,0.14,0.256,0.215,A0A1S3NX31,Interferon alpha/beta receptor 1a isoform X1,receptor de quimioquina/citoquina,False
+il31r,7.8,5.4,7.7,5.8,9.9,9.8,10.4,16.3,11.0,7.8,9.2,7.5,0.169,0.283,0.155,C0HAA1,Interleukin-31 receptor A,receptor de quimioquina/citoquina,False
+LOC106603109,7.5,5.0,7.1,6.4,6.4,6.7,9.8,6.7,38.8,8.3,10.6,6.2,0.151,0.201,0.19,A0A1S3RIZ7,Interleukin-13 receptor subunit alpha-2 isoform X1,receptor de quimioquina/citoquina,False
+tlr1,6.4,4.2,5.7,4.4,6.3,6.4,20.8,14.4,8.7,6.1,8.3,4.5,0.135,0.213,0.141,A0A1S3RSJ3,Toll-like receptor 1,TLR,True
+ifngr1l2,6.0,4.3,5.4,4.9,6.4,7.0,11.1,6.9,10.6,6.9,6.9,5.7,0.116,0.214,0.131,A0ABM3E4C6,Interferon gamma receptor 1-like 2 isoform X1,receptor de quimioquina/citoquina,False
+il12rb2,5.9,4.2,6.0,4.6,7.9,6.4,5.0,23.9,9.5,5.8,5.5,4.2,0.118,0.222,0.133,A0ABM3C995,Interleukin-12 receptor subunit beta-2 isoform X1,receptor de quimioquina/citoquina,False
+LOC106609274,5.5,4.9,5.0,4.1,6.1,6.6,7.4,7.4,10.8,5.5,3.7,6.0,0.122,0.162,0.115,A0A1S3SG99,Interleukin-15 receptor subunit alpha isoform X1,receptor de quimioquina/citoquina,False
+c7a,5.0,3.3,5.0,4.0,4.3,4.3,4.9,3.6,33.6,4.7,4.6,3.4,0.121,0.126,0.105,A0A1S2X0V8,Complement component C7,complemento (receptor/componente),False
+LOC106586256,4.7,3.1,4.4,3.2,7.3,6.1,9.6,3.2,8.6,4.1,4.6,6.1,0.089,0.151,0.111,A0A1S3PM83,Disintegrin and metalloproteinase domain-containing protein 23 isoform X1,integrina,False
+LOC106577667,4.7,3.4,4.1,3.4,5.0,6.5,7.5,4.7,10.5,4.4,6.9,7.3,0.101,0.124,0.109,A0ABM3DEX3,Interleukin-5 receptor subunit alpha isoform X1,receptor de quimioquina/citoquina,False
+LOC106601627,4.2,3.2,4.0,3.1,3.7,4.2,7.9,11.6,7.1,3.7,5.0,4.2,0.103,0.136,0.075,A0ABM3CJY6,Sialoadhesin,lectina tipo I / siglec,True
+LOC106584732,4.1,3.4,3.7,2.4,6.7,5.0,6.4,7.8,7.3,5.6,3.7,4.9,0.079,0.165,0.084,A0ABM3DU62,Disintegrin and metalloproteinase domain-containing protein 10 (EC 3.4.24.81) (Kuzbanian protein homolog),integrina,False
+LOC106562893,3.9,3.6,3.4,2.5,5.6,3.6,6.2,5.2,7.6,7.7,3.7,7.1,0.085,0.117,0.083,A0A1S3KYR2,Interleukin-6 receptor subunit beta isoform X1,receptor de quimioquina/citoquina,False
+LOC106581002,3.7,2.2,3.7,2.9,3.9,2.9,4.0,3.7,23.3,3.1,5.0,3.5,0.076,0.1,0.088,A0A1S3NRS7,Complement C4-B,complemento (receptor/componente),False
+LOC123726642,3.4,1.9,2.9,2.4,3.9,2.8,13.2,2.9,4.1,7.9,1.4,2.0,0.067,0.114,0.076,A0ABM3CT58,LOW QUALITY PROTEIN: macrophage mannose receptor 1-like,lectina tipo C,False
+ifngr2b,3.3,2.3,2.9,2.4,8.4,4.3,4.3,3.8,4.9,3.7,1.8,4.4,0.061,0.144,0.066,A0ABM2BIP8,Interleukin-10 receptor subunit beta-like precursor,receptor de quimioquina/citoquina,False
+il4ra,3.0,1.7,2.5,2.3,6.4,4.0,4.8,3.6,6.7,3.4,2.8,3.4,0.061,0.145,0.046,A0A1S3R9I1,Interleukin-4 receptor alpha chain isoform X1,receptor de quimioquina/citoquina,False
+LOC106602030,2.9,2.2,2.9,2.2,3.3,2.7,3.4,9.3,4.0,3.7,3.7,2.8,0.053,0.1,0.068,A0A1S3RDW3,Toll-like receptor 13,TLR,False
+il13ra1,2.7,1.7,2.6,2.1,2.7,3.5,4.3,2.8,4.9,2.8,2.8,3.0,0.053,0.109,0.056,A0A1S2X1G7,Interleukin-13 receptor subunit alpha-1 precursor,receptor de quimioquina/citoquina,False
+LOC100302030,2.6,1.7,2.3,2.1,2.9,2.6,7.4,4.3,3.2,3.0,2.8,2.3,0.066,0.065,0.049,A0A1S2X7V5,TLR8-like precursor,TLR,False
+c1qc,2.6,2.7,2.4,1.8,3.6,2.8,5.2,2.8,3.7,2.4,0.9,3.4,0.047,0.048,0.071,B5X3K9,Complement C1q subcomponent subunit C,complemento (receptor/componente),False
+tlr3,2.5,1.8,2.0,1.7,6.2,2.7,5.8,1.9,4.4,3.8,3.7,2.4,0.058,0.115,0.036,A0A1S3RFT8,Toll-like receptor 3,TLR,False
+LOC106595009,2.4,1.5,2.1,1.8,3.4,3.2,5.7,2.4,3.1,2.0,1.8,3.7,0.046,0.085,0.053,A0ABM3D9G3,Interleukin-18 receptor 1,receptor de quimioquina/citoquina,False
+ccr6,2.3,1.4,2.0,1.3,3.5,2.6,8.6,1.4,3.3,3.0,1.4,2.5,0.045,0.09,0.047,A0A1S2WZY6,C-C chemokine receptor type 6,receptor de quimioquina/citoquina,False
+itgae.2,2.2,1.6,2.1,1.8,3.2,2.8,4.0,2.4,3.5,2.0,2.8,2.0,0.033,0.09,0.055,A0A1S3SZN4,Integrin alpha-E,integrina,False
+ccr9a,2.1,1.5,2.2,1.8,2.7,2.3,2.3,7.3,3.1,1.7,2.8,1.1,0.047,0.08,0.042,A0ABM3CSP5,C-C chemokine receptor type 9a isoform X1,receptor de quimioquina/citoquina,False
+LOC106612859,2.1,1.7,1.8,1.7,2.8,2.0,2.3,3.1,2.1,2.1,1.8,8.5,0.047,0.05,0.05,A0A1S3SZZ7,Scavenger receptor class F member 1,receptor scavenger,True
+LOC106568165,2.0,1.6,1.9,1.9,2.1,2.7,2.4,1.6,3.1,2.3,1.8,1.9,0.041,0.077,0.044,A0A1S3LS12,Interleukin-7 receptor subunit alpha isoform X1,receptor de quimioquina/citoquina,False
+LOC106600995,2.0,1.1,1.6,1.3,2.0,1.7,7.1,1.8,8.6,1.4,1.8,2.1,0.038,0.054,0.046,A0A1S3R8Y3,C-type mannose receptor 2 isoform X1,lectina tipo C,True
+LOC106613909,1.7,0.9,1.3,1.1,6.5,2.6,3.7,1.3,2.3,1.3,2.3,1.2,0.025,0.092,0.031,A0ABM3CB16,Disintegrin and metalloproteinase domain-containing protein 9 isoform X1,integrina,False
+LOC106561820,1.7,1.0,1.3,1.1,3.9,1.8,3.2,2.0,3.2,1.4,0.5,6.2,0.031,0.049,0.038,A0A1S3KTB9,Integrin alpha-1,integrina,False
+LOC106586912,1.6,1.4,1.4,1.0,1.8,1.6,2.2,1.8,4.9,2.3,0.9,2.4,0.031,0.056,0.033,A0ABM3DYF7,Integrin alpha-V,integrina,True
+LOC106607440,1.6,0.8,1.6,1.1,4.0,2.1,2.6,1.7,1.9,3.6,1.4,0.7,0.03,0.082,0.028,A0A1S3S697,Interleukin-3 receptor class 2 subunit beta isoform X3,receptor de quimioquina/citoquina,False
+ccr12a,1.5,1.2,1.3,1.1,2.2,1.5,4.7,1.2,1.5,1.2,2.8,1.4,0.034,0.052,0.029,A0A1S2X6S0,Chemokine (C-C motif) receptor 12a,receptor de quimioquina/citoquina,False
+LOC106608581,1.5,1.0,1.3,1.0,1.6,1.1,1.6,1.2,12.5,1.2,2.3,1.0,0.029,0.029,0.038,A0A1S3SCJ5,Complement component C1q receptor,complemento (receptor/componente),True
+mcamb,1.4,1.0,1.0,1.1,2.0,1.6,1.4,0.8,6.1,1.5,1.8,2.1,0.027,0.033,0.033,A0ABM3DKU7,Cell surface glycoprotein MUC18 isoform X1,mucina / glicoproteina de superficie,False
+itga8,1.4,0.7,1.2,0.9,2.0,1.3,1.0,1.3,3.3,1.1,1.4,8.0,0.03,0.038,0.029,A0ABM3DHN0,Integrin alpha-8,integrina,False
+LOC106587268,1.3,0.3,0.7,0.6,9.7,3.2,1.6,1.3,0.5,0.9,0.9,0.5,0.0,0.219,0.001,A0A1S3PUT7,Cadherin-1,cadherina,True
+il17rb,1.3,0.9,1.4,0.9,3.6,1.8,1.3,1.2,2.2,1.4,2.3,0.9,0.024,0.068,0.022,A0A1S3LHL4,Interleukin-17 receptor B isoform X1,receptor de quimioquina/citoquina,False
+LOC106580111,1.3,0.5,0.9,0.9,5.6,2.3,1.8,0.6,1.3,1.3,0.5,2.1,0.017,0.091,0.018,A0ABM3DHT9,Disintegrin and metalloproteinase domain-containing protein 15 isoform X1,integrina,False
+LOC106589476,1.1,0.7,0.9,0.8,3.3,1.5,1.0,0.8,4.8,0.5,0.5,0.9,0.018,0.039,0.025,A0A1S3Q4Y1,Integrin beta,integrina,False
+LOC106600863,1.1,0.7,0.9,0.8,0.6,1.2,1.4,2.7,1.9,4.8,1.4,0.9,0.025,0.035,0.022,A0ABM3EIS0,Integrin alpha-3,integrina,False
+c8g,1.0,0.7,0.8,0.8,0.8,0.8,0.9,1.0,4.2,3.3,1.4,0.8,0.022,0.042,0.017,A0A1S2X5I1,Complement component C8 gamma chain precursor,complemento (receptor/componente),False
+LOC106565164,1.0,0.7,0.9,0.9,1.4,1.5,1.7,1.3,1.9,0.9,0.9,0.7,0.011,0.013,0.038,A0ABM3CLH7,Mucin-12-like isoform X2,mucina / glicoproteina de superficie,False
+LOC106610997,1.0,0.7,0.9,0.6,1.1,0.9,2.2,0.8,2.3,0.9,0.5,2.6,0.022,0.028,0.019,A0ABM3FBT7,Integrin alpha-9,integrina,False
+LOC106607455,1.0,0.6,1.1,0.7,1.3,1.4,0.9,1.2,1.3,0.6,2.8,1.2,0.016,0.039,0.024,A0A1S3S6C4,Integrin alpha-IIb,integrina,False
+LOC106573404,0.9,0.6,0.8,0.7,1.1,0.8,3.8,0.6,1.5,0.9,0.9,0.7,0.027,0.049,0.007,A0A1S3MKZ5,C-type lectin domain family 4 member A isoform X2,lectina tipo C,False
+itga9,0.9,0.5,0.8,0.6,1.3,0.7,1.5,0.3,6.3,0.9,0.9,1.5,0.02,0.025,0.018,A0A1S3Q6F4,LOW QUALITY PROTEIN: integrin alpha-9,integrina,False
+LOC106572564,0.9,0.5,0.8,0.6,0.7,0.9,0.7,0.6,1.7,5.5,1.4,0.5,0.02,0.021,0.019,A0A1S3MHH7,Interleukin-11 receptor subunit alpha,receptor de quimioquina/citoquina,False
+LOC106610444,0.9,0.6,0.8,0.8,0.6,1.5,1.0,0.9,2.0,0.8,1.8,0.7,0.015,0.021,0.027,A0A1S3SLT5,C-type lectin domain family 4 member F-like isoform X1,lectina tipo C,False
+LOC106566489,0.8,0.6,0.9,0.6,1.0,0.9,0.7,1.1,1.2,0.7,0.9,1.2,0.015,0.018,0.021,A0A1S3LGG3,Scavenger receptor cysteine-rich type 1 protein M130,receptor scavenger,False
+LOC106582258,0.8,0.5,1.0,0.7,1.1,1.3,0.6,0.9,1.1,0.4,0.5,0.6,0.019,0.03,0.015,A0A1S3NZ22,Interleukin-1 receptor type 1,receptor de quimioquina/citoquina,False
+LOC106571879,0.8,0.7,0.6,0.4,1.4,1.1,0.8,2.0,1.3,0.7,1.4,0.9,0.015,0.024,0.019,A0A1S3MCS6,Interleukin-17 receptor E-like,receptor de quimioquina/citoquina,False
+tlr9,0.7,0.5,0.5,0.5,1.1,0.7,1.3,2.7,1.0,0.7,0.0,0.4,0.01,0.036,0.014,A0A1S3LGL6,Toll-like receptor 9 isoform X1,TLR,True
+LOC106581030,0.7,0.5,0.7,0.4,0.7,0.6,0.6,0.4,1.2,0.5,0.0,3.8,0.014,0.017,0.017,A0ABM3DLK6,LOW QUALITY PROTEIN: scavenger receptor class F member 1,receptor scavenger,False
+LOC106567650,0.6,0.4,0.6,0.4,0.7,0.8,0.9,1.3,1.1,0.7,1.4,0.9,0.013,0.019,0.014,A0ABM3CMU9,Interleukin-31 receptor subunit alpha isoform X2,receptor de quimioquina/citoquina,False
+LOC106585229,0.6,0.3,0.4,0.4,0.6,0.5,2.1,0.6,2.3,0.7,0.0,0.7,0.012,0.028,0.01,A0A1S3PGF9,Scavenger receptor class F member 2 isoform X1,receptor scavenger,True
+LOC106576002,0.6,0.4,0.5,0.4,2.4,1.0,0.5,0.5,0.9,0.6,0.5,0.4,0.008,0.032,0.011,A0ABM3D6N6,Disintegrin and metalloproteinase domain-containing protein 22 isoform X1,integrina,False
+clec11a,0.6,0.5,0.6,0.6,0.4,0.6,0.5,0.8,1.3,1.0,0.0,1.9,0.015,0.012,0.015,A0A1S3S8H7,C-type lectin domain family 11 member A,lectina tipo C,False
+LOC106573839,0.5,0.4,0.5,0.5,0.3,0.5,0.7,1.5,0.8,0.4,0.5,0.5,0.009,0.007,0.016,A0ABM3EV18,Toll-like receptor 12,TLR,False
+il1r2,0.5,0.3,0.6,0.3,0.8,0.5,1.1,0.4,1.4,0.4,0.9,0.3,0.014,0.021,0.006,A0ABM3DWJ3,Interleukin-1 receptor type II isoform X1,receptor de quimioquina/citoquina,False
+LOC106571406,0.5,0.3,0.4,0.3,0.6,0.5,1.6,0.6,1.6,0.4,0.5,0.2,0.009,0.015,0.011,A0A1S3MAC9,Scavenger receptor class A member 5,receptor scavenger,True
+crfb16,0.4,0.1,0.1,0.2,4.4,1.3,0.2,0.2,0.1,0.0,0.5,0.1,0.0,0.061,0.0,A0ABM3CT73,Interleukin-20 receptor subunit beta isoform X2,receptor de quimioquina/citoquina,False
+adam19a,0.4,0.2,0.4,0.3,0.4,0.8,1.3,0.3,0.6,0.4,0.5,0.2,0.007,0.014,0.01,A0ABM3F292,Disintegrin and metalloproteinase domain-containing protein 33 isoform X1,integrina,False
+ifngr2a,0.4,0.2,0.4,0.2,0.6,0.4,1.1,0.6,0.6,0.4,0.5,0.2,0.008,0.014,0.007,A0A088N5X4,Interferon gamma receptor 2a precursor,receptor de quimioquina/citoquina,False
+LOC106601102,0.4,0.2,0.3,0.2,1.8,0.8,0.7,0.8,0.5,0.1,0.0,0.0,0.005,0.027,0.007,A0ABM3EJ22,Interleukin-21 receptor,receptor de quimioquina/citoquina,False
+LOC106604502,0.4,0.2,0.3,0.3,0.4,0.4,0.5,0.3,1.1,1.1,0.0,1.8,0.009,0.006,0.009,A0A1S3RQX2,Protocadherin-1 isoform X1,cadherina,False
+LOC106573398,0.3,0.3,0.4,0.3,0.1,0.3,0.2,0.2,0.2,0.5,2.8,0.2,0.012,0.003,0.004,A0ABM3EVL7,Complement C4,complemento (receptor/componente),False
+LOC106605509,0.3,0.1,0.3,0.3,0.3,0.2,1.0,0.3,0.3,0.3,0.0,0.0,0.013,0.004,0.0,A0A1S3RXU8,LOW QUALITY PROTEIN: toll-like receptor 13,TLR,False
+ifngr1l1,0.3,0.1,0.3,0.3,1.6,0.5,0.2,0.3,0.6,0.7,0.5,0.1,0.006,0.021,0.003,A0ABM2BHU9,Interferon gamma receptor 1-like 1,receptor de quimioquina/citoquina,False
+LOC106566619,0.3,0.2,0.4,0.2,0.8,0.4,0.4,0.4,0.6,0.4,0.0,0.2,0.006,0.012,0.008,A0A1S3LH69,Interleukin-17 receptor C isoform X1,receptor de quimioquina/citoquina,False
+LOC106565237,0.3,0.2,0.2,0.2,0.9,0.5,0.0,0.2,1.1,0.2,0.0,0.1,0.004,0.014,0.005,A0A1S3L9G8,Integrin alpha-5,integrina,True
+LOC106583707,0.3,0.4,0.3,0.1,0.5,0.4,0.3,0.3,0.6,0.2,0.5,0.2,0.008,0.006,0.005,A0ABM3DQE9,Integrin alpha-7 isoform X1,integrina,False
+LOC106605836,0.3,0.2,0.3,0.3,0.4,0.3,0.7,0.0,0.5,0.9,0.5,0.1,0.008,0.009,0.007,A0ABM3EUJ9,C-type lectin domain family 1 member B isoform X1,lectina tipo C,False
+LOC106569656,0.2,0.1,0.2,0.2,0.6,0.3,0.9,0.1,0.2,0.2,0.5,0.1,0.005,0.011,0.004,A0ABM3E9E9,C-type lectin domain family 12 member B isoform X3,lectina tipo C,False
+LOC106611039,0.2,0.1,0.1,0.2,0.1,0.2,0.3,0.3,0.1,0.1,2.3,0.2,0.004,0.003,0.002,A0ABM3F802,C-type lectin domain family 10 member A isoform X1,lectina tipo C,False
+LOC106571364,0.2,0.1,0.1,0.1,0.7,0.3,0.2,0.2,0.2,0.1,0.9,0.1,0.003,0.006,0.003,A0A1S3M9H9,Interleukin-22 receptor subunit alpha-1 isoform X1,receptor de quimioquina/citoquina,False
+LOC106564380,0.2,0.1,0.2,0.1,0.1,0.5,0.1,0.1,0.4,0.1,0.5,0.0,0.003,0.005,0.005,A0ABM3E0A8,Interleukin-2 receptor subunit beta isoform X1,receptor de quimioquina/citoquina,False
+tlr2,0.2,0.1,0.2,0.1,0.4,0.2,1.1,1.1,0.3,0.2,0.0,0.2,0.003,0.008,0.006,A0ABM3F232,Toll-like receptor 2,TLR,True
+LOC106563113,0.2,0.1,0.2,0.1,0.3,0.2,0.9,0.2,0.2,0.2,0.0,0.0,0.002,0.004,0.005,A0A1S3KYM0,Toll-like receptor 8,TLR,False
+LOC106572353,0.2,0.1,0.2,0.1,0.6,0.3,0.3,0.5,0.4,0.1,0.0,0.1,0.003,0.013,0.003,A0A1S3MFD1,Complement factor H,complemento (receptor/componente),True
+itga3b,0.2,0.1,0.1,0.1,0.4,0.3,0.2,0.0,0.6,0.3,0.0,0.1,0.002,0.009,0.003,A0A1S3NGB2,Integrin alpha-3b,integrina,False
+i20ra,0.2,0.2,0.2,0.2,0.1,0.4,0.2,0.1,0.3,0.2,0.0,0.4,0.004,0.002,0.007,C0HB86,Interleukin-20 receptor alpha chain,receptor de quimioquina/citoquina,False
+LOC106574938,0.2,0.1,0.1,0.1,0.5,0.2,0.8,0.2,0.1,0.1,0.0,0.2,0.003,0.007,0.004,A0ABM3D525,Interleukin-1 receptor accessory protein-like 1-B isoform X1,receptor de quimioquina/citoquina,False
+cxcr5,0.2,0.1,0.3,0.1,0.1,0.1,0.1,1.7,0.2,0.2,0.0,0.1,0.004,0.009,0.004,A0A1S3T393,C-X-C chemokine receptor type 5,receptor de quimioquina/citoquina,False
+LOC106571409,0.2,0.1,0.2,0.2,0.1,0.1,0.2,0.1,2.3,0.3,0.9,0.4,0.005,0.002,0.006,A0A1S3MAD4,Scavenger receptor class A member 3,receptor scavenger,True
+LOC106571469,0.1,0.0,0.1,0.0,1.2,0.2,0.0,0.0,0.2,0.2,0.0,0.1,0.001,0.01,0.0,A0A1S3MAI0,Toll-like receptor 5,TLR,True
+c3ar1,0.1,0.0,0.1,0.1,0.0,0.1,0.3,0.2,0.1,0.1,0.0,0.1,0.002,0.004,0.001,A0A1S3LU94,C3a anaphylatoxin chemotactic receptor,complemento (receptor/componente),True
+il23r,0.1,0.0,0.1,0.0,0.1,0.1,0.1,0.1,0.0,0.1,0.0,0.2,0.0,0.006,0.001,A0A1S3T6P3,Interleukin-23 receptor,receptor de quimioquina/citoquina,False
+il20ra,0.1,0.1,0.2,0.1,0.2,0.1,0.3,0.1,0.2,0.2,0.0,0.1,0.002,0.005,0.003,A0A1S3S8B3,Interleukin-20 receptor subunit alpha,receptor de quimioquina/citoquina,False
+LOC106575569,0.1,0.1,0.1,0.1,0.4,0.1,0.1,0.2,0.2,0.2,0.0,0.2,0.002,0.003,0.003,A0ABM3D8I5,Interleukin-1 receptor accessory protein-like 1 isoform X1,receptor de quimioquina/citoquina,False
+LOC106586275,0.1,0.1,0.0,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.0,0.1,0.001,0.002,0.002,A0A1S3PMI2,Interleukin-1 receptor-like 1,receptor de quimioquina/citoquina,False
+LOC106591088,0.1,0.1,0.0,0.1,0.3,0.0,0.1,0.0,0.2,0.1,0.0,0.0,0.001,0.003,0.001,A0ABM3CG12,Integrin alpha-11,integrina,False
+LOC123739010,0.1,0.1,0.1,0.1,0.1,0.1,0.2,0.0,0.4,0.1,0.0,0.2,0.003,0.003,0.001,A0ABM3EEQ6,C-type lectin domain family 4 member M isoform X2,lectina tipo C,False
+c9,0.1,0.1,0.2,0.2,0.1,0.2,0.3,0.1,0.0,0.1,0.5,0.0,0.005,0.001,0.002,A0A1S3LT49,Complement component C9,complemento (receptor/componente),False
+c8a,0.1,0.0,0.1,0.1,0.1,0.0,0.0,0.2,0.2,0.1,0.5,0.0,0.002,0.001,0.001,A0A1S3LZ65,Complement component C8 alpha chain,complemento (receptor/componente),False
+itgbl1,0.1,0.1,0.1,0.1,0.1,0.0,0.1,0.1,0.6,0.2,0.0,0.1,0.001,0.004,0.003,A0A1S3NV28,Integrin beta-like protein 1,integrina,False
+LOC106581763,0.1,0.0,0.1,0.1,0.5,0.2,0.1,0.0,0.1,0.2,0.0,0.1,0.001,0.006,0.001,A0A1S3NW76,Integrin alpha-6 isoform X1,integrina,False
+LOC106577343,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.3,0.9,0.0,0.0,0.1,0.002,0.002,0.003,A0ABM3DE78,Disintegrin and metalloproteinase domain-containing protein 12,integrina,False
+LOC106612150,0.1,0.1,0.0,0.0,0.1,0.1,0.1,0.1,0.2,0.0,0.0,0.1,0.001,0.001,0.002,A0ABM3F9Y5,Disintegrin and metalloproteinase domain-containing protein 19 isoform X1,integrina,False
+LOC106602773,0.1,0.0,0.1,0.0,0.3,0.1,0.1,0.0,0.3,0.0,0.5,0.1,0.001,0.006,0.002,A0A1S3RH44,C-type lectin domain family 4 member E isoform X1,lectina tipo C,False
+ccr10,0.1,0.0,0.0,0.0,0.0,0.1,0.0,0.1,0.2,0.1,0.0,0.1,0.001,0.002,0.001,A0A1S3NHM1,C-C chemokine receptor type 10,receptor de quimioquina/citoquina,False
+ifngr1b,0.1,0.0,0.1,0.1,0.3,0.1,0.3,0.1,0.1,0.1,0.0,0.2,0.001,0.002,0.003,A0ABM2BIH7,Interferon gamma receptor 1b precursor,receptor de quimioquina/citoquina,False
+LOC106568508,0.1,0.0,0.1,0.1,0.1,0.1,0.0,0.1,0.0,0.1,0.9,0.1,0.001,0.001,0.002,A0A1S3LTT7,Macrophage mannose receptor 1,lectina tipo C,True
+LOC106595495,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.9,0.0,0.001,0.0,0.001,A0A1S3QRL5,Complement C3,complemento (receptor/componente),True
+LOC106605325,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.0,0.001,0.001,A0A1S3RVH2,Toll-like receptor 2 type-1,TLR,True
+LOC106580799,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0A1S3NQL8,Toll-like receptor 2 type-2,TLR,False
+LOC106588859,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.2,0.0,0.0,0.0,0.0,0.0,0.0,A0A1S3Q1K8,TLR4 interactor with leucine rich repeats,TLR,False
+LOC106602772,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.001,A0ABM3ENT7,C-type lectin domain family 6 member A,lectina tipo C,False
+LOC106602216,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0ABM3F5I2,C-type lectin domain-containing protein,lectina tipo C,False
+LOC106596782,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0ABM3D1A6,Collectin-10 isoform X1,lectina tipo C,False
+LOC123733390,0.0,0.0,0.0,0.0,0.0,0.1,0.3,0.0,0.1,0.0,0.0,0.1,0.001,0.002,0.0,A0ABM3ECH2,C-type lectin domain family 4 member K-like isoform X1,lectina tipo C,False
+LOC106591080,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.001,0.0,A0A1S3QCN5,C-type lectin domain family 20 member A isoform X1,lectina tipo C,False
+LOC106562265,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0A1S3KUX2,C-type lectin domain family 18 member A,lectina tipo C,False
+LOC106601975,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0ABM3EM76,C-type lectin domain family 19 member A,lectina tipo C,False
+LOC106595728,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.1,0.1,0.1,0.0,0.0,0.0,0.002,0.001,A0ABM3D864,Integrin alpha-10,integrina,False
+LOC106607274,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.1,0.0,0.0,0.0,0.2,0.001,0.001,0.001,A0A1S3S5D0,Disintegrin and metalloproteinase domain-containing protein 11 isoform X1,integrina,False
+LOC106611382,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0A1S3SRR1,LOW QUALITY PROTEIN: complement component C1q receptor-like,complemento (receptor/componente),False
+LOC106585965,0.0,0.0,0.0,0.0,0.3,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.002,0.0,A0ABM3DW30,Integrin alpha-2,integrina,False
+LOC106565612,0.0,0.0,0.0,0.0,0.3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.002,0.0,A0A1S3LBU4,Collectin-11,lectina tipo C,False
+LOC106569855,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0ABM3CVU6,Mucin-17,mucina / glicoproteina de superficie,True
+muc13b,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0,0.1,0.1,0.0,0.0,0.001,0.0,0.001,A0ABM3DIB8,Mucin-13b isoform X1,mucina / glicoproteina de superficie,False
+LOC106561859,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.0,0.0,A0A1S3KSB6,"Beta-1,3-galactosyl-O-glycosyl-glycoprotein beta-1,6-N-acetylglucosaminyltransferase 3 (EC 2.4.1.102) (EC 2.4.1.148) (EC 2.4.1.150) (C2GnT-mucin type)",mucina / glicoproteina de superficie,False
+i17ra,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,0.1,0.0,0.0,0.0,0.001,0.0,C0H963,Interleukin-17 receptor A,receptor de quimioquina/citoquina,False
+LOC106565917,0.0,0.1,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.1,0.0,0.1,0.001,0.003,0.0,A0A1S3LE35,Mucin-3A,mucina / glicoproteina de superficie,False
+cxcr2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.001,A0A1S3NX06,C-X-C chemokine receptor type 1,receptor de quimioquina/citoquina,False
+LOC106575150,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,A0A1S3MUL3,Interleukin-10 receptor subunit beta,receptor de quimioquina/citoquina,False
+LOC123738737,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0ABM3EEG2,Mucin-2-like,mucina / glicoproteina de superficie,False
+LOC106591402,0.0,0.0,0.1,0.1,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.001,0.003,0.001,A0ABM3D5Z4,Interleukin-18 receptor accessory protein-like isoform X1,receptor de quimioquina/citoquina,False
+il22ra2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0A1S3Q3G6,Interleukin-22 receptor subunit alpha-2,receptor de quimioquina/citoquina,False
+LOC106566621,0.0,0.1,0.0,0.0,0.1,0.1,0.1,0.0,0.0,0.1,0.0,0.0,0.001,0.0,0.001,A0ABM3CR12,LOW QUALITY PROTEIN: interleukin-17 receptor C-like,receptor de quimioquina/citoquina,False
+LOC106579378,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.001,0.001,A0A1S3NGW5,Interleukin-9 receptor isoform X2,receptor de quimioquina/citoquina,False
+marco,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,A0ABM3DXY6,Soluble scavenger receptor cysteine-rich domain-containing protein SSC5D,receptor scavenger,False
+LOC106570622,0.0,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.2,0.2,0.5,0.0,0.001,0.002,0.0,A0A1S3M6H1,Scavenger receptor cysteine-rich type 1 protein M160 isoform X2,receptor scavenger,False
+LOC106567402,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.001,0.0,A0A1S3LM74,Scavenger receptor cysteine-rich domain-containing group B protein,receptor scavenger,False
+tfr2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0,A0ABM3F1Y7,Transferrin receptor protein 2,transferrina / hierro,True
