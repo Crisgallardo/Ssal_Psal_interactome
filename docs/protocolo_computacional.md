@@ -3,7 +3,7 @@
 Screening de antígenos de *Piscirickettsia salmonis* para una vacuna recombinante en
 *Salmo salar*, con co-folding hospedador–patógeno como criterio de priorización.
 
-Estado: en ejecución. Última actualización: 2026-12-25.
+Estado: en ejecución. Última actualización: 2026-12-30.
 
 Este documento es el protocolo, no la bitácora. Cada decisión metodológica que se toma
 queda aquí con su justificación y sus parámetros, de modo que el análisis sea
@@ -239,33 +239,73 @@ El factor H y DAF van en el panel por el lado contrario: no son puertas de entra
 reguladores del complemento que muchas bacterias secuestran para evadirlo, así que un
 antígeno que los una es interesante justamente por eso.
 
-### 2.4 Pendiente
+### 2.4 Filtro por expresión
+
+El panel tier-0 de 2.3 es por literatura. El corte final del panel es empírico y se hace
+con tres fuentes de expresión del investigador: single-cell de riñón cefálico, dos
+experimentos bulk previos y un RNA-seq con réplicas cuantificado con Salmon contra
+`GCF_905237065.1_Ssal_v3.1` y analizado con DESeq2.
+
+Dos reglas metodológicas que salieron de ese trabajo y valen más allá de este proyecto:
+
+1. **Ninguna abundancia se interpreta sobre un universo cerrado de genes.** Normalizar el
+   TPM dentro del panel (sumar un millón sobre 214 genes) hace que un gen de abundancia
+   absoluta ínfima parezca abundante. Siempre contra el transcriptoma completo.
+2. **El filtro de expresión va antes del co-folding**, no después: plegar pares contra
+   receptores que el pez no expresa en el tejido relevante es gasto de GPU.
+
+Los datos, los informes y la tabla del set final de receptores son material no publicado
+y están en el repositorio privado del proyecto, no aquí.
+
+### 2.5 Pendiente
 
 - Las entradas de UniProt para integrina beta-1 (360 aa) y beta-3 (131 aa) están
   truncadas; hay que tomar esas secuencias del proteoma RefSeq Ssal_v3.1 antes de
   plegarlas.
-- Integración de las tablas de expresión del investigador (single-cell y transcriptómica
-  de tejidos durante la infección) para quedarse con los receptores expresados en los
-  tipos celulares y la ventana temporal relevantes. Ese filtro es el que decide el corte
-  final del panel; mientras tanto el tier-0 es por literatura.
 
 ---
 
 ## 3. Co-folding e inmunoinformática
 
-Pendiente.
+En ejecución. El conjunto de pares concreto depende del filtro por expresión y vive en el
+repositorio privado; aquí queda el método.
 
-- Boltz en Modal sobre los pares seleccionados.
-- **Distribución nula obligatoria**: un conjunto de pares aleatorios de tamaño
-  comparable, para fijar el umbral de ipTM y de PAE de interfaz empíricamente en vez
-  de usar un corte arbitrario. Sin esto, la tasa de falsos positivos del co-folding no
-  es interpretable.
-- Estructuras monoméricas de todos los antígenos del surfaceome, necesarias para
-  epítopos conformacionales.
+### 3.1 Preparación de las cadenas
+
+Cada receptor se recorta a su ectodominio según la topología anotada: la proteína madura
+si es secretada; del final del péptido señal hasta la hélice transmembrana si es tipo I;
+del final de la TM al C-terminal si es tipo II; sin recorte si es politópica. Los
+ectodominios de más de 700 aa se parten en fragmentos guiados por los dominios anotados,
+con 20 aa de solape, para que ningún par pase de unos 2.000 tokens. La cola
+citoplasmática y la TM no participan del contacto y solo consumen tokens.
+
+### 3.2 Un MSA por proteína, no por par
+
+Calcular el MSA por par multiplica el trabajo por dos órdenes de magnitud; por proteína
+son tantas búsquedas como cadenas únicas. Los YAML de Boltz apuntan a
+`msa/<chain_id>.a3m`, generado una sola vez. La búsqueda de MSA es más cara que el
+plegamiento, así que esta decisión es la que hace viable el tamizaje.
+
+### 3.3 Distribución nula obligatoria
+
+Un brazo de proteínas señuelo, plegadas contra las mismas cadenas del hospedador, fija
+empíricamente los umbrales de ipTM y de PAE de interfaz. Sin él la tasa de falsos
+positivos del co-folding no es interpretable y cualquier corte sería arbitrario.
+
+### 3.4 Dónde corre
+
+En un clúster SLURM de la Universidad de Washington, no en Modal: al tamaño que alcanzó
+el conjunto, Modal consumiría el tope de 900 USD autorizado completo. El trabajo es un
+arreglo de SLURM con dos variantes de entorno (módulo del clúster o venv propio).
+
+### 3.5 Después del co-folding
+
+- Estructuras monoméricas de los antígenos del surfaceome, necesarias para epítopos
+  conformacionales.
 - Epítopos B lineales y conformacionales (BepiPred, DiscoTope sobre la estructura).
 - Epítopos T: limitación conocida. Los predictores de MHC están entrenados en humano y
-  ratón y no hay equivalente validado para los MHC de salmón. Esta evidencia será la
-  más débil del conjunto y debe ponderarse como tal.
+  ratón y no hay equivalente validado para los MHC de salmón. Esta evidencia será la más
+  débil del conjunto y debe ponderarse como tal.
 
 ---
 
@@ -286,8 +326,10 @@ Pendiente.
 
 ## Recursos de cómputo
 
-- Local: descarga, ANI, clustering, análisis de tablas.
+- Local: descarga, ANI, clustering, cuantificación RNA-seq, análisis single-cell y
+  análisis de tablas.
 - Modal (workspace `crisgallardo`, environment `3D_Serpin`): predicción de localización
-  y co-folding con GPU. El token del MCP no tiene permiso para crear environments, así
+  subcelular con GPU (TMbed). El token del MCP no tiene permiso para crear environments, así
   que todo se nombra con el prefijo `psal-` (app `psal-surfaceome`, volumen
   `psal-screening`) para no mezclarse con el proyecto de serpinas.
+- Clúster SLURM de la Universidad de Washington: co-folding con Boltz.

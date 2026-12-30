@@ -5,10 +5,20 @@ orientado a priorizar candidatos para el desarrollo de una vacuna recombinante e
 
 ## Estado
 
-🔬 **En ejecución.** Pasos 1 (pangenoma y surfaceome de *P. salmonis*) y 2 (curación de
-receptores de *S. salar*) documentados en
-[`docs/protocolo_computacional.md`](docs/protocolo_computacional.md); co-folding, epítopos
-y lista corta de candidatos aún pendientes.
+🔬 **En ejecución.** Documentado en
+[`docs/protocolo_computacional.md`](docs/protocolo_computacional.md):
+
+- **Paso 1** — pangenoma de 93 ensambles de *P. salmonis*, genogrupos LF-89 y EM-90,
+  surfaceome y secretoma (773 clusters, 181 core en ambos genogrupos). ✅
+- **Paso 2** — 216 receptores de *S. salar* curados desde UniProt y panel tier-0 de 32. ✅
+- **Filtro por expresión** de los receptores con datos del investigador (single-cell,
+  bulk previos y un RNA-seq con réplicas). ✅
+- **Paso 3 — co-folding** con Boltz en un clúster SLURM. ⏳ en ejecución.
+- **Epítopos y lista corta de candidatos** — pendientes.
+
+> Este repositorio contiene el método y los resultados derivados de bases de datos
+> públicas. Los datos no publicados del investigador, los informes de expresión y las
+> tablas de candidatos están en un repositorio privado del proyecto.
 
 ## Dashboard
 
