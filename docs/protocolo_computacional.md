@@ -267,8 +267,8 @@ y están en el repositorio privado del proyecto, no aquí.
 
 ## 3. Co-folding e inmunoinformática
 
-En ejecución. El conjunto de pares concreto depende del filtro por expresión y vive en el
-repositorio privado; aquí queda el método.
+Terminado. El conjunto de pares concreto depende del filtro por expresión y vive en el
+repositorio privado; aquí queda el método y la calibración.
 
 ### 3.1 Preparación de las cadenas
 
@@ -294,15 +294,55 @@ positivos del co-folding no es interpretable y cualquier corte sería arbitrario
 
 ### 3.4 Dónde corre
 
-En un clúster SLURM de la Universidad de Washington, no en Modal: al tamaño que alcanzó
-el conjunto, Modal consumiría el tope de 900 USD autorizado completo. El trabajo es un
-arreglo de SLURM con dos variantes de entorno (módulo del clúster o venv propio).
+En UW Hyak Klone, partición preemptible `ckpt-all`, no en Modal: al tamaño que alcanzó el
+conjunto, Modal consumiría el tope de 900 USD autorizado completo. El pipeline está en
+`scripts/cofold_klone/`. Dos cosas resultaron imprescindibles en el clúster: los nodos de
+cómputo no tienen salida a internet, así que los MSA por cadena se calculan fuera y se
+sincronizan; y hay que pasar `--write_full_pae` explícitamente, porque sin las matrices PAE
+completas no se pueden calcular `pDockQ2` ni `ipSAE`.
 
-### 3.5 Después del co-folding
+### 3.5 Calibración del nulo: lo que enseñó el brazo de señuelos
 
-- Estructuras monoméricas de los antígenos del surfaceome, necesarias para epítopos
-  conformacionales.
-- Epítopos B lineales y conformacionales (BepiPred, DiscoTope sobre la estructura).
+Tres resultados que cambian cómo se lee cualquier tamizaje de co-folding de este tipo:
+
+1. **`pDockQ` se satura y no discrimina.** En los negativos, mínimo 0,7417 y mediana, p95,
+   p99 y máximo todos en 0,742. Las métricas que sí separan son las que usan la matriz PAE:
+   `pDockQ2`, `ipSAE` e `iptm_cross`.
+2. **El MSA superficial infla el score.** Los señuelos con composición permutada y `msa:
+   empty` dan un p99 de `iptm_cross` de 0,835 y de `ipSAE` de 0,801, frente a 0,636 y 0,340
+   en los señuelos biológicos con MSA profundo. Las proteínas huérfanas del patógeno
+   (MSA de 1 a 10 secuencias) muestran la misma inflación. Hay que calibrar por separado:
+   las cadenas con MSA ≥ 50 contra los señuelos biológicos, y las de MSA < 50 contra los
+   permutados.
+3. **El umbral tiene que ser por receptor además de global.** Cada receptor tiene su propio
+   máximo en el nulo, y un acierto que no lo supera no es un acierto para ese receptor.
+
+Umbrales empíricos de este tamizaje (percentil 99 de los señuelos biológicos):
+`iptm_cross` > 0,6358, `pDockQ2` > 0,0421, `ipSAE` > 0,3397. Con ellos, ningún señuelo
+biológico pasa las tres métricas a la vez.
+
+### 3.6 Validación multi-semilla
+
+Pasar el umbral con una semilla no basta: dos tercios de los candidatos calibrados no se
+reproducen. Cada candidato se repliega con 3 semillas independientes × 3 muestras de
+difusión (9 modelos), y se exige que la mediana de las tres métricas supere el nulo y que
+la interfaz se repita entre semillas (índice de Jaccard de los residuos de contacto ≥ 0,60
+para el primer nivel, ≥ 0,56 para el segundo). Para un receptor politópico hay un control
+más: proyectar la interfaz sobre el eje del receptor y comprobar que el contacto cae en la
+cara extracelular y no en la intracelular. Y como las secuencias se pliegan completas, hay
+que medir qué fracción de la interfaz cae en el dominio maduro: lo que se apoya en el
+péptido señal no existe en la proteína recombinante.
+
+### 3.7 Después del co-folding
+
+- Estructuras de los antígenos, necesarias para epítopos conformacionales. La cadena del
+  antígeno extraída del complejo sirve como modelo monomérico.
+- Epítopos B lineales y conformacionales. BepiPred-3.0 y DiscoTope-3.0 son la referencia,
+  pero necesitan descarga con licencia; donde no estén disponibles se usan sustitutos
+  documentados (consenso de las escalas de Parker, Emini, Chou-Fasman, Karplus-Schulz y
+  Kolaskar-Tongaonkar para los lineales; accesibilidad relativa por residuo más
+  hidrofilicidad de entorno para los conformacionales) y se declara la sustitución: el
+  orden relativo es utilizable, los valores absolutos no son comparables.
 - Epítopos T: limitación conocida. Los predictores de MHC están entrenados en humano y
   ratón y no hay equivalente validado para los MHC de salmón. Esta evidencia será la más
   débil del conjunto y debe ponderarse como tal.
@@ -311,11 +351,19 @@ arreglo de SLURM con dos variantes de entorno (módulo del clúster o venv propi
 
 ## 4. Score compuesto, lista corta y estrategia de clonación
 
-Pendiente.
+Score y lista corta hechos; la estrategia de clonación queda pendiente. Los candidatos
+concretos están en el repositorio privado; aquí queda el método.
 
-- Ponderación explícita de los cinco criterios, con cada candidato trazable hasta la
-  evidencia que lo sostiene.
-- Lista corta de 8 a 15 antígenos.
+- Cinco criterios normalizados a 0–1 y ponderados: interacción estructural 0,30, epítopos B
+  predichos 0,20, expresión del receptor en el tejido relevante 0,20, conservación en ambos
+  genogrupos 0,15, exposición y fracción de la interfaz en el dominio maduro 0,15. Los
+  epítopos T no entran en el score. Un antígeno validado contra dos receptores distintos
+  recibe un bono pequeño; cuando tiene varios pares se conserva el mejor.
+- La lista corta se separa en dos bloques en vez de ser un solo ranking: núcleo, cuando las
+  tres métricas medianas superan el nulo y al menos 5 de 9 modelos pasan el filtro completo,
+  y secundario cuando la señal es buena en dos métricas pero no en las tres. Un score alto
+  con evidencia estructural floja no es un candidato de primera línea.
+- Lista corta de 8 a 15 antígenos, cada uno trazable hasta la evidencia que lo sostiene.
 - Diseño de construcción: dominio extracelular soluble sin péptido señal ni hélices
   transmembrana, optimización de codones para el sistema de expresión elegido, tags y
   vector.
