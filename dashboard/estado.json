@@ -3,8 +3,8 @@
   "titulo": "Salmo × Psal interactome",
   "lema": "Primero el surfaceome, después el co-folding.",
   "resumen": "Screening estructural de antígenos de <i>Piscirickettsia salmonis</i> para una vacuna recombinante en <i>Salmo salar</i>: pangenoma de los genogrupos LF-89 y EM-90, surfaceome y secretoma del patógeno, co-folding con Boltz-2 contra receptores inmunes y de adhesión del salmón, y priorización por un score compuesto.",
-  "actualizado": "2026-12-30",
-  "computo": "Local + Modal (TMbed) + clúster SLURM (Boltz)",
+  "actualizado": "2026-12-31",
+  "computo": "Local + Modal (TMbed) + UW Hyak Klone (Boltz-2)",
   "protocolo_url": "https://github.com/Crisgallardo/Ssal_Psal_interactome/blob/main/docs/protocolo_computacional.md",
   "repo_url": "https://github.com/Crisgallardo/Ssal_Psal_interactome",
   "tiles": [
@@ -40,13 +40,13 @@
     },
     {
       "label": "Pares co-plegados",
-      "valor": null,
-      "sub": "pendiente paso 3 · corriendo en clúster SLURM"
+      "valor": "6.666",
+      "sub": "5.973 de tamizaje · 693 señuelos · 0 fallas duras"
     },
     {
       "label": "Candidatos en lista corta",
-      "valor": null,
-      "sub": "pendiente paso 4 · meta 8–15"
+      "valor": "11",
+      "sub": "7 en el bloque núcleo · identidades en el repositorio privado"
     }
   ],
   "hallazgos": [
@@ -89,6 +89,22 @@
     [
       "Ninguna abundancia se interpreta sobre un universo cerrado de genes.",
       "Normalizar el TPM dentro de un panel de 214 genes hace que un gen de abundancia absoluta ínfima parezca abundante, y eso cambió la prioridad de candidatos concretos. Siempre contra el transcriptoma completo."
+    ],
+    [
+      "pDockQ se satura y no sirve para discriminar.",
+      "En los 693 señuelos el mínimo es 0,7417 y la mediana, el p95, el p99 y el máximo valen todos 0,742. Las métricas que separan son las que usan la matriz PAE completa: pDockQ2, ipSAE e iptm_cross."
+    ],
+    [
+      "Un MSA superficial infla el score del co-folding.",
+      "Los señuelos de composición permutada, sin MSA, dan un p99 de iptm_cross de 0,835 y de ipSAE de 0,801, frente a 0,636 y 0,340 en los señuelos biológicos con MSA profundo. Hay que calibrar por separado según la profundidad del MSA."
+    ],
+    [
+      "Dos tercios de los aciertos de una semilla no se reproducen.",
+      "De 52 candidatos calibrados, 34 caen al replegarlos con 3 semillas × 3 muestras. Sobreviven 12 interacciones en 11 antígenos presentes en ambos genogrupos."
+    ],
+    [
+      "Un score alto con evidencia estructural floja no es un candidato de primera línea.",
+      "Por eso la lista corta se separa en bloque núcleo y bloque secundario en vez de ser un solo ranking: el antígeno con el score compuesto más alto solo reproduce en 1 de 9 modelos."
     ]
   ],
   "fases": [
@@ -137,16 +153,16 @@
     {
       "num": "3",
       "titulo": "Co-folding e inmunoinformática",
-      "estado": "in_progress",
-      "texto": "Paquete de entrada generado; el tamizaje corre en un clúster SLURM, sin resultados todavía.",
-      "detalle": "Receptores recortados a ectodominio (los largos en fragmentos con 20 aa de solape) contra los 181 antígenos core, más un brazo de señuelos para la distribución nula. Un MSA por proteína y no por par. Boltz en el clúster de la Universidad de Washington, no en Modal."
+      "estado": "done",
+      "texto": "6.666 predicciones sin fallas duras en UW Hyak Klone; 12 interacciones validadas con 3 semillas × 3 muestras.",
+      "detalle": "Umbrales empíricos del nulo biológico (p99): iptm_cross 0,6358, pDockQ2 0,0421, ipSAE 0,3397, con 0 de 495 señuelos biológicos pasando las tres. Calibración estratificada por profundidad de MSA, validación multi-semilla con reproducibilidad de interfaz (Jaccard) y control de la cara extracelular en el receptor politópico."
     },
     {
       "num": "4",
       "titulo": "Score compuesto y lista corta",
-      "estado": "todo",
-      "texto": "Ponderación de los cinco criterios, lista corta de 8 a 15 antígenos y diseño de construcciones.",
-      "detalle": "Evaluar cóctel de proteínas recombinantes y quimera multiepítopo con cobertura de ambos genogrupos."
+      "estado": "in_progress",
+      "texto": "Score compuesto de cinco criterios y lista corta de 11 antígenos en dos bloques; falta la estrategia de clonación.",
+      "detalle": "Pesos: interacción estructural 0,30, epítopos B 0,20, expresión del receptor 0,20, conservación 0,15, superficie y dominio maduro 0,15. Los epítopos T no se puntúan. BepiPred-3.0 y DiscoTope-3.0 no se pudieron correr; se usaron sustitutos documentados y se declara la sustitución."
     }
   ],
   "genogrupos": [
@@ -233,45 +249,40 @@
   ],
   "superficie_descartados": "DotH/IcmK, las dos proteínas TonB y el autotransportador de barril beta de EM-90 parecían específicos al 90% pero tienen ortólogo divergente en el otro genogrupo.",
   "cofolding": {
-    "estado": "Paquete de entrada generado y enviado al clúster; sin predicciones corridas todavía.",
+    "estado": "Terminado en UW Hyak Klone: 6.666 de 6.666 predicciones con matriz PAE completa y 0 fallas duras.",
     "brazos": [
       {
-        "brazo": "Cribado",
-        "pares": 5792,
+        "brazo": "Tamizaje",
+        "pares": 5973,
         "semillas": 1,
-        "rol": "181 antígenos core × 32 receptores tier-0, sobre dominios"
+        "rol": "181 antígenos core × 33 cadenas del hospedador"
       },
       {
-        "brazo": "Confirmación",
-        "pares": 300,
+        "brazo": "Nulo con señuelos",
+        "pares": 693,
+        "semillas": 1,
+        "rol": "495 biológicos (citoplásmicos y B. subtilis) y 198 permutados"
+      },
+      {
+        "brazo": "Validación multi-semilla",
+        "pares": 52,
         "semillas": 3,
-        "rol": "Los mejores del cribado, estabilidad entre semillas"
-      },
-      {
-        "brazo": "Nulo aleatorio",
-        "pares": 600,
-        "semillas": 1,
-        "rol": "Distribución nula para fijar umbrales de ipTM/PAE"
+        "rol": "3 semillas × 3 muestras = 468 modelos; sobreviven 12"
       }
     ],
-    "costo_medido": "Boltz-2 en A100 40 GB: 105 s por predicción (logs de boltz-caligus-v2k7).",
-    "aviso_costo": "Al tamaño que alcanzó el conjunto, Modal consumiría el tope de 900 USD completo, así que el co-folding corre en el clúster SLURM de la Universidad de Washington."
+    "umbrales_p99_nulo_biologico": {
+      "iptm_cross": 0.6358,
+      "pDockQ2": 0.0421,
+      "ipSAE": 0.3397
+    },
+    "costo_medido": "Partición preemptible ckpt-all, GPU A40, L40, L40S, A100 y H200; sin costo en USD para el proyecto.",
+    "aviso_costo": "El co-folding corrió en el clúster de la Universidad de Washington. Modal habría consumido el tope de 900 USD autorizado completo."
   },
   "pendientes": [
     {
-      "id": "cofold",
-      "titulo": "Calibración y aciertos de co-folding",
-      "texto": "Aparece cuando corran el brazo de señuelos y el tamizaje en el clúster (paso 3)."
-    },
-    {
-      "id": "epitopos",
-      "titulo": "Epítopos B y T",
-      "texto": "Aparece cuando estén los monómeros y corran BepiPred y DiscoTope (paso 3)."
-    },
-    {
-      "id": "candidatos",
-      "titulo": "Lista corta de antígenos",
-      "texto": "Aparece con el score compuesto (paso 4)."
+      "id": "clonacion",
+      "titulo": "Estrategia de clonación",
+      "texto": "Construcciones solubles, optimización de codones, tags y vector, para el cóctel y para la quimera multiepítopo."
     }
   ],
   "entradas": [
@@ -293,7 +304,7 @@
     }
   ],
   "decisiones_abiertas": [
-    "Cuánto peso dar a los epítopos T, sin predictores validados para MHC de salmón."
+    "Cuántos antígenos del bloque secundario entran al primer lote experimental."
   ],
   "decisiones_resueltas": [
     "Co-folding restringido al surfaceome y secretoma del patógeno contra receptores del salmón, no al interactoma intracelular.",
@@ -302,7 +313,9 @@
     "MSA precalculado por proteína y no por par, y recorte a dominios antes de plegar.",
     "Formato de vacuna a evaluar: cóctel de proteínas y quimera multiepítopo.",
     "Ninguna abundancia se interpreta sobre un universo cerrado de genes: siempre contra el transcriptoma completo.",
-    "Los datos no publicados del investigador y las tablas de candidatos van en un repositorio privado, no en este."
+    "Los datos no publicados del investigador y las tablas de candidatos van en un repositorio privado, no en este.",
+    "Los epítopos T no entran en el score compuesto: sin predictores validados de MHC de salmón, la evidencia no es ponderable.",
+    "La calibración del co-folding se estratifica por profundidad de MSA, y la lista corta se separa en bloque núcleo y secundario en vez de un solo ranking."
   ],
   "surfaceome": {
     "proteinas": [
