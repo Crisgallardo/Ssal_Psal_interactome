@@ -78,6 +78,13 @@ bash scripts/progress.sh
 "$(cat env/ENV_PATH)/bin/python" scripts/collect_metrics.py --bundle .
 ```
 
+### 7. Multi-seed validation of top calibrated hits (`3 seeds × 3 diffusion samples`)
+List candidate `run_id`s in `manifest/validate_multiseed_pairs.tsv`, submit the validation array, and aggregate per-pair medians/SDs plus cross-seed interface residue Jaccard overlap:
+```bash
+sbatch scripts/validate_multiseed.slurm
+"$(cat env/ENV_PATH)/bin/python" scripts/validate_multiseed.py --bundle . --collect
+```
+
 ## Klone Design Notes
 - **Preemption safety:** `ckpt-all` GPU jobs auto-requeue every ~8–9 h or on owner preemption. `array.slurm` sets `--requeue`, `--open-mode=append`, and `--signal=B:TERM@60`. `run_block.py` uses strided ownership (`index % ntasks == task_id`), skips finished `.cif` outputs, salvages completed predictions and cleans `$TMPDIR` on `SIGTERM`, and writes atomically (`.part` → `os.replace`, `.cif` last).
 - **GPU constraints:** `a40|l40|l40s|a100|h200` (40–141 GB VRAM, SM ≥ 8.0) accommodates ~2,000-token complexes and runs Boltz-2 `cuequivariance` CUDA kernels natively (excluding Turing `2080ti`/`titan`/`rtx6k`).
